@@ -1,4 +1,4 @@
-<!-- 由 scripts/build.py 生成。请编辑 data/projects.tsv 或 data/recruitment.tsv。 -->
+<!-- 由 scripts/build.py 生成。请编辑 data/ 下的 TSV 清单。 -->
 # GitHub Star 总榜
 
 [首页](README.md) · [分类索引](CATEGORIES.md)
@@ -94,7 +94,7 @@
 | 75 | 21 | [Lincest/BUAA-Marp-Theme](https://github.com/Lincest/BUAA-Marp-Theme) | 通过 Marp 用 Markdown 写学术演示 | [汇报、简历与设计素材](CATEGORIES.md#design) | 2023-08-28 |
 | 76 | 20 | [chengyong1/beihang-university](https://github.com/chengyong1/beihang-university) | 研究生复试上机编程练习资料 | [考研、推免与深造](CATEGORIES.md#exams) | 2018-06-15 |
 | 77 | 20 | [yiranyyu/BUAA-SE-OS-summary](https://github.com/yiranyyu/BUAA-SE-OS-summary) | 软件学院操作系统课程知识总结 | [单科笔记与复习指南](CATEGORIES.md#practice) | 2020-01-09 |
-| 78 | 19 | [wangjq4214/buaa-thesis](https://github.com/wangjq4214/buaa-thesis) | 使用 Typst 排版北航学位论文 | [毕业论文与开题报告](CATEGORIES.md#thesis) | 2026-12-09 |
+| 78 | 19 | [wangjq4214/buaa-thesis](https://github.com/wangjq4214/buaa-thesis) | 北航研究生学位论文 Typst 社区模板，支持盲审与打印模式 | [毕业论文与开题报告](CATEGORIES.md#thesis) | 2026-12-09 |
 | 79 | 19 | [wtdcode/BUAAPhyhelper](https://github.com/wtdcode/BUAAPhyhelper) | 辅助处理基础物理实验数据的脚本 | [实验与课程工具](CATEGORIES.md#labs) | 2017-12-25 |
 | 80 | 18 | [fulifeng/BUAANICEPROF](https://github.com/fulifeng/BUAANICEPROF) | 学生共同整理的导师推荐与选导师经验 | [考研、推免与深造](CATEGORIES.md#exams) | 2017-11-11 |
 | 81 | 18 | [SincereXIA/buaa-login](https://github.com/SincereXIA/buaa-login) | OpenWrt 路由器的 BUAA-WIFI 登录脚本 | [校园网与流量](CATEGORIES.md#network) | 2021-06-02 |
@@ -272,7 +272,7 @@
 | 235 | 3 | [DeNeRATe-cool/BUAA_Algorithm_resources](https://github.com/DeNeRATe-cool/BUAA_Algorithm_resources) | 软件学院 2023 级算法分析与设计学习资料 | [单科笔记与复习指南](CATEGORIES.md#practice) | 2025-01-13 |
 | 236 | 3 | [DeNeRATe-cool/BUAA_Software_resources](https://github.com/DeNeRATe-cool/BUAA_Software_resources) | 软院软件工程基础、软件系统分析与设计课程材料 | [院系资料与培养方案](CATEGORIES.md#courses) | 2026-01-16 |
 | 237 | 3 | [fyzzzz05/BUAA-Learn](https://github.com/fyzzzz05/BUAA-Learn) | 在本地整理课堂回放、课件、笔记和作业提醒 | [课堂回放与在线学习](CATEGORIES.md#elearn) | 2026-12-09 |
-| 238 | 3 | [GGGengXXX/BUAA-Atlas](https://github.com/GGGengXXX/BUAA-Atlas) | 可交互漫步的学院路校区三维地图 | [食宿、出行与校园地图](CATEGORIES.md#daily) | 2026-12-10 |
+| 238 | 3 | [GGGengXXX/BUAA-Atlas](https://github.com/GGGengXXX/BUAA-Atlas) | 可切换学院路与沙河校区的交互式三维校园地图 | [食宿、出行与校园地图](CATEGORIES.md#daily) | 2026-12-10 |
 | 239 | 3 | [higherthandeer/BUAA_InternetExp](https://github.com/higherthandeer/BUAA_InternetExp) | 计算机网络课程实验学习材料 | [单科笔记与复习指南](CATEGORIES.md#practice) | 2025-02-13 |
 | 240 | 3 | [Horatio2001/BUAA_CS_DBS_2021](https://github.com/Horatio2001/BUAA_CS_DBS_2021) | 计算机学院 2021 年数据库系统复习材料 | [单科笔记与复习指南](CATEGORIES.md#practice) | 2022-01-08 |
 | 241 | 3 | [houchenfeng/qihang-showcase](https://github.com/houchenfeng/qihang-showcase) | 杭州国际校园启航 AI 俱乐部项目展示网站 | [社团、志愿服务与竞赛](CATEGORIES.md#clubs) | 2026-12-13 |
@@ -429,7 +429,7 @@
 | 383 | 1 | [goomadao/beihangLogin](https://github.com/goomadao/beihangLogin) | Go 版校园网客户端 | [校园网与流量](CATEGORIES.md#network) | 2019-09-13 |
 | 384 | 1 | [henry-liyingjie/buaa-guess](https://github.com/henry-liyingjie/buaa-guess) | 北航版「图寻」，根据画面猜校园地点 | [社区、文创与校园游戏](CATEGORIES.md#social) | 2026-05-29 |
 | 385 | 1 | [HOLYNOTBAD/Buaa-MeiXueJiChu](https://github.com/HOLYNOTBAD/Buaa-MeiXueJiChu) | 美学基础课程复习资料与备考建议 | [单科笔记与复习指南](CATEGORIES.md#practice) | 2025-12-31 |
-| 386 | 1 | [HsingyouZhou/BUAA_XinBei_PowerMonitor](https://github.com/HsingyouZhou/BUAA_XinBei_PowerMonitor) | 北航新北区宿舍用电情况监测工具 | [食宿、出行与校园地图](CATEGORIES.md#daily) | 2023-11-17 |
+| 386 | 1 | [HsingyouZhou/BUAA_XinBei_PowerMonitor](https://github.com/HsingyouZhou/BUAA_XinBei_PowerMonitor) | 用 ESP32 监测新北区宿舍剩余电量，作者在 15 公寓测试 | [食宿、出行与校园地图](CATEGORIES.md#daily) | 2023-11-17 |
 | 387 | 1 | [huibuaa/buaa_course](https://github.com/huibuaa/buaa_course) | 北航多门课程的学习材料汇编 | [院系资料与培养方案](CATEGORIES.md#courses) | 2025-06-22 |
 | 388 | 1 | [HxpSerein/GpaCalculate](https://github.com/HxpSerein/GpaCalculate) | 按软件学院 2019 级保研课程计算绩点 | [查分、绩点与毕业学分](CATEGORIES.md#grades) | 2022-08-30 |
 | 389 | 1 | [Hyggge/Bmazon](https://github.com/Hyggge/Bmazon) | 北航校内交易中心的网页原型 | [食宿、出行与校园地图](CATEGORIES.md#daily) | 2023-06-10 |
@@ -649,7 +649,7 @@
 | 585 | 0 | [MossDream/BUAA-2022-DiscreteMathematics](https://github.com/MossDream/BUAA-2022-DiscreteMathematics) 〔归档〕 | 离散数学练习题与 Python 示例 | [单科笔记与复习指南](CATEGORIES.md#practice) | 2023-05-19 |
 | 586 | 0 | [MrCroxx/BuaaHelper-Android](https://github.com/MrCroxx/BuaaHelper-Android) | 北航校园通知助手的安卓客户端 | [新生指南与校园资讯](CATEGORIES.md#welcome) | 2017-07-03 |
 | 587 | 0 | [MrRoam/buaa-booking](https://github.com/MrRoam/buaa-booking) | 北航羽毛球场定时预约与订单确认助手 | [图书馆与体育场馆](CATEGORIES.md#sports) | 2026-11-18 |
-| 588 | 0 | [MrRoam/buaa-xueyuan-campus-3d](https://github.com/MrRoam/buaa-xueyuan-campus-3d) | 学院路校区三维地图与校园交互浏览 | [食宿、出行与校园地图](CATEGORIES.md#daily) | 2026-12-13 |
+| 588 | 0 | [MrRoam/buaa-xueyuan-campus-3d](https://github.com/MrRoam/buaa-xueyuan-campus-3d) | 可离线浏览学院路、沙河与杭州国际校园的三维地图 | [食宿、出行与校园地图](CATEGORIES.md#daily) | 2026-12-13 |
 | 589 | 0 | [naruto7/kesheng-public](https://github.com/naruto7/kesheng-public) | 「刻声」把十秒校园声音标注在地图上的课程作品 | [社区、文创与校园游戏](CATEGORIES.md#social) | 2026-11-20 |
 | 590 | 0 | [ndsf/srun](https://github.com/ndsf/srun) | Java 实现的北航深澜客户端 | [校园网与流量](CATEGORIES.md#network) | 2019-07-07 |
 | 591 | 0 | [nightwatchthe-afk/red-pomegranate-site](https://github.com/nightwatchthe-afk/red-pomegranate-site) | 北航红石榴实践队网站发布版本 | [社团、志愿服务与竞赛](CATEGORIES.md#clubs) | 2026-12-04 |
@@ -660,7 +660,7 @@
 | 596 | 0 | [Oiiiink/BUAA-campus](https://github.com/Oiiiink/BUAA-campus) | 以校园为主题的北航生活记录 | [社区、文创与校园游戏](CATEGORIES.md#social) | 2025-11-11 |
 | 597 | 0 | [okatsu-qin/---](https://github.com/okatsu-qin/---) | 数学学院研究生开题与文献综述模板 | [毕业论文与开题报告](CATEGORIES.md#thesis) | 2026-11-21 |
 | 598 | 0 | [oozy2003/buaa-ppt-template-skill](https://github.com/oozy2003/buaa-ppt-template-skill) | 北航演示文稿模板技能 | [汇报、简历与设计素材](CATEGORIES.md#design) | 2026-05-27 |
-| 599 | 0 | [osMrPigHead/abuu-start](https://github.com/osMrPigHead/abuu-start) | 「航启首页」北航主题浏览器起始页 | [新生指南与校园资讯](CATEGORIES.md#welcome) | 2026-11-06 |
+| 599 | 0 | [osMrPigHead/abuu-start](https://github.com/osMrPigHead/abuu-start) | 「航启首页」本科生浏览器起始页，聚合课表、考试与作业 | [新生指南与校园资讯](CATEGORIES.md#welcome) | 2026-11-06 |
 | 600 | 0 | [OvenGuo0224/BUAA-SE-2028](https://github.com/OvenGuo0224/BUAA-SE-2028) | 面向 2028 年的北航软件工程备考记录 | [考研、推免与深造](CATEGORIES.md#exams) | 2026-06-29 |
 
 [返回总榜顶部](#github-star-总榜)

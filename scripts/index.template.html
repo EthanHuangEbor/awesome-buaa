@@ -128,7 +128,24 @@
       background: white;
     }
     #category { display: none }
-    main { align-items: start; padding: 20px 0 50px }
+    main { padding: 20px 0 50px }
+    .split { align-items: start }
+    #filterToggle, #filterReset { color: var(--blue); font-weight: 600; font-size: 14px }
+    #filterToggle { padding: 9px 0 }
+    #filterToggle::after { content: ""; display: inline-block; width: 6px; height: 6px; border-right: 2px solid; border-bottom: 2px solid; transform: translateY(-3px) rotate(45deg); margin-left: 9px }
+    #filterToggle[aria-expanded=true]::after { transform: rotate(225deg) }
+    #refine { padding: 16px 20px; background: #f4f8fe; border-radius: 10px; margin-bottom: 15px }
+    #facets { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px }
+    #facets label { display: flex; align-items: center; gap: 12px; font-size: 14px; white-space: nowrap }
+    #facets select { flex: 1; width: 0 }
+    #refine p { color: var(--muted); font-size: 13px; margin-top: 12px }
+    #filterReset { margin-left: 12px; font-size: inherit }
+    .labels { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; margin-top: 8px }
+    .labels span, .labels button { font-size: 12px; color: #455e7f; background: #f1f5fa; padding: 2px 6px; border-radius: 4px }
+    .labels button:hover { color: var(--blue); background: #e1edff }
+    .labels [aria-pressed=true] { color: white; background: #164f9c }
+    .project .labels a { font-size: 12px; font-weight: 500; margin-left: 3px }
+    #rankingView:not(.show-labels) .labels { display: none }
     aside {
       position: sticky;
       top: calc(var(--bar) + 14px);
@@ -224,6 +241,49 @@
     .task-links a:hover, .intro a:hover, .slug:hover { text-decoration: underline; text-underline-offset: 3px }
     .join { color: var(--blue); font-weight: 650; font-size: 14px }
 
+    #communityView { padding-block: 29px 60px }
+    .work-side { position: sticky; top: 20px }
+    #workTabs a { padding: 13px 15px; display: flex; align-items: center; justify-content: space-between; font-weight: 600; border-radius: 8px; margin-bottom: 5px }
+    #workTabs span { font-weight: 500; font-size: 13px }
+    #workTabs a:hover { background: #f4f8fe }
+    #workTabs [aria-current] { color: var(--blue); background: #e9f2ff }
+    #workTabs [href="#museum"][aria-current] { color: #794916; background: #fff1cd }
+    .how { padding: 18px 12px; margin-top: 22px; border-top: 1px solid var(--rule) }
+    .how h3 { font-size: 15px; margin: 0 0 8px }
+    .how p { font-size: 14px; color: var(--muted); margin: 8px 0 14px; line-height: 1.8 }
+    .how a, #allTags, #suggest { color: var(--blue); font-size: 14px; font-weight: 600 }
+    #suggest { padding: 6px 12px; border: 1px solid #aecaf1; border-radius: 7px }
+    #suggest:hover { background: #e9f2ff }
+    #communityView a:hover { text-decoration: underline; text-underline-offset: 3px }
+    #workBar { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; margin: 16px 0 23px; color: var(--muted); font-size: 14px }
+    #workBar .search { max-width: 440px }
+    #allTags { margin-left: auto }
+    #stories { display: grid; gap: 18px; grid-template-columns: repeat(2, minmax(0, 1fr)) }
+    .story { min-width: 0 }
+    .story .prompt { margin: 0 0 16px; color: #39567e; font-size: 14px; background: #f4f8fe; border-radius: 6px; padding: 10px 13px }
+    .story .prompt strong { color: var(--ink); margin-right: 8px }
+    .story .labels { margin-block: 11px 0 }
+    .story .slug { display: block }
+    .year { display: none }
+    [data-section="museum"] #stories { grid-template-columns: minmax(0, 1fr); gap: 0 }
+    [data-section="museum"] .story {
+      padding: 0 0 20px 30px; border-left: 2px solid #ead9ac; position: relative; margin-left: 83px;
+    }
+    [data-section="museum"] .year {
+      display: block; position: absolute; top: 17px; left: -85px; color: #845312;
+      font: 600 24px Georgia, serif; letter-spacing: .02em;
+    }
+    [data-section="museum"] .story::before {
+      content: ""; position: absolute; left: -8px; top: 25px; border: 3px solid white;
+      width: 8px; height: 8px; border-radius: 50%; background: #cc8a17; box-shadow: 0 0 0 1px #e2c883;
+    }
+    [data-section="museum"] .task { background: #fffdf7; border-color: #e8d9b9 }
+    [data-section="museum"] .task h3 { font-size: 21px; margin: 0; font-family: "Songti SC", "Noto Serif CJK SC", serif }
+    [data-section="museum"] .task-meta { margin-top: 8px; color: #88612e }
+    [data-section="museum"] .task-links { border-color: #eadfc9 }
+    [data-section="museum"] .prompt { background: transparent; padding: 0; color: #745027 }
+    [data-section="museum"] .prompt strong { color: #745027 }
+
     @media (max-width: 1150px) {
       :root { --side: 215px; --gutter: 20px }
       .wrap { width: 94% }
@@ -245,7 +305,16 @@
       .source { top: 18px; padding: 5px 10px }
       .toolbar .split { display: flex; flex-direction: column-reverse; gap: 10px; align-items: stretch; padding: 13px 0 9px }
       .controls { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 14px }
-      .search { grid-column: 1 / -1 }
+      .controls .search { grid-column: 1; grid-row: 1 }
+      #filterToggle { grid-area: 1 / 2; justify-self: end }
+      #facets { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px }
+      #refine { margin: 12px 0; padding: 12px }
+      #communityView { display: flex; flex-direction: column; padding-top: 12px; gap: 0 }
+      #communityView > section { width: 100% }
+      .work-side { display: contents }
+      #workTabs { width: 100%; display: flex; gap: 5px; justify-content: space-between; margin-bottom: 11px }
+      #workTabs a { flex: 1; justify-content: center; gap: 8px; font-size: 14px; padding: 9px 4px }
+      .how { order: 1; padding-inline: 0; margin-top: 12px }
       .toggle { grid-area: 2 / 2; justify-self: end }
       #category { display: block; width: 100% }
       #sort { position: absolute; bottom: 10px; right: 4%; height: 32px; font-size: 14px; border: 0; color: var(--blue); padding: 0 }
@@ -265,6 +334,20 @@
       .masthead { padding: 23px 0 11px }
       .views { font-size: 14px; gap: 24px }
       .views a { padding-block: 9px }
+      #facets label { display: block; font-size: 12px; color: #465b7c }
+      #facets select { display: block; color: var(--ink); width: 100%; height: 36px; margin-top: 4px; padding-inline: 4px; font-size: 13px }
+      #workTabs a { font-size: 13px; gap: 5px }
+      #workTabs span { font-size: 12px }
+      #workBar { gap: 8px 12px; font-size: 13px; margin: 12px 0 16px }
+      #workBar .search { max-width: none }
+      #workBar:has(#allTags:not([hidden])) .search { flex-basis: 100% }
+      #stories { grid-template-columns: minmax(0, 1fr) }
+      [data-section="museum"] .story { margin-left: 6px; padding: 0 0 18px 17px }
+      [data-section="museum"] .year { position: static; font-size: 19px; margin-bottom: 7px }
+      [data-section="museum"] .story::before { top: 4px }
+      [data-section="museum"] .task h3 { font-size: 18px }
+      .story .prompt { font-size: 13px }
+      .story .task-meta time { display: inline; margin: 0 }
       #board { padding-top: 16px }
       .board-head { gap: 6px }
       .board-head h2 { font-size: 18px }
@@ -308,6 +391,10 @@
       .updated::before { content: "最近推送 " }
     }
     @media (max-width: 380px) {
+      .views { font-size: 13px; gap: 16px }
+      #workTabs span { display: none }
+      #filterToggle { font-size: 13px }
+      #workTabs a { font-size: 13px; padding-inline: 2px }
       .art { width: 260px; right: -66px; top: 56% }
       .stats { font-size: 11px; gap: 0 5px }
       .stats span + span { padding-left: 6px }
@@ -371,6 +458,7 @@
     </div>
     <nav class="wrap views" aria-label="切换页面">
       <a href="#ranking" id="rankLink" aria-current="page">仓库榜单</a>
+      <a href="#museum" id="communityLink">一起共建</a>
       <a href="#recruit" id="boardLink">维护招募栏 <span id="boardSize"></span></a>
     </nav>
   </header>
@@ -382,9 +470,10 @@
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5" stroke-linecap="round"/>
           </svg>
-          <input type="search" id="query" autocomplete="off" placeholder="搜索仓库、作者或用途" aria-label="搜索仓库、作者或用途" aria-keyshortcuts="/">
+          <input type="search" id="query" autocomplete="off" placeholder="搜索仓库或标签" aria-label="搜索仓库、作者、用途或标签" aria-keyshortcuts="/">
           <kbd aria-hidden="true">/</kbd>
         </label>
+        <button type="button" id="filterToggle" aria-expanded="false" aria-controls="refine">细分筛选<span id="picked"></span></button>
         <select id="category" aria-label="按分类筛选"></select>
         <label class="toggle"><input id="hide" type="checkbox">隐藏已归档</label>
         <select id="sort" aria-label="排序方式">
@@ -394,7 +483,12 @@
       </div>
     </div>
   </div>
-  <main class="wrap split" id="rankingView">
+  <main class="wrap" id="rankingView">
+    <section id="refine" aria-label="细分筛选" hidden>
+      <div id="facets"></div>
+      <p>点标签可筛选，再点可取消。选项数字为全站数量。标签根据简介和原文初步整理，欢迎校对。<button type="button" id="filterReset">清除细分</button></p>
+    </section>
+    <div class="split">
     <aside id="categories" aria-label="按分类筛选"></aside>
     <section aria-labelledby="title">
       <table>
@@ -410,6 +504,7 @@
       </div>
       <noscript>请启用 JavaScript 以查看本地榜单。</noscript>
     </section>
+    </div>
   </main>
   <main id="board" class="wrap" aria-labelledby="boardTitle" hidden>
     <div class="board-head">
@@ -418,6 +513,7 @@
     </div>
     <p class="intro">任务和周期由本站建议，请先核对原项目要求。<br>
       点「我想参与」可公开留言找同伴。<a id="guide" target="_blank" rel="noopener noreferrer">参与说明 ↗</a>
+      也可从<a href="#museum">一段回忆</a>、<a href="#repair">一次复现</a>或<a href="#classify">一条标签</a>开始。
     </p>
     <div class="board-bar" role="search" aria-label="查找维护任务">
       <div id="tracks" role="group" aria-label="维护方向"></div>
@@ -435,6 +531,40 @@
       <p>没有符合条件的维护任务</p>
       <button id="boardReset" type="button">清除筛选</button>
     </div>
+  </main>
+  <main class="wrap split" id="communityView" hidden>
+    <div class="work-side">
+      <nav id="workTabs" aria-label="共建方向"></nav>
+      <div class="how">
+        <h3>一起校对</h3>
+        <p>选一条感兴趣的任务，先看原文和已有提议。点击条目下的参与链接，可在本站公开提交线索。</p>
+        <p>维护者核对后再收录。请去掉个人信息，只分享有权公开的材料。</p>
+        <a id="queue" target="_blank" rel="noopener noreferrer">查看待核对的提议 ↗</a>
+      </div>
+    </div>
+    <section aria-labelledby="workTitle">
+      <div class="board-head">
+        <h2 id="workTitle"></h2>
+        <a id="suggest" target="_blank" rel="noopener noreferrer">推荐项目 ↗</a>
+      </div>
+      <p class="intro" id="workIntro"></p>
+      <div id="workBar">
+        <label class="search">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5" stroke-linecap="round"/>
+          </svg>
+          <input type="search" id="workQuery" autocomplete="off" placeholder="搜索本区项目或任务" aria-label="搜索本区项目或任务" aria-keyshortcuts="/">
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+        <span id="workCount" role="status"></span>
+        <a href="#filters" id="allTags">校对全部仓库 →</a>
+      </div>
+      <div id="stories"></div>
+      <div class="empty" id="workEmpty" hidden>
+        <p>本区没有符合条件的条目</p>
+        <button type="button" id="workReset">清除搜索</button>
+      </div>
+    </section>
   </main>
   <script>
     'use strict';
@@ -459,6 +589,36 @@
       return link;
     }
 
+    const { sections, items } = catalog.community;
+    const flatTags = item => Object.values(item.tags).flat();
+    function tagList(item, withFeedback) {
+      const labels = element('div', 'labels', '');
+      for (const [key, tags] of Object.entries(item.tags)) {
+        for (const tag of tags) {
+          const badge = element(withFeedback ? 'button' : 'span', '', tag);
+          badge.title = catalog.facets[key];
+          if (withFeedback) {
+            badge.dataset.facet = key;
+            badge.addEventListener('click', () => {
+              const select = filters.get(key);
+              select.value = select.value === tag ? '' : tag;
+              render();
+              select.focus({ preventScroll: true });
+            });
+          }
+          labels.append(badge);
+        }
+      }
+      if (withFeedback) {
+        const form = new URL(sections.classify.submit);
+        form.searchParams.set('title', form.searchParams.get('title') + ' · ' + item.name);
+        form.searchParams.set('repository', 'https://github.com/' + item.name);
+        const link = externalLink('校对 ↗', form.href);
+        link.setAttribute('aria-label', '在本站校对 ' + item.name + ' 的标签');
+        labels.append(link);
+      }
+      return labels;
+    }
     function makeRow(row) {
       const tr = document.createElement('tr');
       const rank = element('td', 'rank' + (row.rank === 1 ? ' first top' : row.rank <= 3 ? ' top' : ''), '');
@@ -470,7 +630,7 @@
       project.append(link);
       if (row.archived) project.append(element('span', 'flag', '已归档'));
       if (row.fork) project.append(element('span', 'flag', 'Fork'));
-      project.append(element('p', 'description', row.description));
+      project.append(element('p', 'description', row.description), tagList(row, true));
       tr.append(rank, project, element('td', 'type', catalog.categories[row.category]),
         element('td', 'stars', row.stars.toLocaleString('zh-CN')), element('td', 'updated', row.pushed || '暂无记录'));
       return tr;
@@ -478,8 +638,44 @@
 
     const entries = catalog.rows.map(row => ({
       row, node: makeRow(row),
-      search: normalize([row.name, row.description, catalog.categories[row.category]].join(' '))
+      search: normalize([row.name, row.description, catalog.categories[row.category], ...flatTags(row)].join(' '))
     }));
+    const filters = new Map();
+    for (const [key, caption] of Object.entries(catalog.facets)) {
+      const label = element('label', '', caption);
+      const select = document.createElement('select');
+      select.id = 'facet-' + key;
+      select.add(new Option('全部' + caption, ''));
+      const counts = new Map();
+      for (const row of catalog.rows) {
+        for (const value of row.tags[key] || []) counts.set(value, (counts.get(value) || 0) + 1);
+      }
+      for (const [value, count] of [...counts].sort(([a], [b]) => a.localeCompare(b, 'zh-CN'))) {
+        select.add(new Option(value + ' · ' + count, value));
+      }
+      select.addEventListener('change', render);
+      filters.set(key, select);
+      label.append(select);
+      get('facets').append(label);
+    }
+    function showFilters(expanded) {
+      get('refine').hidden = !expanded;
+      get('rankingView').classList.toggle('show-labels', expanded);
+      get('filterToggle').setAttribute('aria-expanded', expanded);
+    }
+    function clearFilters() {
+      for (const filter of filters.values()) filter.value = '';
+    }
+    get('filterToggle').addEventListener('click', () => {
+      const expanded = get('refine').hidden;
+      showFilters(expanded);
+      history.replaceState(null, '', expanded ? '#filters' : '#ranking');
+      if (window.scrollY > masthead.offsetHeight) window.scrollTo(0, masthead.offsetHeight);
+    });
+    get('filterReset').addEventListener('click', () => {
+      clearFilters();
+      render();
+    });
     const buttons = new Map();
     get('total').textContent = entries.length;
     get('groups').textContent = Object.keys(catalog.categories).length;
@@ -498,8 +694,11 @@
 
     function render() {
       const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
+      const selected = [...filters].filter(([, select]) => select.value);
+      get('picked').textContent = selected.length ? ' ' + selected.length : '';
       const matches = entries.filter(({ row, search }) =>
-        !(hide.checked && row.archived) && words.every(word => search.includes(word)));
+        !(hide.checked && row.archived) && words.every(word => search.includes(word)) &&
+        selected.every(([key, select]) => row.tags[key]?.includes(select.value)));
       const counts = new Map([['', matches.length]]);
       for (const { row } of matches) counts.set(row.category, (counts.get(row.category) || 0) + 1);
       for (const [key, button] of buttons) {
@@ -516,6 +715,12 @@
       const start = masthead.offsetHeight;
       if (window.scrollY > start) window.scrollTo(0, start);
       get('count').textContent = visible.length + ' 个项目';
+      for (const { node } of visible) {
+        for (const badge of node.querySelectorAll('[data-facet]')) {
+          const selected = filters.get(badge.dataset.facet).value === badge.textContent;
+          if (badge.getAttribute('aria-pressed') !== String(selected)) badge.setAttribute('aria-pressed', selected);
+        }
+      }
       get('results').replaceChildren(...visible.map(entry => entry.node));
       get('empty').hidden = visible.length !== 0;
     }
@@ -523,6 +728,7 @@
     for (const control of [category, hide, sort]) control.addEventListener('change', render);
     get('reset').addEventListener('click', () => {
       query.value = category.value = '';
+      clearFilters();
       hide.checked = false;
       render();
       query.focus();
@@ -595,18 +801,100 @@
       boardQuery.focus();
     });
 
+    const workQuery = get('workQuery');
+    const tabs = new Map(), terms = new Map();
+    let activeSection = '';
+    get('queue').href = catalog.community.queue;
+    for (const [key, section] of Object.entries(sections)) {
+      const tab = element('a', '', section.label);
+      tab.href = '#' + key;
+      tab.append(element('span', '', items.filter(i => i.section === key).length));
+      tabs.set(key, tab);
+      get('workTabs').append(tab);
+    }
+
+    function makeStory(item) {
+      const isMuseum = item.section === 'museum';
+      const article = element('article', 'story', '');
+      if (isMuseum) article.append(element('span', 'year', item.pushed?.slice(0, 4) || '待考'));
+      const card = element('div', 'task', '');
+      const meta = element('div', 'task-meta', '');
+      if (!isMuseum) meta.append(element('strong', '', item.status));
+      if (item.archived) meta.append(element('span', '', 'GitHub 已归档'));
+      if (item.pushed) {
+        const date = element('time', '', '最近推送 ' + item.pushed);
+        date.dateTime = item.pushed;
+        meta.append(date);
+      }
+      const url = 'https://github.com/' + item.name;
+      const title = element('h3', '', '');
+      title.append(externalLink(item.title, url));
+      if (!isMuseum) card.append(meta);
+      card.append(title, externalLink(item.name, url, 'slug'));
+      if (isMuseum) card.append(meta);
+      if (item.section === 'classify') card.append(tagList(item, false));
+      const prompt = element('p', 'prompt', item.task);
+      prompt.prepend(element('strong', '', isMuseum ? item.status : '可以先做'));
+      const links = element('div', 'task-links', '');
+      const join = externalLink(sections[item.section].action + ' ↗', item.submit, 'join');
+      join.setAttribute('aria-label', item.title + ' · ' + sections[item.section].action);
+      links.append(externalLink('原文 ↗ · ' + item.checked + ' 核对', item.source), join);
+      card.append(element('p', '', item.note), prompt, links);
+      article.append(card);
+      return article;
+    }
+
+    function renderStories() {
+      const words = normalize(workQuery.value).trim().split(/\s+/).filter(Boolean);
+      terms.set(activeSection, workQuery.value);
+      const visible = items.filter(item => {
+        if (item.section !== activeSection) return false;
+        const search = normalize([item.name, item.title, item.status, item.note, item.task,
+          item.category, item.pushed, ...flatTags(item)].join(' '));
+        return words.every(word => search.includes(word));
+      });
+      get('stories').replaceChildren(...visible.map(makeStory));
+      get('workEmpty').hidden = visible.length > 0;
+      get('workCount').textContent = visible.length + ' 条';
+    }
+    workQuery.addEventListener('input', renderStories);
+    get('workReset').addEventListener('click', () => {
+      workQuery.value = '';
+      renderStories();
+      workQuery.focus();
+    });
     const siteTitle = document.title;
     function switchPage() {
-      const onBoard = location.hash === '#recruit';
+      const key = location.hash.slice(1);
+      const onBoard = key === 'recruit', onCommunity = tabs.has(key);
       get('board').hidden = !onBoard;
-      get('rankingView').hidden = get('rankBar').hidden = onBoard;
-      get(onBoard ? 'boardLink' : 'rankLink').setAttribute('aria-current', 'page');
-      get(onBoard ? 'rankLink' : 'boardLink').removeAttribute('aria-current');
+      get('communityView').hidden = !onCommunity;
+      get('rankingView').hidden = get('rankBar').hidden = onBoard || onCommunity;
+      for (const id of ['rankLink', 'boardLink', 'communityLink']) get(id).removeAttribute('aria-current');
+      get(onCommunity ? 'communityLink' : onBoard ? 'boardLink' : 'rankLink').setAttribute('aria-current', 'page');
+      if (key === 'filters') showFilters(true);
       document.title = onBoard ? '维护招募栏 · Awesome BUAA' : siteTitle;
+      if (onCommunity) {
+        activeSection = key;
+        const section = sections[key];
+        for (const tab of tabs.values()) tab.removeAttribute('aria-current');
+        tabs.get(key).setAttribute('aria-current', 'page');
+        get('communityView').dataset.section = key;
+        get('workTitle').textContent = section.label;
+        document.title = section.label + ' · Awesome BUAA';
+        get('workIntro').textContent = section.intro;
+        get('suggest').href = section.submit;
+        get('allTags').hidden = key !== 'classify';
+        workQuery.value = terms.get(key) || '';
+        renderStories();
+      }
     }
-    window.addEventListener('hashchange', switchPage);
+    window.addEventListener('hashchange', () => {
+      switchPage();
+      window.scrollTo(0, 0);
+    });
     document.addEventListener('keydown', event => {
-      const activeSearch = get('board').hidden ? query : boardQuery;
+      const activeSearch = !get('board').hidden ? boardQuery : get('communityView').hidden ? query : workQuery;
       if (event.key === '/' && !event.isComposing && !event.ctrlKey && !event.altKey && !event.metaKey && event.target !== activeSearch) {
         event.preventDefault();
         activeSearch.focus();

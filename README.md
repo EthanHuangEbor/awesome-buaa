@@ -1,15 +1,29 @@
-<!-- 由 scripts/build.py 生成。请编辑 data/projects.tsv 或 data/recruitment.tsv。 -->
+<!-- 由 scripts/build.py 生成。请编辑 data/ 下的 TSV 清单。 -->
 # Awesome BUAA · 北航生活与学习
 
 从第一次到校找宿舍，到导出课表、选自习室、准备毕业答辩，按用途查找北京航空航天大学相关的 GitHub 项目。
 
 **700 个公开仓库** · 18 个分类 · 2026-12-13（北京时间）
 
-**[在线搜索仓库 ↗](https://ethanhuangebor.github.io/awesome-buaa/)**　/　**[维护招募栏 ↗](https://ethanhuangebor.github.io/awesome-buaa/#recruit)**　/　[全部 Star 排名](RANKING.md)　/　[按分类浏览](CATEGORIES.md)　/　[下载离线搜索页](https://github.com/EthanHuangEbor/awesome-buaa/raw/refs/heads/main/docs/index.html)　/　[补充项目](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=project.yml)
+**[在线搜索仓库 ↗](https://ethanhuangebor.github.io/awesome-buaa/)**　/　**[一起共建 ↗](https://ethanhuangebor.github.io/awesome-buaa/#museum)**　/　[维护招募栏](https://ethanhuangebor.github.io/awesome-buaa/#recruit)　/　[全部 Star 排名](RANKING.md)　/　[按分类浏览](CATEGORIES.md)　/　[下载离线搜索页](https://github.com/EthanHuangEbor/awesome-buaa/raw/refs/heads/main/docs/index.html)　/　[补充项目](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=project.yml)
 
 ## 常用入口
 
 [新生入学](https://github.com/BUAA-Wjay/BUAANew) · [三校区地图](https://github.com/JiaYang-BUAA/beihang-campus-guide) · [食堂选餐](https://github.com/ZhuangHT-1201/buaa-today-food) · [宿舍电量](https://github.com/fyzzzz05/buaa-electricity-monitor) · [空教室](https://github.com/css770/buaa-study-planner) · [导出课表](https://github.com/roife/BUAAIcsGen) · [培养方案](https://github.com/awesome-buaa-cs/buaa-curriculum) · [课程资料](https://github.com/TheBloodthirster/BUAA_Course_Sharing) · [查校园网流量](https://github.com/QZQ666/buaa-traffic-assistant)
+
+## 一起共建 Awesome BUAA
+
+还记得当年的校园工具吗？写一段回忆、复现一个旧问题，或帮忙改一条标签，都可以从这里开始。
+
+| 共建方向 | 可以先做的事 | 已整理 |
+| --- | --- | ---: |
+| [赛博纪念馆](https://ethanhuangebor.github.io/awesome-buaa/#museum) | 它解决了什么问题？欢迎补充公开资料、使用经历和后继项目，注明时间与出处。 | 7 条 |
+| [修复接力](https://ethanhuangebor.github.io/awesome-buaa/#repair) | 请附版本、最小步骤和预期与实际结果。只用测试数据，先查原项目许可再分享补丁。 | 7 条 |
+| [分类校对](https://ethanhuangebor.github.io/awesome-buaa/#classify) | 挑一个你熟悉的项目，说明现有描述、建议改法和依据。未标注的范围还有待确认。 | 7 条 |
+
+[在 GitHub 读共建清单](COMMUNITY.md) · [查看待核对的提议](https://github.com/EthanHuangEbor/awesome-buaa/issues?q=is%3Aissue%20is%3Aopen%20in%3Atitle%20%E5%85%B1%E5%BB%BA) · [投稿与审核流程](CONTRIBUTING.md)
+
+已为 700 个仓库初步整理标签。可以[按校区、平台、人群和主题筛选](https://ethanhuangebor.github.io/awesome-buaa/#filters)，再点仓库旁的「校对」提出修改。新提议经维护者核对后收录。
 
 ## 维护招募栏
 

@@ -57,6 +57,8 @@ def board_lines(items):
         '<!-- 由 scripts/build.py 生成。请编辑 data/recruitment.tsv。 -->',
         '# 维护招募栏', '',
         f'[在线筛选]({PAGES}#recruit) · [发起、更正或撤下招募]({FORM}) · [返回首页](README.md)', '',
+        '想先做一件小事？可以去[赛博纪念馆](COMMUNITY.md#museum)补故事，'
+        '去[修复接力](COMMUNITY.md#repair)复查旧问题，或参加[分类校对](COMMUNITY.md#classify)。', '',
         board_summary(items) + '。持续更新侧重核对现状，持续归档侧重按学期、年份或版本保留资料。', '',
         '- **原项目招募** 的说明中有招募或加入方式。**欢迎贡献** 的项目接受投稿、纠错或代码贡献。',
         '- **本站建议** 来自编辑整理，原作者未在所引原文中招募。**历史招募** 请先确认是否仍有效。',

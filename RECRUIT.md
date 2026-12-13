@@ -3,6 +3,8 @@
 
 [在线筛选](https://ethanhuangebor.github.io/awesome-buaa/#recruit) · [发起、更正或撤下招募](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml) · [返回首页](README.md)
 
+想先做一件小事？可以去[赛博纪念馆](COMMUNITY.md#museum)补故事，去[修复接力](COMMUNITY.md#repair)复查旧问题，或参加[分类校对](COMMUNITY.md#classify)。
+
 11 个持续更新项目、12 个持续归档项目。持续更新侧重核对现状，持续归档侧重按学期、年份或版本保留资料。
 
 - **原项目招募** 的说明中有招募或加入方式。**欢迎贡献** 的项目接受投稿、纠错或代码贡献。

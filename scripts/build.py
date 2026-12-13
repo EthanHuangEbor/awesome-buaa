@@ -5,9 +5,10 @@ from collections import Counter
 from pathlib import Path
 
 from catalog import CATEGORIES, ROOT, SNAPSHOT, load_projects, ranked, refresh, serialize
+from community import FACETS, QUEUE, SECTIONS, apply_tags, community_lines, load_community, load_tags
 from recruitment import FORM, GITHUB, HOME, PAGES, TRACKS, STATUS, board_lines, board_summary, load_board
 
-NOTICE = '<!-- 由 scripts/build.py 生成。请编辑 data/projects.tsv 或 data/recruitment.tsv。 -->'
+NOTICE = '<!-- 由 scripts/build.py 生成。请编辑 data/ 下的 TSV 清单。 -->'
 SHORTCUTS = [
     ('新生入学', 'BUAA-Wjay/BUAANew'),
     ('三校区地图', 'JiaYang-BUAA/beihang-campus-guide'),
@@ -39,7 +40,7 @@ def navigation(rows):
     ]
 
 
-def table(rows, full=False):
+def table(rows, full=False, show_tags=False):
     parts = ['总榜', 'Stars', '仓库', '用途']
     if full:
         parts.append('分类')
@@ -47,7 +48,10 @@ def table(rows, full=False):
     lines = ['| ' + ' | '.join(parts) + ' |',
              '| ---: | ---: |' + ' --- |' * (len(parts) - 2)]
     for r in rows:
-        cols = [str(r['rank']), f"{r['stars']:,}", repo_link(r), r['description']]
+        use = r['description']
+        if show_tags and r['tags']:
+            use += '<br>' + ' · '.join(tag for values in r['tags'].values() for tag in values)
+        cols = [str(r['rank']), f"{r['stars']:,}", repo_link(r), use]
         if full:
             cols.append(category_link(r['category']))
         cols.append(r['pushed'] or '—')
@@ -62,6 +66,11 @@ def text(lines):
 def render(projects, snapshot):
     rows = ranked(projects, snapshot)
     repos, date = snapshot['repos'], snapshot['date']
+    tags = load_tags(repos)
+    apply_tags(rows, repos, tags)
+    community = load_community(projects, repos, tags)
+    counts = Counter(i['section'] for i in community['items'])
+    covered = sum(bool(r['tags']) for r in rows)
     board = load_board(repos)
     calls = '、'.join(f'[{i["title"]}]({i["source"]})' for i in board if i['status'] == STATUS['招募'])
     status = f"**{len(rows)} 个公开仓库** · {len(CATEGORIES)} 个分类 · {date}（北京时间）"
@@ -77,11 +86,20 @@ def render(projects, snapshot):
         NOTICE, '# Awesome BUAA · 北航生活与学习', '',
         '从第一次到校找宿舍，到导出课表、选自习室、准备毕业答辩，按用途查找北京航空航天大学相关的 GitHub 项目。', '',
         status, '',
-        f'**[在线搜索仓库 ↗]({PAGES})**　/　**[维护招募栏 ↗]({PAGES}#recruit)**　/　'
+        f'**[在线搜索仓库 ↗]({PAGES})**　/　**[一起共建 ↗]({PAGES}#museum)**　/　[维护招募栏]({PAGES}#recruit)　/　'
         '[全部 Star 排名](RANKING.md)　/　[按分类浏览](CATEGORIES.md)　/　'
         f'[下载离线搜索页]({HOME}/raw/refs/heads/main/docs/index.html)　/　'
         f'[补充项目]({HOME}/issues/new?template=project.yml)', '',
         '## 常用入口', '', ' · '.join(shortcuts), '',
+        '## 一起共建 Awesome BUAA', '',
+        '还记得当年的校园工具吗？写一段回忆、复现一个旧问题，或帮忙改一条标签，都可以从这里开始。', '',
+        '| 共建方向 | 可以先做的事 | 已整理 |',
+        '| --- | --- | ---: |',
+        *[f'| [{s["label"]}]({PAGES}#{key}) | {s["prompt"]} | {counts[key]} 条 |'
+          for key, s in SECTIONS.items()], '',
+        f'[在 GitHub 读共建清单](COMMUNITY.md) · [查看待核对的提议]({QUEUE}) · [投稿与审核流程](CONTRIBUTING.md)', '',
+        f'已为 {covered} 个仓库初步整理标签。可以[按校区、平台、人群和主题筛选]({PAGES}#filters)，'
+        '再点仓库旁的「校对」提出修改。新提议经维护者核对后收录。', '',
         '## 维护招募栏', '',
         f'想帮忙更新食堂价格、核对新生指南，或为下一届整理课程笔记？这里有 {board_summary(board)}。', '',
         *([f'{calls}在项目说明中列出了招募或加入方式。', ''] if calls else []),
@@ -115,22 +133,27 @@ def render(projects, snapshot):
                         *table(chunk, full=True), '', '[返回总榜顶部](#github-star-总榜)', ''])
     categories = [
         NOTICE, '# 分类索引', '', '[首页](README.md) · [Star 总榜](RANKING.md)', '',
-        status, '', note, '', *navigation(rows), '',
+        status, '', note, '',
+        f'[按细分标签筛选与校对]({PAGES}#filters) · [参与共建](COMMUNITY.md)', '',
+        '标签来自仓库简介和原文，部分信息有待校对。未标注的范围请以项目说明为准。', '',
+        *navigation(rows), '',
     ]
     for cat, label in CATEGORIES.items():
         group = [r for r in rows if r['category'] == cat]
         categories.extend([f'<a id="{cat}"></a>', '', f'## {label} · {len(group)}', '',
-                           *table(group), '', '[返回分类索引](#分类索引)', ''])
+                           *table(group, show_tags=True), '', '[返回分类索引](#分类索引)', ''])
     template = Path(__file__).with_name('index.template.html').read_text(encoding='utf-8')
     if template.count('__CATALOG__') != 1:
         raise ValueError('搜索页模板缺少唯一的数据位置')
     data = {'date': date, 'categories': CATEGORIES, 'recruitment': board, 'form': FORM,
+            'community': community, 'facets': FACETS,
             'guide': HOME + '/blob/main/RECRUIT.md',
             'tracks': list(TRACKS.values()), 'statuses': list(STATUS.values()),
             'rows': [{k: v for k, v in r.items() if k != 'id'} for r in rows]}
     embedded = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     return {'README.md': text(top), 'RANKING.md': text(ranking), 'CATEGORIES.md': text(categories),
             'RECRUIT.md': text(board_lines(board)),
+            'COMMUNITY.md': text(community_lines(community)),
             'docs/index.html': template.replace('__CATALOG__', embedded)}
 
 

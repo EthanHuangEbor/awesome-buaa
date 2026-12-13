@@ -1,0 +1,45 @@
+name: 参与共建
+description: 给赛博纪念馆补故事、复查旧问题，或修改项目分类和标签。
+title: "[共建] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交后会在 Awesome BUAA 公开讨论。请保留标题中的「共建」，先看看是否已有相同提议。
+        只分享可以公开的材料，请移除个人身份、真实课表、账号、凭据和私人对话。
+  - type: input
+    id: repository
+    attributes:
+      label: 原项目地址
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: direction
+    attributes:
+      label: 想参与哪一项
+      options:
+        - 赛博纪念馆
+        - 修复接力
+        - 分类校对
+        - 更正或撤下
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你发现了什么，建议怎么改
+      description: 可以写一段使用回忆，描述一次复现或未复现的结果，或列出原标签和建议的新标签。只想认领一项任务也可以写在这里。
+      placeholder: 例：这个地图现在还能切到沙河校区，建议补充「沙河」标签。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 依据和日期
+      description: 请尽量附公开文档、提交、旧版截图来源或复现步骤与环境。个人回忆请注明大致年份和哪些细节待核对。
+  - type: input
+    id: credit
+    attributes:
+      label: 署名偏好（可选）
+      description: 可填公开的 GitHub 昵称，或说明不在整理结果中另行署名。Issue 本身会显示提交账号。

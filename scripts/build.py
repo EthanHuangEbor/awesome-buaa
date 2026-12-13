@@ -5,7 +5,8 @@ from collections import Counter
 from pathlib import Path
 
 from catalog import CATEGORIES, ROOT, SNAPSHOT, load_projects, ranked, refresh, serialize
-from community import FACETS, QUEUE, SECTIONS, apply_tags, community_lines, load_community, load_tags
+from community import (DISCOVERY, FACETS, PROJECT_FORM, QUEUE, SECTIONS, apply_lanes, apply_tags,
+                       community_lines, load_candidates, load_community, load_tags)
 from recruitment import FORM, GITHUB, HOME, PAGES, TRACKS, STATUS, board_lines, board_summary, load_board
 
 NOTICE = '<!-- 由 scripts/build.py 生成。请编辑 data/ 下的 TSV 清单。 -->'
@@ -25,6 +26,9 @@ SHORTCUTS = [
 def repo_link(row):
     name = row['name']
     tag = (' 〔归档〕' if row['archived'] else '') + (' 〔Fork〕' if row['fork'] else '')
+    if row.get('lane'):
+        lane = row['lane']
+        tag += f" 〔[{SECTIONS[lane]['label']}](COMMUNITY.md#{lane})〕"
     return f'[{name}]({GITHUB}{name}){tag}'
 
 
@@ -72,6 +76,8 @@ def render(projects, snapshot):
     counts = Counter(i['section'] for i in community['items'])
     covered = sum(bool(r['tags']) for r in rows)
     board = load_board(repos)
+    community['candidates'] = load_candidates(repos)
+    apply_lanes(rows, community, board)
     calls = '、'.join(f'[{i["title"]}]({i["source"]})' for i in board if i['status'] == STATUS['招募'])
     status = f"**{len(rows)} 个公开仓库** · {len(CATEGORIES)} 个分类 · {date}（北京时间）"
     archive = sum(r['archived'] for r in rows)
@@ -86,29 +92,31 @@ def render(projects, snapshot):
         NOTICE, '# Awesome BUAA · 北航生活与学习', '',
         '从第一次到校找宿舍，到导出课表、选自习室、准备毕业答辩，按用途查找北京航空航天大学相关的 GitHub 项目。', '',
         status, '',
-        f'**[在线搜索仓库 ↗]({PAGES})**　/　**[一起共建 ↗]({PAGES}#museum)**　/　[维护招募栏]({PAGES}#recruit)　/　'
-        '[全部 Star 排名](RANKING.md)　/　[按分类浏览](CATEGORIES.md)　/　'
-        f'[下载离线搜索页]({HOME}/raw/refs/heads/main/docs/index.html)　/　'
-        f'[补充项目]({HOME}/issues/new?template=project.yml)', '',
-        '## 常用入口', '', ' · '.join(shortcuts), '',
-        '## 一起共建 Awesome BUAA', '',
-        '还记得当年的校园工具吗？写一段回忆、复现一个旧问题，或帮忙改一条标签，都可以从这里开始。', '',
-        '| 共建方向 | 可以先做的事 | 已整理 |',
-        '| --- | --- | ---: |',
-        *[f'| [{s["label"]}]({PAGES}#{key}) | {s["prompt"]} | {counts[key]} 条 |'
-          for key, s in SECTIONS.items()], '',
-        f'[在 GitHub 读共建清单](COMMUNITY.md) · [查看待核对的提议]({QUEUE}) · [投稿与审核流程](CONTRIBUTING.md)', '',
-        f'已为 {covered} 个仓库初步整理标签。可以[按校区、平台、人群和主题筛选]({PAGES}#filters)，'
-        '再点仓库旁的「校对」提出修改。新提议经维护者核对后收录。', '',
-        '## 维护招募栏', '',
-        f'想帮忙更新食堂价格、核对新生指南，或为下一届整理课程笔记？这里有 {board_summary(board)}。', '',
-        *([f'{calls}在项目说明中列出了招募或加入方式。', ''] if calls else []),
-        '招募栏区分原项目招募、欢迎贡献、本站建议和待确认的历史招募。每项都列出建议周期、第一步和原文。', '',
-        f'**[在线筛选维护任务]({PAGES}#recruit)** · [在 GitHub 阅读完整清单](RECRUIT.md) · [发布或更正招募]({FORM})', '',
-        '## 分类导航', '', *navigation(rows), '',
-        '## GitHub Star 前 15 名', '', *table(rows[:15]), '',
+        f'**[仓库榜单]({PAGES})**　/　**[子项目维护]({PAGES}#recruit)**　/　**[项目维护]({PAGES}#maintain)**', '',
+        '## 仓库榜单', '',
+        f'[在线搜索与筛选]({PAGES}#filters) · [全部 Star 排名](RANKING.md) · [按分类浏览](CATEGORIES.md) · '
+        f'[下载离线搜索页]({HOME}/raw/refs/heads/main/docs/index.html)', '',
+        '### 常用入口', '', ' · '.join(shortcuts), '',
+        '### 老项目去哪了？', '',
+        f'- **[兄弟救一下]({PAGES}#repair)** · {counts["repair"]} 个。需求还在，找人迁移旧数据、适配新平台或修好关键功能。',
+        f'- **[兄弟走好 · 赛博纪念堂]({PAGES}#museum)** · {counts["museum"]} 个。原用途已经结束，按退场原因整理旧作，记下作者当年的贡献。', '',
+        '老项目仍保留原始 Star 名次。归档、低星或长时间没有更新，都不足以决定一个项目的去向。', '',
+        '### 分类导航', '', *navigation(rows), '',
+        '### GitHub Star 前 15 名', '', *table(rows[:15]), '',
         f'[查看全部 {len(rows)} 个仓库的排名 →](RANKING.md)', '',
-        '## 如何使用这份清单', '',
+        '## 子项目维护', '',
+        f'想给收录的项目贡献代码、更新指南或按学年整理资料？目前有 {board_summary(board)}。', '',
+        *([f'{calls}在项目说明中列出了招募或加入方式。', ''] if calls else []),
+        '各条目区分原项目招募、欢迎贡献、本站建议和待确认的历史招募。参与方式以原作者说明为准。', '',
+        f'[查找维护任务]({PAGES}#recruit) · [在 GitHub 查看](RECRUIT.md) · [发布或更正招募]({FORM})', '',
+        '## 项目维护', '',
+        f'参与维护 **Awesome BUAA 这份目录**。从[项目维护页]({PAGES}#maintain)挑一件事，提交后由维护者核对。', '',
+        f'- **持续收新**　每周[检索新线索]({DISCOVERY})，当前有 {len(community["candidates"])} 个初筛候选。欢迎[补充漏收项目]({PROJECT_FORM})。',
+        f'- **校对分类**　已为 {covered} 个仓库初步整理标签。可以[按校区、平台、人群和主题筛选]({PAGES}#filters)，'
+        f'或从 [{counts["classify"]} 个校对案例]({PAGES}#classify)开始。',
+        '- **整理老项目**　根据实际用途、迁移难度和停服依据，提出复活或纪念建议。证据不足的先保留原分类。', '',
+        f'[查看维护清单](COMMUNITY.md) · [待审核的提议]({QUEUE}) · [投稿与审核流程](CONTRIBUTING.md)', '',
+        '### 如何使用这份清单', '',
         f'- **查找项目**　打开[在线搜索页]({PAGES})，按 `/` 搜索仓库名、作者或用途。可以输入“食堂”“电费”或“课表 Android”，再按分类筛选、隐藏已归档项目，或按最近推送排序。',
         '- **理解排名**　' + note + 'Star 反映关注度，项目是否适配当前校内系统请查阅原仓库。',
         '- **使用前**　这里是非官方索引。历史资料、课程原型和停服项目也可能在列。涉及账号、课件、选课或预约时，请先检查权限、凭据处理方式和学校规定。',
@@ -123,7 +131,9 @@ def render(projects, snapshot):
     ]
     ranking = [
         NOTICE, '# GitHub Star 总榜', '', '[首页](README.md) · [分类索引](CATEGORIES.md)', '',
-        status, '', note, '', '点击项目名查看原仓库，点击分类查看同类项目。', '',
+        status, '', note, '',
+        f'[兄弟救一下]({PAGES}#repair) · [兄弟走好 · 赛博纪念堂]({PAGES}#museum) · [提交维护建议]({PAGES}#maintain)', '',
+        '点击项目名查看原仓库，点击分类查看同类项目。', '',
     ]
     chunks = [rows[i:i + 100] for i in range(0, len(rows), 100)]
     ranking.extend([' · '.join(f"[{a[0]['rank']}–{a[-1]['rank']}](#rank-{a[0]['rank']})" for a in chunks), ''])
@@ -134,7 +144,7 @@ def render(projects, snapshot):
     categories = [
         NOTICE, '# 分类索引', '', '[首页](README.md) · [Star 总榜](RANKING.md)', '',
         status, '', note, '',
-        f'[按细分标签筛选与校对]({PAGES}#filters) · [参与共建](COMMUNITY.md)', '',
+        f'[按细分标签筛选与校对]({PAGES}#filters) · [项目维护](COMMUNITY.md)', '',
         '标签来自仓库简介和原文，部分信息有待校对。未标注的范围请以项目说明为准。', '',
         *navigation(rows), '',
     ]

@@ -2,15 +2,36 @@
 
 发现漏收的仓库、过时说明、同名替换或失效链接，可以[提交线索](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=project.yml)。请给出公开仓库地址、与北航的联系、主要用途，以及能支持这段说明的项目页或 README。不要提交账号、学号、令牌、群邀请码或私人资料。
 
-## 一起共建
+## 三个入口
 
-从[共建清单](COMMUNITY.md)挑一个项目，或者直接[提新线索](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=community.yml)。没有编程经验也能参加。先看看[待核对的提议](https://github.com/EthanHuangEbor/awesome-buaa/issues?q=is%3Aissue%20is%3Aopen%20in%3Atitle%20%E5%85%B1%E5%BB%BA)，已有讨论可以直接补充。请保留标题中的「共建」，方便大家找到它。
+| 入口 | 你可以做什么 |
+| --- | --- |
+| [仓库榜单](https://ethanhuangebor.github.io/awesome-buaa/) | 搜索、筛选、看 Star 排名和老项目的去向 |
+| [子项目维护](https://ethanhuangebor.github.io/awesome-buaa/#recruit) | 直接给已收录的项目贡献代码、校对指南、按学期整理资料，或发布维护招募 |
+| [项目维护](https://ethanhuangebor.github.io/awesome-buaa/#maintain) | 和我们一起维护 Awesome BUAA 目录，发现新仓库、改进分类、评估老项目 |
 
-| 方向 | 适合提交什么 | 收录前核对什么 |
+## 项目维护
+
+[维护清单](COMMUNITY.md) · [补充新仓库](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=project.yml) · [分类校对或老项目分流](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=community.yml) · [公开提议](https://github.com/EthanHuangEbor/awesome-buaa/issues)
+
+### 持续收新
+
+每周一北京时间 07:47，[检索工作流](https://github.com/EthanHuangEbor/awesome-buaa/actions/workflows/discover.yml)通过 GitHub 搜索近 8 天新建、近 30 天有推送的公开仓库。按名称和 GitHub 仓库 ID 查重，排除已知项目、空仓库、已归档项目及普通 Fork。每次查询最多取 100 条，按校园生活相关的线索筛出最多 12 项，写入当次运行摘要。搜索有遗漏，也欢迎人工推荐。
+
+1. 看运行摘要、公开提议和原仓库，核对北航关联、用途、作者与是否重复。将值得继续核实的项目整理到 [data/candidates.tsv](data/candidates.tsv)，填入原仓库名、拟归类 ID、用途、待核问题、固定来源、初筛日期。
+2. 结合公开原文和贡献者的补充，记录收录理由、分类与待核点。候选只在项目维护页展示，不参与 Star 排名。
+3. 负责人确认后，将候选从候选表移到项目清单，补充标签并刷新快照。未确认的项目留在待审区。只读检索不会修改清单或自动发 Issue。
+
+### 分类校对和老项目分流
+
+先看[细分筛选](https://ethanhuangebor.github.io/awesome-buaa/#filters)和[校对案例](https://ethanhuangebor.github.io/awesome-buaa/#classify)，对照原文修订主分类、校区、平台、人群与主题，区分课程原型、计划功能和当前支持的功能。
+
+对于榜单中的老项目，保留原有分类与总榜名次，再按使用价值标记去向。两个去向互斥，证据不足时先不标记。仅凭低 Star、长时间没推送、GitHub 归档或一次运行失败，不能判断项目已经失去实用价值。
+
+| 去向 | 判断依据 | 怎样跟进 |
 | --- | --- | --- |
-| [赛博纪念馆](https://ethanhuangebor.github.io/awesome-buaa/#museum) | 当年的使用经历、解决的问题、旧版说明或后继项目 | 给原作者和项目留出处。区分亲历、公开记录和待核实的说法。最近推送、归档和停服是三件事 |
-| [修复接力](https://ethanhuangebor.github.io/awesome-buaa/#repair) | 一次复现记录、一页安装勘误、一张交互草图或一份补丁 | 记录日期、版本、最小步骤、预期和结果。未复现也有价值。声称已修复时附可复验的版本或合并记录 |
-| [分类校对](https://ethanhuangebor.github.io/awesome-buaa/#classify) | 错误的校区、遗漏的平台、适用年级或更准确的用途 | 给出原文、建议写法和对应的公开说明。平台支持、项目原型和计划中的功能要区分 |
+| [兄弟救一下](https://ethanhuangebor.github.io/awesome-buaa/#repair) | 需求还在，迁移数据、更新依赖或替换平台后有机会继续使用 | 提出一个能验证的迁移方案。可复用的版本经确认后撤掉复活标记，并补充新入口 |
+| [兄弟走好 · 赛博纪念堂](https://ethanhuangebor.github.io/awesome-buaa/#museum) | 原用途已经结束，存在停服、系统换代或旧版完全被替代的依据，值得留存历史 | 按退场原因分组，保留作者、贡献和出处。发现仍有实际价值时重新评估，可撤下或转入复活清单 |
 
 **举个例子**　「北航漫游」原来只标学院路，[原文](https://github.com/GGGengXXX/BUAA-Atlas/blob/75a7752ad960a539258802322774ff5e30cae19b/README.md?plain=1#L1-L10)还列出了沙河。把校区改成「学院路、沙河」，就能让两个校区的同学都找到它。一次这样的更正就算一份贡献。
 
@@ -51,7 +72,7 @@ GitHub 索引、仓库可见性和名称随时可能变化。没有在公开元�
 2. 仓库重命名时展示 GitHub 返回的新全名。若原路径被其他仓库占用或两条记录指向同一 ID，更新停止，需先人工核实。
 3. 无法公开访问或 Git 历史为空的仓库暂时退出榜单。正常的零 Star 项目保留。GitHub 接口报错或超过一成项目同时缺失时，整批更新停止，保留上次成功快照。
 
-## 维护招募栏
+## 子项目维护
 
 [在线查看招募](https://ethanhuangebor.github.io/awesome-buaa/#recruit) · [在 GitHub 阅读清单](RECRUIT.md) · [参与、发布、更正或撤下招募](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml)
 
@@ -66,10 +87,10 @@ GitHub 索引、仓库可见性和名称随时可能变化。没有在公开元�
 
 建议每学期开学前复查一次。招募结束、来源变化或作者要求下架时，修改或移除对应行。每周刷新会跟随仓库改名，跳过已归档或不可访问的仓库，保留上次人工核对日期。
 
-## 编辑共建数据
+## 编辑榜单维护数据
 
-- [data/community.tsv](data/community.tsv) 每个仓库每个分区一行，同一项目可以既有历史故事也有修复任务。依次填写原仓库名、分区、状态、标题、事实说明、参与任务、依据、人工核对日期。分区使用 `museum`、`repair` 或 `classify`。状态取值见 [scripts/community.py](scripts/community.py) 中的 `STATES`。
-- 依据使用原仓库固定版本链接中 `/blob/` 后的部分（含文件名与行范围），或填写 `issues/335`、`pull/123` 一类相对路径。日期写为 `YYYY-MM-DD`。宣布已修复时，将依据更新为对应的修复记录，并说明验证环境。无法公开访问的项目在下次成功刷新后暂时隐藏。
+- [data/community.tsv](data/community.tsv) 每个仓库每个分区一行，同一老项目只能有一个去向。依次填写原仓库名、分区、状态、标题、事实说明、参与任务、依据、人工核对日期。分区使用 `museum`、`repair` 或 `classify`。状态取值见 [scripts/community.py](scripts/community.py) 中的 `STATES`。
+- 依据使用原仓库固定版本链接中 `/blob/` 后的部分（含文件名与行范围），或填写 `issues/335`、`pull/123` 一类相对路径。日期写为 `YYYY-MM-DD`。确认复活后，在原讨论留下修复记录和验证环境，移除对应的待复活条目。无法公开访问的项目在下次成功刷新后暂时隐藏。
 - [data/tags.tsv](data/tags.tsv) 在主分类之外提供交叉筛选。每行依次为仓库名、校区、平台、人群、主题。每个维度可以留空或用顿号分隔多项，优先沿用已有名称。新增标签随构建进入筛选菜单。暂时没有标签的仓库仍保留在总榜。
 - 首轮标签主要依据已有中文简介整理，部分项目回查了 README。每周的 Star 刷新不会改变人工标签和核对日期。请勿仅按 Star、最近推送或年限判断项目是否还可用。
 
@@ -85,7 +106,7 @@ python3 -m unittest discover -s scripts
 python3 scripts/build.py --check
 ```
 
-只改共建条目、标签、招募栏、已有项目的简介或展示样式时，将第一条命令换成 `python3 scripts/build.py` 即可用现有快照离线重建，无需登录。首页、总榜、分类索引、共建清单、招募栏和[在线搜索页](https://ethanhuangebor.github.io/awesome-buaa/)都由脚本生成。网页模板在 [scripts/index.template.html](scripts/index.template.html)，生成的 [docs/index.html](docs/index.html) 也能下载后离线使用。
+只改候选、老项目去向、标签、子项目招募、已有项目的简介或展示样式时，将第一条命令换成 `python3 scripts/build.py` 即可用现有快照离线重建，无需登录。首页、总榜、分类索引、项目维护清单、子项目维护清单和[在线搜索页](https://ethanhuangebor.github.io/awesome-buaa/)都由脚本生成。网页模板在 [scripts/index.template.html](scripts/index.template.html)，生成的 [docs/index.html](docs/index.html) 也能下载后离线使用。
 
 [更新工作流](.github/workflows/ranking.yml)计划每周一北京时间 07:17 刷新已有项目，也可以在 Actions 中手动运行。推送到 `main` 或刷新榜单成功后，工作流会将 `docs/` 发布到 GitHub Pages。拉取请求只运行离线检查。新增项目由维护者核对后加入清单。
 

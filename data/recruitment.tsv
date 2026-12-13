@@ -8,7 +8,7 @@ houchenfeng/qihang-showcase	archive	贡献	启航 AI 俱乐部作品集	每次�
 TheBloodthirster/BUAA_Course_Sharing	archive	贡献	跨院系课程资料库	每学期末	补一门其他院系的课程，按学院、学期和课程名整理有权分享的资料，通过 PR 投稿。	2026-12-13	e451dbd3db6ce173e3f8d3d898f588e26c6b4a13/README.md?plain=1#L39-L44
 buaahub/awesome-buaa	update	贡献	北航工具与脚本目录	每学期初	复查一个栏目，列出失效链接、迁移地址或新增工具，附项目主页和核对日期。	2026-12-13	8df74e85c5cedf3e10c5a6c7ff94f1f561acc49e/README.md?plain=1#L5-L7
 BUAASubnet/UBAA	update	贡献	智慧北航跨平台客户端	每次版本更新	在自己的设备上复查一项常用功能，反馈系统版本、复现步骤和期望结果，移除账号信息。	2026-12-13	28b106408b6b42c6e22d0de64d0cc502e0539faf/README.md?plain=1#L83-L89
-BHOSC/BUAAthesis	update	贡献	毕业论文 LaTeX 模板	每年毕业季前	用最小示例核对当年排版要求，附规范出处、编译环境和具体差异。	2026-12-13	e969b76e9e4668e7e6a1ecd7cbc1c98d19b91342/README.md?plain=1#L7-L9
+BHOSC/BUAAthesis	update	贡献	毕业论文 LaTeX 模板	每年毕业季前	用一张表和两段虚构正文核对表格前后的字重，附 TeX 版本和结果，参见原仓库 Issue 335。	2026-12-13	e969b76e9e4668e7e6a1ecd7cbc1c98d19b91342/README.md?plain=1#L7-L9
 GFCYqw/Fengrubei_LaTeX_Template	update	贡献	冯如杯论文模板	每届赛题发布后	按本届赛道要求复查封面、页边距或参考文献样式，附公开通知和最小示例。	2026-12-13	675ef67fa2a1b5338bb370d7371e1b112b50bb48/README.md?plain=1#L73-L79
 AccSrd/BUAA_Course_Automation	archive	贡献	自动化专业课程资料	每学期末	补一份自写的专业课笔记，注明开课学期、教材版次和相对往年的变化。	2026-12-13	8da8dd8fa95bfef4eabed58e1d38b14feb6549bb/README.md?plain=1#L5-L7
 AwayGithub/BUAA-EE-Courses	archive	贡献	电子信息工程课程笔记	每学期末	选一门目录尚未覆盖的课，按章节整理自己的笔记和勘误，先在原项目留言。	2026-12-13	853144bfb4d7ff93fae36b638ff054aa4444a6c5/README.md?plain=1#L3-L7
@@ -22,3 +22,5 @@ moranfeixiang/BUAATable	update	建议	系号与学院名称对照表	每学年�
 kvenux/beihangtmc	archive	建议	英文演讲俱乐部十年档案	每年复查	从 2014–2023 年中挑一年，检查例会目录、日期和文章链接，只提交缺项清单。	2026-12-13	2aafaeeb332945a9856c4fa3d8a9b286c15cceea/README.md?plain=1#L1-L10
 JiaYang-BUAA/beihang-campus-v4	update	建议	三校区校园导览地图	每学期开学	参照公开校区地图复核一栋楼的名称与用途，附来源、校区和核对日期。	2026-12-13	0acadd463b9179af8566e36e60a7904d4110fcf3/README.md?plain=1#L1-L5
 C7H8N4O2-1118/BUAA_physics_undergraduate	archive	建议	物理学院专业课索引	每学期末	核对一门专业课的历年目录，标注适用方向、课程版本和缺漏年份，保留往届索引。	2026-12-13	803b60bf158ee766e32978fa5ec50c55d8d29933/README.md?plain=1#L1-L5
+BUAAVolunteer/BuaaVolunteer	update	建议	给蓝协小程序画一版更清楚的表单	每次版本更新	只用假数据画出确认、取消两条路径。提交调整前后的草图，说明每个按钮点下去会发生什么。	2026-12-13	5f9f6467309e0d73e599287793683f3f15359e23/README.md?plain=1#L400-L405
+ShoodingJilly/TimeTable	update	建议	课表的 iOS 适配	每次版本更新	在模拟器内用虚构数据试一次添加课程和重启读取。记录环境、构建步骤和首个阻塞点，无需上架。	2026-12-13	49db23b26311be13ee3702ba7562673ca8aacce1/README.md?plain=1#L129-L134

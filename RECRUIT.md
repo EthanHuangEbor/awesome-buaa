@@ -1,18 +1,18 @@
 <!-- 由 scripts/build.py 生成。请编辑 data/recruitment.tsv。 -->
-# 维护招募栏
+# 子项目维护
 
 [在线筛选](https://ethanhuangebor.github.io/awesome-buaa/#recruit) · [发起、更正或撤下招募](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml) · [返回首页](README.md)
 
-想先做一件小事？可以去[赛博纪念馆](COMMUNITY.md#museum)补故事，去[修复接力](COMMUNITY.md#repair)复查旧问题，或参加[分类校对](COMMUNITY.md#classify)。
+本页的任务面向收录的各个仓库。要补充新仓库、修订榜单分类或评估老项目，请去[项目维护](COMMUNITY.md)。
 
-11 个持续更新项目、12 个持续归档项目。持续更新侧重核对现状，持续归档侧重按学期、年份或版本保留资料。
+13 个持续更新项目、12 个持续归档项目。持续更新侧重核对现状，持续归档侧重按学期、年份或版本保留资料。
 
 - **原项目招募** 的说明中有招募或加入方式。**欢迎贡献** 的项目接受投稿、纠错或代码贡献。
 - **本站建议** 来自编辑整理，原作者未在所引原文中招募。**历史招募** 请先确认是否仍有效。
 - 周期和第一步由本站建议。核对日期指人工阅读原文的时间。请在参与前确认原项目的最新要求。
 - 可按原项目说明直接贡献，或点「我想参与」在 Awesome BUAA 公开留言找同伴。加入项目需由原作者确认。请只分享有权公开的材料，勿提交个人信息。
 
-## 持续更新 · 11
+## 持续更新 · 13
 
 | 项目 | 来源与核对日期 | 建议周期 | 可以先做什么 | 参与 |
 | --- | --- | --- | --- | --- |
@@ -20,13 +20,15 @@
 | [食堂档口与菜品](https://github.com/ZhuangHT-1201/buaa-today-food)<br>ZhuangHT-1201/buaa-today-food | [欢迎贡献](https://github.com/ZhuangHT-1201/buaa-today-food/blob/8c4bd787899f8eae3c379972f65b2fe57d1a2687/README.md?plain=1#L134-L145)<br>2026-12-13 | 每学期开学 | 核对一个窗口的菜品和价格，记录校区、日期及公开来源，把估价单独标出。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20ZhuangHT-1201%2Fbuaa-today-food&repository=https%3A%2F%2Fgithub.com%2FZhuangHT-1201%2Fbuaa-today-food) |
 | [北航工具与脚本目录](https://github.com/buaahub/awesome-buaa)<br>buaahub/awesome-buaa | [欢迎贡献](https://github.com/buaahub/awesome-buaa/blob/8df74e85c5cedf3e10c5a6c7ff94f1f561acc49e/README.md?plain=1#L5-L7)<br>2026-12-13 | 每学期初 | 复查一个栏目，列出失效链接、迁移地址或新增工具，附项目主页和核对日期。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20buaahub%2Fawesome-buaa&repository=https%3A%2F%2Fgithub.com%2Fbuaahub%2Fawesome-buaa) |
 | [智慧北航跨平台客户端](https://github.com/BUAASubnet/UBAA)<br>BUAASubnet/UBAA | [欢迎贡献](https://github.com/BUAASubnet/UBAA/blob/28b106408b6b42c6e22d0de64d0cc502e0539faf/README.md?plain=1#L83-L89)<br>2026-12-13 | 每次版本更新 | 在自己的设备上复查一项常用功能，反馈系统版本、复现步骤和期望结果，移除账号信息。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20BUAASubnet%2FUBAA&repository=https%3A%2F%2Fgithub.com%2FBUAASubnet%2FUBAA) |
-| [毕业论文 LaTeX 模板](https://github.com/BHOSC/BUAAthesis)<br>BHOSC/BUAAthesis | [欢迎贡献](https://github.com/BHOSC/BUAAthesis/blob/e969b76e9e4668e7e6a1ecd7cbc1c98d19b91342/README.md?plain=1#L7-L9)<br>2026-12-13 | 每年毕业季前 | 用最小示例核对当年排版要求，附规范出处、编译环境和具体差异。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20BHOSC%2FBUAAthesis&repository=https%3A%2F%2Fgithub.com%2FBHOSC%2FBUAAthesis) |
+| [毕业论文 LaTeX 模板](https://github.com/BHOSC/BUAAthesis)<br>BHOSC/BUAAthesis | [欢迎贡献](https://github.com/BHOSC/BUAAthesis/blob/e969b76e9e4668e7e6a1ecd7cbc1c98d19b91342/README.md?plain=1#L7-L9)<br>2026-12-13 | 每年毕业季前 | 用一张表和两段虚构正文核对表格前后的字重，附 TeX 版本和结果，参见原仓库 Issue 335。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20BHOSC%2FBUAAthesis&repository=https%3A%2F%2Fgithub.com%2FBHOSC%2FBUAAthesis) |
 | [冯如杯论文模板](https://github.com/GFCYqw/Fengrubei_LaTeX_Template)<br>GFCYqw/Fengrubei_LaTeX_Template | [欢迎贡献](https://github.com/GFCYqw/Fengrubei_LaTeX_Template/blob/675ef67fa2a1b5338bb370d7371e1b112b50bb48/README.md?plain=1#L73-L79)<br>2026-12-13 | 每届赛题发布后 | 按本届赛道要求复查封面、页边距或参考文献样式，附公开通知和最小示例。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20GFCYqw%2FFengrubei_LaTeX_Template&repository=https%3A%2F%2Fgithub.com%2FGFCYqw%2FFengrubei_LaTeX_Template) |
 | [计算机组成原理资源导航](https://github.com/awesome-buaa-cs/awesome-buaa-co)<br>awesome-buaa-cs/awesome-buaa-co | [欢迎贡献](https://github.com/awesome-buaa-cs/awesome-buaa-co/blob/a8d817204eab0e308320d389364b78c874d1da86/README.md?plain=1#L108-L116)<br>2026-12-13 | 每轮开课前 | 检查一组教程或实验工具是否匹配本学期课程，补上适用年份和原始链接。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20awesome-buaa-cs%2Fawesome-buaa-co&repository=https%3A%2F%2Fgithub.com%2Fawesome-buaa-cs%2Fawesome-buaa-co) |
 | [航启首页跨平台适配](https://github.com/osMrPigHead/abuu-start)<br>osMrPigHead/abuu-start | [欢迎贡献](https://github.com/osMrPigHead/abuu-start/blob/bab3b60fe2138c433fac4ecffa0be6c1735583fd/README.md?plain=1#L32-L35)<br>2026-12-13 | 每次版本更新 | 在 macOS 或 Linux 复核构建步骤，记录系统、依赖版本和可复现的问题。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20osMrPigHead%2Fabuu-start&repository=https%3A%2F%2Fgithub.com%2FosMrPigHead%2Fabuu-start) |
 | [计算机学院新生手册](https://github.com/BUAA-SCSE-Survival-Manual/BUAA-SCSE-Survival-Manual)<br>BUAA-SCSE-Survival-Manual/BUAA-SCSE-Survival-Manual | [欢迎贡献](https://github.com/BUAA-SCSE-Survival-Manual/BUAA-SCSE-Survival-Manual/blob/6ba85d4e075b04795c4abdd88977b5f461c15a17/%E5%8F%82%E4%B8%8E%E9%A1%B9%E7%9B%AE.md?plain=1#L70-L75)<br>2026-12-13 | 每年迎新前 | 复核一篇入学或选课经验，注明对应年级，在旧经验旁补上现行政策的公开出处。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20BUAA-SCSE-Survival-Manual%2FBUAA-SCSE-Survival-Manual&repository=https%3A%2F%2Fgithub.com%2FBUAA-SCSE-Survival-Manual%2FBUAA-SCSE-Survival-Manual) |
 | [系号与学院名称对照表](https://github.com/moranfeixiang/BUAATable)<br>moranfeixiang/BUAATable | [本站建议](https://github.com/moranfeixiang/BUAATable/blob/d6af0975f81d29df0fe940c45582588c5471d22b/README.md?plain=1#L3-L11)<br>2026-12-13 | 每学年开学 | 对照公开校务通知核查学院更名和书院归属，保留新旧名称、变更年份和出处。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20moranfeixiang%2FBUAATable&repository=https%3A%2F%2Fgithub.com%2Fmoranfeixiang%2FBUAATable) |
 | [三校区校园导览地图](https://github.com/JiaYang-BUAA/beihang-campus-v4)<br>JiaYang-BUAA/beihang-campus-v4 | [本站建议](https://github.com/JiaYang-BUAA/beihang-campus-v4/blob/0acadd463b9179af8566e36e60a7904d4110fcf3/README.md?plain=1#L1-L5)<br>2026-12-13 | 每学期开学 | 参照公开校区地图复核一栋楼的名称与用途，附来源、校区和核对日期。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20JiaYang-BUAA%2Fbeihang-campus-v4&repository=https%3A%2F%2Fgithub.com%2FJiaYang-BUAA%2Fbeihang-campus-v4) |
+| [给蓝协小程序画一版更清楚的表单](https://github.com/BUAAVolunteer/BuaaVolunteer)<br>BUAAVolunteer/BuaaVolunteer | [本站建议](https://github.com/BUAAVolunteer/BuaaVolunteer/blob/5f9f6467309e0d73e599287793683f3f15359e23/README.md?plain=1#L400-L405)<br>2026-12-13 | 每次版本更新 | 只用假数据画出确认、取消两条路径。提交调整前后的草图，说明每个按钮点下去会发生什么。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20BUAAVolunteer%2FBuaaVolunteer&repository=https%3A%2F%2Fgithub.com%2FBUAAVolunteer%2FBuaaVolunteer) |
+| [课表的 iOS 适配](https://github.com/ShoodingJilly/TimeTable)<br>ShoodingJilly/TimeTable | [本站建议](https://github.com/ShoodingJilly/TimeTable/blob/49db23b26311be13ee3702ba7562673ca8aacce1/README.md?plain=1#L129-L134)<br>2026-12-13 | 每次版本更新 | 在模拟器内用虚构数据试一次添加课程和重启读取。记录环境、构建步骤和首个阻塞点，无需上架。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20ShoodingJilly%2FTimeTable&repository=https%3A%2F%2Fgithub.com%2FShoodingJilly%2FTimeTable) |
 
 ## 持续归档 · 12
 
@@ -45,4 +47,4 @@
 | [物理学院专业课索引](https://github.com/C7H8N4O2-1118/BUAA_physics_undergraduate)<br>C7H8N4O2-1118/BUAA_physics_undergraduate | [本站建议](https://github.com/C7H8N4O2-1118/BUAA_physics_undergraduate/blob/803b60bf158ee766e32978fa5ec50c55d8d29933/README.md?plain=1#L1-L5)<br>2026-12-13 | 每学期末 | 核对一门专业课的历年目录，标注适用方向、课程版本和缺漏年份，保留往届索引。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20C7H8N4O2-1118%2FBUAA_physics_undergraduate&repository=https%3A%2F%2Fgithub.com%2FC7H8N4O2-1118%2FBUAA_physics_undergraduate) |
 | [计算机复试机试资料](https://github.com/Muyiyunzi/BUAA-CS-Codes)<br>Muyiyunzi/BUAA-CS-Codes | [历史招募，待确认](https://github.com/Muyiyunzi/BUAA-CS-Codes/blob/1dc8df7a4aad1cbda1e48083221f1fdd3216be51/README.md?plain=1#L18-L20)<br>2026-12-13 | 每年复试后 | 先确认原项目是否仍接收投稿。可为公开旧题补一组边界测试，注明年份及预期输出。 | [我想参与](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml&title=%5B%E5%8F%82%E4%B8%8E%5D%20Muyiyunzi%2FBUAA-CS-Codes&repository=https%3A%2F%2Fgithub.com%2FMuyiyunzi%2FBUAA-CS-Codes) |
 
-[招募栏维护说明](CONTRIBUTING.md) · [编辑清单](data/recruitment.tsv)
+[子项目维护说明](CONTRIBUTING.md) · [编辑清单](data/recruitment.tsv)

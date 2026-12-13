@@ -85,7 +85,6 @@
     .views { display: flex; gap: 30px; color: #d7e7ff; font-weight: 600 }
     .views a { padding: 9px 0 11px; border-bottom: 3px solid transparent }
     .views a:hover, .views [aria-current] { color: white; border-color: #ffca55 }
-    .views span { color: #422807; background: #ffda84; font-size: 12px; padding: 1px 7px; border-radius: 10px; margin-left: 5px }
 
     .toolbar {
       position: sticky;
@@ -240,6 +239,46 @@
     .task-links { margin-top: auto; border-top: 1px solid var(--rule); padding-top: 14px; gap: 8px }
     .task-links a:hover, .intro a:hover, .slug:hover { text-decoration: underline; text-underline-offset: 3px }
     .join { color: var(--blue); font-weight: 650; font-size: 14px }
+    .old-projects { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; margin-bottom: 14px; font-size: 14px }
+    .old-projects strong { color: var(--muted); font-weight: 500 }
+    .old-projects a { color: var(--blue); font-weight: 600 }
+    .old-projects a:last-child { margin-left: auto; font-weight: 500 }
+    .old-projects span { font-weight: 500; margin-left: 3px }
+    .project a.lane, .old-projects a[href="#repair"], .old-projects a[href="#museum"] {
+      display: inline-block; padding: 6px 11px; background: #e4f6ef; color: #08634d; border-radius: 6px;
+    }
+    .project a.lane { padding: 3px 7px; font-size: 12px; margin-left: 6px; white-space: nowrap }
+    .project a.lane[data-lane="museum"], .old-projects a[href="#museum"] { background: #fff2d6; color: #714409 }
+    #maintainView { padding-block: 26px 50px }
+    #maintainView a:hover, .old-projects a:hover { text-decoration: underline; text-underline-offset: 3px }
+    .jobs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; margin: 21px 0 16px }
+    .jobs section { border: 1px solid var(--rule); border-radius: 12px; padding: 20px 22px; display: flex; flex-direction: column }
+    #maintainView h3 { margin: 0; font-size: 18px; font-weight: 650 }
+    .jobs h3::before { display: inline-block; content: ""; width: 4px; height: 15px; margin-right: 10px; background: #1c68cf; border-radius: 1px }
+    .jobs section:nth-child(2) h3::before { background: #148360 }
+    .jobs section:nth-child(3) h3::before { background: #d69018 }
+    .jobs p, .triage p, .candidate p { font-size: 14px; color: #405370; line-height: 1.75; margin: 9px 0 21px }
+    .jobs section div { margin-top: auto; display: flex; gap: 9px 18px; flex-wrap: wrap }
+    .jobs a, .triage a, .candidate a { color: var(--blue); font-weight: 600; font-size: 14px }
+    .triage { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; background: #f1f6fd; padding: 17px 22px; border-radius: 10px; margin-bottom: 30px }
+    #maintainView .triage h3 { font-size: 16px }
+    .triage p, .candidate p { margin: 3px 0 0 }
+    .triage a { padding: 9px 14px; border-radius: 7px; background: var(--blue); color: white }
+    #maintainView .search { max-width: 320px; font-size: 14px }
+    #candidateHeading { font-size: 20px; white-space: nowrap }
+    #candidateCount { color: var(--muted); margin-left: 7px; font-weight: 500; font-size: 14px }
+    #candidateList { margin-top: 16px; border-top: 1px solid var(--rule) }
+    .candidate { display: grid; align-items: center; grid-template-columns: minmax(0, 0.65fr) minmax(0, 1.25fr) auto; gap: 18px; padding-block: 17px; border-bottom: 1px solid var(--rule) }
+    .candidate h3 a { font-size: 16px; overflow-wrap: anywhere }
+    .candidate small { font-size: 13px; color: var(--muted) }
+    .candidate .facts { color: var(--ink); margin: 0 }
+    .candidate .links { display: flex; gap: 7px 14px; flex-wrap: wrap }
+    .candidate .links a:first-child { color: var(--muted); font-weight: 500 }
+    .group-title { font-size: 17px; color: #704717; margin: 16px 0; display: flex; align-items: center; gap: 14px }
+    .group-title:first-child { margin-top: 0 }
+    .group-title::after { content: ""; height: 1px; background: #eedebd; flex: 1 }
+    #workTabs a[href="#repair"][aria-current] { color: #08634d; background: #e4f6ef }
+    .how a { display: inline-block; margin-bottom: 10px }
 
     #communityView { padding-block: 29px 60px }
     .work-side { position: sticky; top: 20px }
@@ -296,6 +335,11 @@
       .cat { padding: 9px 7px }
     }
     @media (max-width: 960px) {
+      .jobs { gap: 10px }
+      .jobs section { padding: 15px }
+      .jobs section div { gap: 6px 10px }
+      .candidate { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) }
+      .candidate .links { grid-column: 1 / -1 }
       :root { --bar: 159px }
       .wrap { width: 92% }
       .split { display: block }
@@ -329,6 +373,20 @@
       main { padding-top: 3px }
     }
     @media (max-width: 720px) {
+      .old-projects { margin: 10px 0; gap: 7px; font-size: 13px }
+      .old-projects strong, .old-projects a:last-child { display: none }
+      .old-projects a[href="#repair"], .old-projects a[href="#museum"] { flex: auto; text-align: center; padding: 8px 4px }
+      .jobs, .candidate { grid-template-columns: minmax(0, 1fr); gap: 10px }
+      #maintainView { padding-top: 16px }
+      .jobs { margin: 13px 0 }
+      #maintainView h3, #candidateHeading { font-size: 16px }
+      .jobs p { font-size: 13px; margin: 5px 0 10px }
+      .jobs a, .triage a, .candidate a { font-size: 13px }
+      .triage { padding: 14px; margin-bottom: 22px }
+      #maintainView .search { flex-basis: 100%; max-width: none }
+      .candidate { padding-block: 14px; gap: 8px }
+      .group-title { font-size: 15px; margin: 12px 0 }
+      #workTabs a[href="#ranking"], #workTabs a[href="#maintain"] { font-weight: 500; color: var(--muted) }
       .wrap { width: 90% }
       .art [stroke-dasharray] { display: none }
       .masthead { padding: 23px 0 11px }
@@ -458,8 +516,8 @@
     </div>
     <nav class="wrap views" aria-label="切换页面">
       <a href="#ranking" id="rankLink" aria-current="page">仓库榜单</a>
-      <a href="#museum" id="communityLink">一起共建</a>
-      <a href="#recruit" id="boardLink">维护招募栏 <span id="boardSize"></span></a>
+      <a href="#recruit" id="boardLink">子项目维护</a>
+      <a href="#maintain" id="maintainLink">项目维护</a>
     </nav>
   </header>
   <div class="toolbar" id="rankBar">
@@ -484,6 +542,12 @@
     </div>
   </div>
   <main class="wrap" id="rankingView">
+    <nav class="old-projects" aria-label="榜单中的老项目">
+      <strong>老项目</strong>
+      <a href="#repair">兄弟救一下 <span data-count="repair"></span></a>
+      <a href="#museum">兄弟走好 · 赛博纪念堂 <span data-count="museum"></span></a>
+      <a href="#maintain">参与榜单整理 →</a>
+    </nav>
     <section id="refine" aria-label="细分筛选" hidden>
       <div id="facets"></div>
       <p>点标签可筛选，再点可取消。选项数字为全站数量。标签根据简介和原文初步整理，欢迎校对。<button type="button" id="filterReset">清除细分</button></p>
@@ -508,12 +572,12 @@
   </main>
   <main id="board" class="wrap" aria-labelledby="boardTitle" hidden>
     <div class="board-head">
-      <h2 id="boardTitle">维护招募栏<span id="boardCount" role="status"></span></h2>
+      <h2 id="boardTitle">子项目维护<span id="boardCount" role="status"></span></h2>
       <a id="post" target="_blank" rel="noopener noreferrer">发布或更正招募 ↗</a>
     </div>
-    <p class="intro">任务和周期由本站建议，请先核对原项目要求。<br>
+    <p class="intro">给收录的仓库更新代码、补充指南、按学期归档资料。任务和周期由本站建议，参与前请核对原项目要求。<br>
       点「我想参与」可公开留言找同伴。<a id="guide" target="_blank" rel="noopener noreferrer">参与说明 ↗</a>
-      也可从<a href="#museum">一段回忆</a>、<a href="#repair">一次复现</a>或<a href="#classify">一条标签</a>开始。
+      想维护 Awesome BUAA 目录？去<a href="#maintain">项目维护 →</a>
     </p>
     <div class="board-bar" role="search" aria-label="查找维护任务">
       <div id="tracks" role="group" aria-label="维护方向"></div>
@@ -532,20 +596,67 @@
       <button id="boardReset" type="button">清除筛选</button>
     </div>
   </main>
+  <main id="maintainView" class="wrap" aria-labelledby="maintainTitle" hidden>
+    <div class="board-head">
+      <h2 id="maintainTitle">项目维护</h2>
+      <a id="reviewQueue" class="join" target="_blank" rel="noopener noreferrer">查看待审核提议 ↗</a>
+    </div>
+    <p class="intro">一起维护 Awesome BUAA 这份目录。大家提交线索，维护者核对来源和适用范围，确认后再更新榜单。</p>
+    <div class="jobs">
+      <section>
+        <h3>持续收新</h3>
+        <p>每周一检索近期新建和更新的公开仓库，排查重复、确认北航关联，再决定是否收录。</p>
+        <div><a id="recommend" target="_blank" rel="noopener noreferrer">补充新仓库 ↗</a>
+          <a id="reports" target="_blank" rel="noopener noreferrer">每周检索记录 ↗</a></div>
+      </section>
+      <section>
+        <h3>校对榜单分类</h3>
+        <p>从熟悉的项目开始，修订主分类和简介，补充校区、平台、适用人群和主题。</p>
+        <div><a href="#classify">待校对案例 <span data-count="classify"></span> →</a>
+          <a href="#filters">查全部标签 →</a></div>
+      </section>
+      <section>
+        <h3>整理老项目</h3>
+        <p>有迁移价值就找人接手，原用途结束就留下故事。年限和 GitHub 归档标记只作参考。</p>
+        <div><a href="#repair">兄弟救一下 <span data-count="repair"></span> →</a>
+          <a href="#museum">兄弟走好 <span data-count="museum"></span> →</a></div>
+      </section>
+    </div>
+    <section class="triage">
+      <div>
+        <h3>这个老项目还能用吗？</h3>
+        <p>附上可行的迁移方案，或能说明旧服务已经退场的原文。证据不足时保留原分类。</p>
+      </div>
+      <a id="assess" target="_blank" rel="noopener noreferrer">提交分流建议 ↗</a>
+    </section>
+    <section aria-labelledby="candidateHeading">
+      <div class="board-head">
+        <h2 id="candidateHeading">待审新仓库 <span id="candidateCount" role="status"></span></h2>
+        <label class="search"><input type="search" autocomplete="off" id="candidateQuery" aria-label="搜索待审新仓库" placeholder="搜索待审新仓库" aria-keyshortcuts="/"><kbd aria-hidden="true">/</kbd></label>
+      </div>
+      <p class="intro">以下候选已经过初筛，尚未计入 Star 排名。每周自动发现的其他线索请看检索记录中的运行摘要。</p>
+      <div id="candidateList"></div>
+      <div class="empty" id="candidateEmpty" hidden>
+        <p>暂无符合条件的候选仓库</p>
+        <button type="button" id="candidateReset">清除搜索</button>
+      </div>
+    </section>
+  </main>
   <main class="wrap split" id="communityView" hidden>
     <div class="work-side">
-      <nav id="workTabs" aria-label="共建方向"></nav>
+      <nav id="workTabs" aria-label="相关页面"></nav>
       <div class="how">
-        <h3>一起校对</h3>
-        <p>选一条感兴趣的任务，先看原文和已有提议。点击条目下的参与链接，可在本站公开提交线索。</p>
-        <p>维护者核对后再收录。请去掉个人信息，只分享有权公开的材料。</p>
+        <h3>参与项目维护</h3>
+        <p id="workPrompt"></p>
+        <p>所有建议由维护者核对。请省略个人信息，只分享有权公开的材料。</p>
+        <a href="#maintain">返回项目维护 →</a><br>
         <a id="queue" target="_blank" rel="noopener noreferrer">查看待核对的提议 ↗</a>
       </div>
     </div>
     <section aria-labelledby="workTitle">
       <div class="board-head">
         <h2 id="workTitle"></h2>
-        <a id="suggest" target="_blank" rel="noopener noreferrer">推荐项目 ↗</a>
+        <a id="suggest" target="_blank" rel="noopener noreferrer">提交建议 ↗</a>
       </div>
       <p class="intro" id="workIntro"></p>
       <div id="workBar">
@@ -630,6 +741,12 @@
       project.append(link);
       if (row.archived) project.append(element('span', 'flag', '已归档'));
       if (row.fork) project.append(element('span', 'flag', 'Fork'));
+      if (row.lane) {
+        const link = element('a', 'lane', sections[row.lane].label);
+        link.href = '#' + row.lane + '/' + row.name;
+        link.dataset.lane = row.lane;
+        project.append(link);
+      }
       project.append(element('p', 'description', row.description), tagList(row, true));
       tr.append(rank, project, element('td', 'type', catalog.categories[row.category]),
         element('td', 'stars', row.stars.toLocaleString('zh-CN')), element('td', 'updated', row.pushed || '暂无记录'));
@@ -638,7 +755,8 @@
 
     const entries = catalog.rows.map(row => ({
       row, node: makeRow(row),
-      search: normalize([row.name, row.description, catalog.categories[row.category], ...flatTags(row)].join(' '))
+      search: normalize([row.name, row.description, catalog.categories[row.category], ...flatTags(row),
+        sections[row.lane]?.label, row.lane === 'museum' ? '赛博纪念堂' : ''].join(' '))
     }));
     const filters = new Map();
     for (const [key, caption] of Object.entries(catalog.facets)) {
@@ -764,7 +882,6 @@
     }));
     get('post').href = catalog.form;
     get('guide').href = catalog.guide;
-    get('boardSize').textContent = tasks.length;
     for (const status of catalog.statuses) statusFilter.add(new Option(status, status));
     let selectedTrack = '';
     const tracks = new Map();
@@ -802,15 +919,55 @@
     });
 
     const workQuery = get('workQuery');
-    const tabs = new Map(), terms = new Map();
+    const terms = new Map();
     let activeSection = '';
-    get('queue').href = catalog.community.queue;
-    for (const [key, section] of Object.entries(sections)) {
-      const tab = element('a', '', section.label);
-      tab.href = '#' + key;
-      tab.append(element('span', '', items.filter(i => i.section === key).length));
-      tabs.set(key, tab);
-      get('workTabs').append(tab);
+    get('queue').href = get('reviewQueue').href = catalog.community.queue;
+    for (const key of ['recommend', 'reports', 'assess']) get(key).href = catalog.community[key];
+    for (const count of document.querySelectorAll('[data-count]')) {
+      count.textContent = items.filter(item => item.section === count.dataset.count).length;
+    }
+    const candidateQuery = get('candidateQuery');
+    function renderCandidates() {
+      const words = normalize(candidateQuery.value).trim().split(/\s+/).filter(Boolean);
+      const visible = catalog.community.candidates.filter(item => {
+        const search = normalize([item.name, item.category, item.description, item.check].join(' '));
+        return words.every(word => search.includes(word));
+      });
+      get('candidateCount').textContent = visible.length + ' 个';
+      get('candidateEmpty').hidden = visible.length > 0;
+      get('candidateList').replaceChildren(...visible.map(item => {
+        const card = element('article', 'candidate', '');
+        const name = element('div', '', '');
+        const title = element('h3', '', '');
+        title.append(externalLink(item.name, 'https://github.com/' + item.name));
+        name.append(title, element('small', '', item.category + ' · ' + item.checked + ' 初筛'));
+        const detail = element('div', '', '');
+        detail.append(element('p', 'facts', item.description), element('p', '', '待核　' + item.check));
+        const links = element('div', 'links', '');
+        links.append(externalLink('查看依据 ↗', item.source), externalLink('提交意见 ↗', item.submit));
+        card.append(name, detail, links);
+        return card;
+      }));
+    }
+    candidateQuery.addEventListener('input', renderCandidates);
+    get('candidateReset').addEventListener('click', () => {
+      candidateQuery.value = '';
+      renderCandidates();
+      candidateQuery.focus();
+    });
+    renderCandidates();
+
+    function workTabs(key) {
+      const tabs = key === 'classify'
+        ? [['maintain', '项目维护'], ['classify', '分类校对']]
+        : [['ranking', '全部仓库'], ['repair', sections.repair.label], ['museum', sections.museum.label]];
+      get('workTabs').replaceChildren(...tabs.map(([id, label]) => {
+        const tab = element('a', '', label);
+        tab.href = '#' + id;
+        if (id === key) tab.setAttribute('aria-current', 'page');
+        if (sections[id]) tab.append(element('span', '', items.filter(i => i.section === id).length));
+        return tab;
+      }));
     }
 
     function makeStory(item) {
@@ -834,7 +991,7 @@
       if (isMuseum) card.append(meta);
       if (item.section === 'classify') card.append(tagList(item, false));
       const prompt = element('p', 'prompt', item.task);
-      prompt.prepend(element('strong', '', isMuseum ? item.status : '可以先做'));
+      prompt.prepend(element('strong', '', isMuseum ? '征集史料' : item.section === 'repair' ? '复活思路' : '可以先做'));
       const links = element('div', 'task-links', '');
       const join = externalLink(sections[item.section].action + ' ↗', item.submit, 'join');
       join.setAttribute('aria-label', item.title + ' · ' + sections[item.section].action);
@@ -846,14 +1003,23 @@
 
     function renderStories() {
       const words = normalize(workQuery.value).trim().split(/\s+/).filter(Boolean);
-      terms.set(activeSection, workQuery.value);
+      if (!location.hash.includes('/')) terms.set(activeSection, workQuery.value);
       const visible = items.filter(item => {
         if (item.section !== activeSection) return false;
         const search = normalize([item.name, item.title, item.status, item.note, item.task,
-          item.category, item.pushed, ...flatTags(item)].join(' '));
+          item.category, item.pushed, catalog.community.hall[item.status], ...flatTags(item)].join(' '));
         return words.every(word => search.includes(word));
       });
-      get('stories').replaceChildren(...visible.map(makeStory));
+      const stories = get('stories');
+      stories.replaceChildren();
+      if (activeSection === 'museum') {
+        for (const [reason, label] of Object.entries(catalog.community.hall)) {
+          const group = visible.filter(i => i.status === reason);
+          if (group.length) stories.append(element('h3', 'group-title', label + ' · ' + group.length), ...group.map(makeStory));
+        }
+      } else {
+        stories.append(...visible.map(makeStory));
+      }
       get('workEmpty').hidden = visible.length > 0;
       get('workCount').textContent = visible.length + ' 条';
     }
@@ -865,27 +1031,29 @@
     });
     const siteTitle = document.title;
     function switchPage() {
-      const key = location.hash.slice(1);
-      const onBoard = key === 'recruit', onCommunity = tabs.has(key);
+      const [key, ...path] = location.hash.slice(1).split('/');
+      const onBoard = key === 'recruit', onCommunity = Object.hasOwn(sections, key);
+      const onMaintain = key === 'maintain';
+      get('maintainView').hidden = !onMaintain;
       get('board').hidden = !onBoard;
       get('communityView').hidden = !onCommunity;
-      get('rankingView').hidden = get('rankBar').hidden = onBoard || onCommunity;
-      for (const id of ['rankLink', 'boardLink', 'communityLink']) get(id).removeAttribute('aria-current');
-      get(onCommunity ? 'communityLink' : onBoard ? 'boardLink' : 'rankLink').setAttribute('aria-current', 'page');
+      get('rankingView').hidden = get('rankBar').hidden = onBoard || onCommunity || onMaintain;
+      for (const id of ['rankLink', 'boardLink', 'maintainLink']) get(id).removeAttribute('aria-current');
+      get(onMaintain || key === 'classify' ? 'maintainLink' : onBoard ? 'boardLink' : 'rankLink').setAttribute('aria-current', 'page');
       if (key === 'filters') showFilters(true);
-      document.title = onBoard ? '维护招募栏 · Awesome BUAA' : siteTitle;
+      document.title = onBoard ? '子项目维护 · Awesome BUAA' : onMaintain ? '项目维护 · Awesome BUAA' : siteTitle;
       if (onCommunity) {
         activeSection = key;
         const section = sections[key];
-        for (const tab of tabs.values()) tab.removeAttribute('aria-current');
-        tabs.get(key).setAttribute('aria-current', 'page');
+        workTabs(key);
         get('communityView').dataset.section = key;
-        get('workTitle').textContent = section.label;
-        document.title = section.label + ' · Awesome BUAA';
+        get('workTitle').textContent = key === 'museum' ? '赛博纪念堂' : section.label;
+        document.title = get('workTitle').textContent + ' · Awesome BUAA';
         get('workIntro').textContent = section.intro;
+        get('workPrompt').textContent = section.prompt;
         get('suggest').href = section.submit;
         get('allTags').hidden = key !== 'classify';
-        workQuery.value = terms.get(key) || '';
+        workQuery.value = path.join('/') || terms.get(key) || '';
         renderStories();
       }
     }
@@ -894,7 +1062,8 @@
       window.scrollTo(0, 0);
     });
     document.addEventListener('keydown', event => {
-      const activeSearch = !get('board').hidden ? boardQuery : get('communityView').hidden ? query : workQuery;
+      const activeSearch = !get('maintainView').hidden ? candidateQuery :
+        !get('board').hidden ? boardQuery : get('communityView').hidden ? query : workQuery;
       if (event.key === '/' && !event.isComposing && !event.ctrlKey && !event.altKey && !event.metaKey && event.target !== activeSearch) {
         event.preventDefault();
         activeSearch.focus();

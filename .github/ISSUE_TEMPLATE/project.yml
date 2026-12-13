@@ -1,6 +1,6 @@
-name: 补充或更正项目
+name: 项目维护 · 补充仓库
 description: 推荐北航相关公开仓库、反馈失效链接，或申请修正和移除条目。
-title: "[项目] "
+title: "[项目维护] 收录建议 · "
 body:
   - type: dropdown
     id: request
@@ -8,6 +8,7 @@ body:
       label: 希望做什么
       options:
         - 新增
+        - 补充待审候选的依据
         - 更正
         - 移除
     validations:

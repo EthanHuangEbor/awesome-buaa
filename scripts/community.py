@@ -4,34 +4,37 @@ import re
 from datetime import date
 from urllib.parse import quote
 
-from catalog import CATEGORIES, ROOT
+from catalog import CATEGORIES, REPO, ROOT
 from recruitment import GITHUB, HOME, PAGES
 
 FACETS = {'campus': '校区', 'platform': '平台', 'audience': '人群', 'topic': '主题'}
 SECTIONS = {
-    'museum': {
-        'label': '赛博纪念馆', 'action': '补充故事',
-        'intro': '记录一代代北航人做过的小工具。年份取自最近一次推送，不代表上线或停服时间。',
-        'prompt': '它解决了什么问题？欢迎补充公开资料、使用经历和后继项目，注明时间与出处。',
+    'classify': {
+        'label': '分类校对', 'action': '建议修改分类',
+        'intro': '维护 Awesome BUAA 的主分类和标签，核对每个项目的实际用途和适用范围。',
+        'prompt': '对照原文，指出需要改动的分类、标签或简介，并给出依据。',
     },
     'repair': {
-        'label': '修复接力', 'action': '提交复现或修补方案',
-        'intro': '从一个旧问题或适配缺口开始。先验证今天的表现，未复现也值得记录。',
-        'prompt': '请附版本、最小步骤和预期与实际结果。只用测试数据，先查原项目许可再分享补丁。',
+        'label': '兄弟救一下', 'action': '提交迁移方案',
+        'intro': '这些老项目解决的问题今天仍有人遇到。换数据、移植功能，或修好一处旧依赖，就有机会让它们重新派上用场。',
+        'prompt': '说明还值得保留什么、准备怎么改，以及怎样验证复活成功。',
     },
-    'classify': {
-        'label': '分类校对', 'action': '建议修改标签',
-        'intro': '每个仓库保留一个主分类，还可以按校区、平台、人群和主题交叉查找。',
-        'prompt': '挑一个你熟悉的项目，说明现有描述、建议改法和依据。未标注的范围还有待确认。',
+    'museum': {
+        'label': '兄弟走好', 'action': '补充史料或纠正判断',
+        'intro': '原服务关闭、系统换代，或旧工具已经并入后继项目。这里按退场原因回顾它们当年解决的问题，向作者和贡献者致谢。',
+        'prompt': '收录原用途已经结束、仅作纪念的旧项目。欢迎补充当年的故事和后继项目。',
     },
 }
+HALL = {'服务关闭': '停服的校园服务', '系统换代': '换代前的校内系统', '已有后继': '并入新项目的独立工具'}
 STATES = {
-    'museum': {'征集回忆', '已核对'},
-    'repair': {'待复现', '待适配', '已复现', '未复现', '已有方案', '已修复'},
+    'museum': set(HALL),
+    'repair': {'待复现', '待适配', '已复现', '待迁移', '已有方案'},
     'classify': {'待校对', '已校对'},
 }
+PROJECT_FORM = HOME + '/issues/new?template=project.yml'
+DISCOVERY = HOME + '/actions/workflows/discover.yml'
 FORM = HOME + '/issues/new?template=community.yml'
-QUEUE = HOME + '/issues?q=' + quote('is:issue is:open in:title 共建')
+QUEUE = HOME + '/issues?q=' + quote('is:issue is:open')
 FIELDS = ['repo', 'section', 'status', 'title', 'note', 'task', 'source', 'checked']
 # Evidence is always a public issue/PR or a specific revision in the cited repository.
 PIN = re.compile(r'[0-9a-f]{40}/(?:[\w.-]+/)*[\w.-]+\.(?:md|rst|txt|py|js|html|json|tex|ts|yml)'
@@ -84,7 +87,7 @@ def evidence(name, source):
 
 
 def proposal(section, name=''):
-    title = '[共建] ' + SECTIONS[section]['label']
+    title = '[项目维护] ' + SECTIONS[section]['label']
     if name:
         title += ' · ' + name
     return FORM + '&title=' + quote(title, safe='') + (
@@ -92,7 +95,7 @@ def proposal(section, name=''):
 
 
 def load_community(projects, repos, tags, path=ROOT / 'data/community.tsv'):
-    seen, items = set(), []
+    seen, items, destinations = set(), [], set()
     for repo, section, status, title, note, task, source, checked in read_table(path, FIELDS):
         if (repo not in projects or (repo, section) in seen
                 or status not in STATES.get(section, set())
@@ -100,6 +103,10 @@ def load_community(projects, repos, tags, path=ROOT / 'data/community.tsv'):
                 or date.fromisoformat(checked).isoformat() != checked):
             raise ValueError(f'共建条目无效或重复 {repo} {section}')
         seen.add((repo, section))
+        if section in ('repair', 'museum'):
+            if repo in destinations:
+                raise ValueError(f'老项目去向冲突 {repo}')
+            destinations.add(repo)
         metadata = repos[repo]
         name = metadata.get('name', repo)
         url = evidence(name, source)
@@ -109,37 +116,86 @@ def load_community(projects, repos, tags, path=ROOT / 'data/community.tsv'):
                           task=task, source=url, checked=checked, pushed=metadata['pushed'],
                           archived=metadata['archived'], category=CATEGORIES[projects[repo][0]],
                           tags=tags.get(repo, {}), submit=proposal(section, name)))
-    # A dated story can coexist with an invitation to adapt the same repository.
+    # Keep each retirement reason together in the memorial hall.
     items.sort(key=lambda i: (list(SECTIONS).index(i['section']),
+                              list(HALL).index(i['status']) if i['section'] == 'museum' else 0,
                               (i['pushed'] or '9999') if i['section'] == 'museum' else ''))
     return {'sections': {key: dict(section, submit=proposal(key)) for key, section in SECTIONS.items()},
-            'queue': QUEUE, 'items': items}
+            'queue': QUEUE, 'items': items, 'hall': HALL, 'recommend': PROJECT_FORM,
+            'reports': DISCOVERY, 'assess': FORM}
+
+
+def load_candidates(repos, path=ROOT / 'data/candidates.tsv'):
+    known = {k.lower() for k in repos} | {r['name'].lower() for r in repos.values() if r.get('name')}
+    known.add(HOME.removeprefix(GITHUB).lower())
+    fields = ['repo', 'category', 'description', 'check', 'source', 'checked']
+    candidates = []
+    for name, key, description, check, source, checked in read_table(path, fields):
+        if (not REPO.fullmatch(name) or name.split('/')[1] in ('.', '..') or name.lower() in known
+                or key not in CATEGORIES or date.fromisoformat(checked).isoformat() != checked
+                or any(not x.strip() or re.search(r'[|<>\[\]]', x) for x in (description, check))):
+            raise ValueError(f'无效、重复或已在榜的候选仓库 {name}')
+        known.add(name.lower())
+        form = (PROJECT_FORM + '&title=' + quote('[项目维护] 收录评审 · ' + name, safe='')
+                + '&repository=' + quote(GITHUB + name, safe=''))
+        candidates.append(dict(name=name, category=CATEGORIES[key], description=description,
+                               check=check, source=evidence(name, source), checked=checked, submit=form))
+    return candidates
+
+
+def apply_lanes(rows, community, board):
+    decisions = {i['name']: i['section'] for i in community['items']
+                 if i['section'] in ('repair', 'museum')}
+    for row in rows:
+        if row['name'] in decisions:
+            row['lane'] = decisions[row['name']]
+    if any(decisions.get(b['name']) == 'museum' for b in board):
+        raise ValueError('仅作纪念的项目不能同时招募日常维护者')
 
 
 def community_lines(community):
     lines = [
-        '<!-- 由 scripts/build.py 生成。请编辑 data/community.tsv 或 data/tags.tsv。 -->',
-        '# 一起共建 Awesome BUAA', '',
-        f'[返回首页](README.md) · [查看待核对的提议]({QUEUE}) · [贡献与审核流程](CONTRIBUTING.md) · [长期维护招募](RECRUIT.md)', '',
-        '这里收集本站的共建任务。你可以记录一件往事、复查一个问题，或只改一条标签。建议会先在本仓库公开讨论，维护者核对后再合入。', '',
-        '任务来自公开资料，原项目未必仍在维护。请勿上传账号、私人对话、真实成绩或未经授权的文件。', '',
+        '<!-- 由 scripts/build.py 生成。请编辑 data/ 下的 TSV 清单。 -->',
+        '# 项目维护 · Awesome BUAA', '',
+        f'[仓库榜单](RANKING.md) · [子项目维护](RECRUIT.md) · [在线项目维护]({PAGES}#maintain)', '',
+        '这里维护 Awesome BUAA 目录本身。收录新项目、改分类、判断老项目去向，都需要回看原始资料。'
+        '维护者核对后再合入，提交线索不会自动改变榜单。', '',
+        f'[提交新项目]({PROJECT_FORM}) · [待审核的提议]({QUEUE}) · [审核流程](CONTRIBUTING.md)', '',
+        '## 持续收录新仓库', '',
+        f'每周一北京时间 07:47 [检索公开仓库]({DISCOVERY})，在 Actions 运行摘要中生成查重后的线索。'
+        '下面是从公开资料初筛出的候选，暂不参与 Star 排名。', '',
+        '| 候选仓库 | 建议主分类 | 简介与待核事项 | 依据 |', '| --- | --- | --- | --- |',
     ]
+    for i in community['candidates']:
+        lines.append(f'| [{i["name"]}]({GITHUB}{i["name"]}) | {i["category"]} | '
+                     f'{i["description"]}<br>{i["check"]} | [原文]({i["source"]}) · '
+                     f'[提交意见]({i["submit"]}) |')
+    lines.extend(['', '## 维护榜单分类', '',
+                  f'[校对全部仓库]({PAGES}#filters) · [提交老项目的分流建议]({FORM})', '',
+                  '保留原始 Star 名次，另行标注老项目去向。仍能通过迁移恢复用途的进入[兄弟救一下](#repair)。'
+                  '原用途结束且值得留存的归入[兄弟走好 · 赛博纪念堂](#museum)。'
+                  '证据不足时保留原分类。仅凭年限、低 Star 或 GitHub 归档状态无法判定去向。', ''])
     for key, section in community['sections'].items():
         group = [i for i in community['items'] if i['section'] == key]
-        lines.extend([f'<a id="{key}"></a>', '', f'## {section["label"]} · {len(group)}', '',
-                      section['intro'] + section['prompt'], '',
-                      f'[在线浏览]({PAGES}#{key}) · [推荐其他项目]({section["submit"]})', ''])
-        if key == 'classify':
-            lines.extend([f'[在全部仓库中按标签筛选和校对]({PAGES}#filters)', ''])
+        label = section['label'] + (' · 赛博纪念堂' if key == 'museum' else '')
+        lines.extend([f'<a id="{key}"></a>', '', f'## {label} · {len(group)}', '',
+                      section['intro'], '',
+                      f'[在线浏览]({PAGES}#{key}) · [提交提议]({section["submit"]})', ''])
+        previous = None
         for i in group:
+            if key == 'museum' and i['status'] != previous:
+                previous = i['status']
+                lines.extend([f'### {HALL[previous]}', ''])
             tags = ' · '.join('、'.join(values) for values in i['tags'].values())
             archived = ' · GitHub 已归档' if i['archived'] else ''
-            lines.extend([f'### [{i["title"]}]({GITHUB}{i["name"]})', '',
+            heading = '####' if key == 'museum' else '###'
+            lines.extend([f'{heading} [{i["title"]}]({GITHUB}{i["name"]})', '',
                           f'{i["name"]} · {i["status"]}{archived} · 最近推送 {i["pushed"] or "未知"}', '',
                           i['note'], ''])
             if key == 'classify':
                 lines.extend([f'当前分类　{i["category"]} · {tags or "待补标签"}', ''])
-            lines.extend(['**可以先做**　' + i['task'], '',
+            prompt = '征集史料' if key == 'museum' else '可以先做'
+            lines.extend([f'**{prompt}**　' + i['task'], '',
                           f'[查看原文]({i["source"]})（{i["checked"]} 核对） · '
                           f'[{section["action"]}]({i["submit"]})', ''])
     return lines

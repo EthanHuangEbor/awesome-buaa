@@ -1,0 +1,6 @@
+repo	category	description	check	source	checked
+y38501148-max/buaa-c-ta-docs	labs	程序设计基础助教与同学共建的环境配置、编译纠错和出题文档。	核对开发工具版本与适用学期，区分助教资料和学生指南。	6736b0f7e42354b11007bbb95a2f785ea02b22c1/README.md?plain=1#L1-L11	2026-12-13
+bluebean-cloud/HelloCalendar	calendar	2024 年春季信息设计课程的「北航日程」微信小程序。	开源版不含校内接口，确认可独立演示的功能并标明课程原型。	bd77628d1eb2681738af2c8b601ccbbe85bf8726/README.md?plain=1#L1-L7	2026-12-13
+neolinsu/buaaDataMining	practice	北航数据挖掘学习小组按周整理的参考资料、示例代码和数据集索引。	抽查不同周次的资料入口，记录还能公开访问的原始出处。	80e7654546143ad8b265b42074ac29035a4142d0/README.md?plain=1#L1-L12	2026-12-13
+colasama/OneSchedule-WeChatMP	calendar	软件学院小学期的「One 课表」微信小程序，支持存储与导入课表。	比对仓库简介与演示说明，标出课程作品的可用范围。	c46cf7133673dc960c73f717377937d47d5f451f/README.md?plain=1#L1-L7	2026-12-13
+callmewindow/slot_machine	clubs	软件学院活动抽奖网页模板，包含表格转换脚本。	用虚构名单检查能否在本地演示，核对素材授权和前人署名。	1e3f184a6c5573d1858b13c0681b3e5777e55dcb/README.md?plain=1#L1-L15	2026-12-13

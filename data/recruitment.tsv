@@ -1,0 +1,24 @@
+repo	track	status	title	period	task	reviewed	source
+lidongjun2004/BUAA-42-library	archive	招募	42 系课程与升学资料	每学期末	选一门课，按学期整理考核构成和自己的复习笔记，或补一篇本届升学经验。	2026-12-13	354f658db307fcbc1b1937c8a999a36c3c59d08f/README.md?plain=1#L51-L58
+why20040822/BUAA-USST-Repository	archive	招募	无人系统研究院资料库	每学期末	核对一门课的资料目录，修正一处笔记错误，标注过时内容。原项目不接收出版电子书。	2026-12-13	25cf6b8672666e8a6567e1f4e85e3ef5a1407be1/README.md?plain=1#L19-L30
+Muyiyunzi/BUAA-CS-Codes	archive	历史	计算机复试机试资料	每年复试后	先确认原项目是否仍接收投稿。可为公开旧题补一组边界测试，注明年份及预期输出。	2026-12-13	1dc8df7a4aad1cbda1e48083221f1fdd3216be51/README.md?plain=1#L18-L20
+BUAA-Wjay/BUAANew	update	贡献	新生报到与宿舍指南	每年迎新前	核对一栋宿舍楼或沙河新建区域的介绍，在文首写上核对日期，标明适用校区。	2026-12-13	adc5568dfd2f55c9708a9e28f2124baa0393af3d/Readme.md?plain=1#L52-L56
+ZhuangHT-1201/buaa-today-food	update	贡献	食堂档口与菜品	每学期开学	核对一个窗口的菜品和价格，记录校区、日期及公开来源，把估价单独标出。	2026-12-13	8c4bd787899f8eae3c379972f65b2fe57d1a2687/README.md?plain=1#L134-L145
+houchenfeng/qihang-showcase	archive	贡献	启航 AI 俱乐部作品集	每次项目结项	俱乐部成员可提交项目名、一句话介绍、标签和公开仓库或演示链接。	2026-12-13	183da0f152462a5d565e05a2d506f61b43aa1322/README.md?plain=1#L105-L124
+TheBloodthirster/BUAA_Course_Sharing	archive	贡献	跨院系课程资料库	每学期末	补一门其他院系的课程，按学院、学期和课程名整理有权分享的资料，通过 PR 投稿。	2026-12-13	e451dbd3db6ce173e3f8d3d898f588e26c6b4a13/README.md?plain=1#L39-L44
+buaahub/awesome-buaa	update	贡献	北航工具与脚本目录	每学期初	复查一个栏目，列出失效链接、迁移地址或新增工具，附项目主页和核对日期。	2026-12-13	8df74e85c5cedf3e10c5a6c7ff94f1f561acc49e/README.md?plain=1#L5-L7
+BUAASubnet/UBAA	update	贡献	智慧北航跨平台客户端	每次版本更新	在自己的设备上复查一项常用功能，反馈系统版本、复现步骤和期望结果，移除账号信息。	2026-12-13	28b106408b6b42c6e22d0de64d0cc502e0539faf/README.md?plain=1#L83-L89
+BHOSC/BUAAthesis	update	贡献	毕业论文 LaTeX 模板	每年毕业季前	用最小示例核对当年排版要求，附规范出处、编译环境和具体差异。	2026-12-13	e969b76e9e4668e7e6a1ecd7cbc1c98d19b91342/README.md?plain=1#L7-L9
+GFCYqw/Fengrubei_LaTeX_Template	update	贡献	冯如杯论文模板	每届赛题发布后	按本届赛道要求复查封面、页边距或参考文献样式，附公开通知和最小示例。	2026-12-13	675ef67fa2a1b5338bb370d7371e1b112b50bb48/README.md?plain=1#L73-L79
+AccSrd/BUAA_Course_Automation	archive	贡献	自动化专业课程资料	每学期末	补一份自写的专业课笔记，注明开课学期、教材版次和相对往年的变化。	2026-12-13	8da8dd8fa95bfef4eabed58e1d38b14feb6549bb/README.md?plain=1#L5-L7
+AwayGithub/BUAA-EE-Courses	archive	贡献	电子信息工程课程笔记	每学期末	选一门目录尚未覆盖的课，按章节整理自己的笔记和勘误，先在原项目留言。	2026-12-13	853144bfb4d7ff93fae36b638ff054aa4444a6c5/README.md?plain=1#L3-L7
+Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA	archive	贡献	中法未来科技学院自学指南	每学期末	为一节法语语法或基础理科内容补原创例题、解法和出处，注明适用年级。	2026-12-13	ec5e0520154b28417ae0b8b4db456da814bdaf69/README.md?plain=1#L67-L82
+awesome-buaa-cs/awesome-buaa-co	update	贡献	计算机组成原理资源导航	每轮开课前	检查一组教程或实验工具是否匹配本学期课程，补上适用年份和原始链接。	2026-12-13	a8d817204eab0e308320d389364b78c874d1da86/README.md?plain=1#L108-L116
+osMrPigHead/abuu-start	update	贡献	航启首页跨平台适配	每次版本更新	在 macOS 或 Linux 复核构建步骤，记录系统、依赖版本和可复现的问题。	2026-12-13	bab3b60fe2138c433fac4ecffa0be6c1735583fd/README.md?plain=1#L32-L35
+BUAA-SCSE-Survival-Manual/BUAA-SCSE-Survival-Manual	update	贡献	计算机学院新生手册	每年迎新前	复核一篇入学或选课经验，注明对应年级，在旧经验旁补上现行政策的公开出处。	2026-12-13	6ba85d4e075b04795c4abdd88977b5f461c15a17/参与项目.md?plain=1#L70-L75
+awesome-buaa-cs/buaa-curriculum	archive	建议	各年级培养方案	每学年开学	按学院、专业和入学年份建立版本索引，保留旧版出处，列出本届公共课要求的变化。	2026-12-13	e33acf69ffb1dcc07db65b24c0e918f2c423c85a/README.md?plain=1#L1-L9
+Soft-Where-21/21CoreDocs	archive	建议	软件学院分学期资料	每学期末	对照一个学期的分支和课程目录，列出缺项或错链，给出可公开访问的替代链接。	2026-12-13	952b33aa09518c5419e45e59ad3af196549018c5/README.md?plain=1#L1-L10
+moranfeixiang/BUAATable	update	建议	系号与学院名称对照表	每学年开学	对照公开校务通知核查学院更名和书院归属，保留新旧名称、变更年份和出处。	2026-12-13	d6af0975f81d29df0fe940c45582588c5471d22b/README.md?plain=1#L3-L11
+kvenux/beihangtmc	archive	建议	英文演讲俱乐部十年档案	每年复查	从 2014–2023 年中挑一年，检查例会目录、日期和文章链接，只提交缺项清单。	2026-12-13	2aafaeeb332945a9856c4fa3d8a9b286c15cceea/README.md?plain=1#L1-L10
+JiaYang-BUAA/beihang-campus-v4	update	建议	三校区校园导览地图	每学期开学	参照公开校区地图复核一栋楼的名称与用途，附来源、校区和核对日期。	2026-12-13	0acadd463b9179af8566e36e60a7904d4110fcf3/README.md?plain=1#L1-L5
+C7H8N4O2-1118/BUAA_physics_undergraduate	archive	建议	物理学院专业课索引	每学期末	核对一门专业课的历年目录，标注适用方向、课程版本和缺漏年份，保留往届索引。	2026-12-13	803b60bf158ee766e32978fa5ec50c55d8d29933/README.md?plain=1#L1-L5

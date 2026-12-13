@@ -6,10 +6,12 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from urllib.parse import parse_qs, urlparse
 from unittest.mock import patch
 
 from catalog import CATEGORIES, ROOT, SNAPSHOT, fetch_batch, load_projects, ranked, refresh, serialize
 from build import render
+from recruitment import FIELDS, FORM, HOME, PAGES, load_board
 
 
 def sample(name, stars=0):
@@ -63,6 +65,35 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             fetch_batch(['c/d', 'a/b'])
 
+    def test_board_uses_current_name_and_skips_inactive_repos(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / 'board.tsv'
+            pin = 'a' * 40 + '/参与项目.md?plain=1#L5-L12'
+            row = f'a/b\tarchive\t招募\t目录\t每年\t查缺补漏\t2026-11-12\t{pin}\n'
+            path.write_text('\t'.join(FIELDS) + '\n' + row, encoding='utf-8')
+            repo = dict(name='c/d', archived=False, pushed='2026-11-30')
+            item, = load_board({'a/b': repo}, path)
+            self.assertEqual(item['name'], 'c/d')
+            self.assertIn('/c/d/blob/', item['source'])
+            self.assertIn('%E5%8F%82', item['source'])
+            self.assertEqual(item['reviewed'], '2026-11-12')
+            self.assertEqual(load_board({'a/b': dict(repo, archived=True)}, path), [])
+            self.assertEqual(load_board({'a/b': {'unavailable': True}}, path), [])
+
+    def test_board_rejects_invalid_entries(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / 'board.tsv'
+            repo = dict(name='a/b', archived=False, pushed=None)
+            pin = 'a' * 40 + '/README.md?plain=1#L1-L5'
+            row = f'a/b\tupdate\t贡献\t食堂\t每周\t核价\t2026-11-12\t{pin}\n'
+            for bad in [row * 2, row.replace('a/b', 'c/d'), row.replace('update', 'unknown'),
+                        row.replace('贡献', '未核实'), row.replace('食堂', '[链接]'),
+                        row.replace('-11-', '-13-'), row.replace(pin, 'https://example.com'),
+                        row.replace('L1-L5', 'L7-L2'), row.replace('a' * 40, 'main')]:
+                path.write_text('\t'.join(FIELDS) + '\n' + bad, encoding='utf-8')
+                with self.assertRaises(ValueError):
+                    load_board({'a/b': repo}, path)
+
     def test_all_views_and_links(self):
         projects = load_projects()
         snapshot = json.loads(SNAPSHOT.read_text(encoding='utf-8'))
@@ -80,7 +111,23 @@ class CatalogTests(unittest.TestCase):
         data = json.loads(embedded.group(1))
         self.assertEqual([r['name'] for r in data['rows']], names)
         self.assertEqual(data['categories'], CATEGORIES)
-        for file in ('README.md', 'CATEGORIES.md', 'RANKING.md'):
+        self.assertIn(PAGES + '#recruit', files['README.md'].split('## 常用入口')[0])
+        self.assertIn('href="#recruit"', files['docs/index.html'])
+        self.assertTrue((ROOT / '.github/ISSUE_TEMPLATE/recruitment.yml').is_file())
+        board = data['recruitment']
+        self.assertEqual(board, load_board(snapshot['repos']))
+        self.assertEqual(len({i['name'] for i in board}), len(board))
+        available = {row['name'] for row in items if not row['archived']}
+        for i in board:
+            self.assertIn(i['name'], available)
+            self.assertIn(f']({i["source"]})', files['RECRUIT.md'])
+            self.assertIn(f']({i["join"]})', files['RECRUIT.md'])
+            self.assertTrue(i['join'].startswith(FORM + '&'))
+            self.assertIn(HOME + '/issues/new', i['join'])
+            query = parse_qs(urlparse(i['join']).query)
+            self.assertEqual(query['repository'], ['https://github.com/' + i['name']])
+            self.assertIn(i['name'], query['title'][0])
+        for file in ('README.md', 'CATEGORIES.md', 'RANKING.md', 'RECRUIT.md'):
             for dest in re.findall(r'\]\((?!https://)([^)]+)\)', files[file]):
                 target, _, anchor = dest.partition('#')
                 if not target:

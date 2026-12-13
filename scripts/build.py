@@ -5,11 +5,9 @@ from collections import Counter
 from pathlib import Path
 
 from catalog import CATEGORIES, ROOT, SNAPSHOT, load_projects, ranked, refresh, serialize
+from recruitment import FORM, GITHUB, HOME, PAGES, TRACKS, STATUS, board_lines, board_summary, load_board
 
-GITHUB = 'https://github.com/'
-HOME = GITHUB + 'EthanHuangEbor/awesome-buaa'
-PAGES = 'https://ethanhuangebor.github.io/awesome-buaa/'
-NOTICE = '<!-- 由 scripts/build.py 生成。增删项目请编辑 data/projects.tsv。 -->'
+NOTICE = '<!-- 由 scripts/build.py 生成。请编辑 data/projects.tsv 或 data/recruitment.tsv。 -->'
 SHORTCUTS = [
     ('新生入学', 'BUAA-Wjay/BUAANew'),
     ('三校区地图', 'JiaYang-BUAA/beihang-campus-guide'),
@@ -64,6 +62,8 @@ def text(lines):
 def render(projects, snapshot):
     rows = ranked(projects, snapshot)
     repos, date = snapshot['repos'], snapshot['date']
+    board = load_board(repos)
+    calls = '、'.join(f'[{i["title"]}]({i["source"]})' for i in board if i['status'] == STATUS['招募'])
     status = f"**{len(rows)} 个公开仓库** · {len(CATEGORIES)} 个分类 · {date}（北京时间）"
     archive = sum(r['archived'] for r in rows)
     missing = len(repos) - len(rows)
@@ -77,10 +77,16 @@ def render(projects, snapshot):
         NOTICE, '# Awesome BUAA · 北航生活与学习', '',
         '从第一次到校找宿舍，到导出课表、选自习室、准备毕业答辩，按用途查找北京航空航天大学相关的 GitHub 项目。', '',
         status, '',
-        f'**[在线搜索仓库 ↗]({PAGES})**　/　[全部 Star 排名](RANKING.md)　/　[按分类浏览](CATEGORIES.md)　/　'
+        f'**[在线搜索仓库 ↗]({PAGES})**　/　**[维护招募栏 ↗]({PAGES}#recruit)**　/　'
+        '[全部 Star 排名](RANKING.md)　/　[按分类浏览](CATEGORIES.md)　/　'
         f'[下载离线搜索页]({HOME}/raw/refs/heads/main/docs/index.html)　/　'
         f'[补充项目]({HOME}/issues/new?template=project.yml)', '',
         '## 常用入口', '', ' · '.join(shortcuts), '',
+        '## 维护招募栏', '',
+        f'想帮忙更新食堂价格、核对新生指南，或为下一届整理课程笔记？这里有 {board_summary(board)}。', '',
+        *([f'{calls}在项目说明中列出了招募或加入方式。', ''] if calls else []),
+        '招募栏区分原项目招募、欢迎贡献、本站建议和待确认的历史招募。每项都列出建议周期、第一步和原文。', '',
+        f'**[在线筛选维护任务]({PAGES}#recruit)** · [在 GitHub 阅读完整清单](RECRUIT.md) · [发布或更正招募]({FORM})', '',
         '## 分类导航', '', *navigation(rows), '',
         '## GitHub Star 前 15 名', '', *table(rows[:15]), '',
         f'[查看全部 {len(rows)} 个仓库的排名 →](RANKING.md)', '',
@@ -118,10 +124,13 @@ def render(projects, snapshot):
     template = Path(__file__).with_name('index.template.html').read_text(encoding='utf-8')
     if template.count('__CATALOG__') != 1:
         raise ValueError('搜索页模板缺少唯一的数据位置')
-    data = {'date': date, 'categories': CATEGORIES,
+    data = {'date': date, 'categories': CATEGORIES, 'recruitment': board, 'form': FORM,
+            'guide': HOME + '/blob/main/RECRUIT.md',
+            'tracks': list(TRACKS.values()), 'statuses': list(STATUS.values()),
             'rows': [{k: v for k, v in r.items() if k != 'id'} for r in rows]}
     embedded = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     return {'README.md': text(top), 'RANKING.md': text(ranking), 'CATEGORIES.md': text(categories),
+            'RECRUIT.md': text(board_lines(board)),
             'docs/index.html': template.replace('__CATALOG__', embedded)}
 
 

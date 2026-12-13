@@ -1,4 +1,4 @@
-<!-- 由 scripts/build.py 生成。增删项目请编辑 data/projects.tsv。 -->
+<!-- 由 scripts/build.py 生成。请编辑 data/projects.tsv 或 data/recruitment.tsv。 -->
 # GitHub Star 总榜
 
 [首页](README.md) · [分类索引](CATEGORIES.md)
@@ -174,7 +174,7 @@
 | 146 | 8 | [FuryMartin/BUAA_WIFI](https://github.com/FuryMartin/BUAA_WIFI) | 校园网登录脚本，附树莓派和 Windows 说明 | [校园网与流量](CATEGORIES.md#network) | 2021-11-04 |
 | 147 | 8 | [hiyouga/buaa-counselor-order](https://github.com/hiyouga/buaa-counselor-order) | 预约辅导员面谈的微信小程序 | [食宿、出行与校园地图](CATEGORIES.md#daily) | 2020-07-21 |
 | 148 | 8 | [Joyful-bh/os-knowledge-graph](https://github.com/Joyful-bh/os-knowledge-graph) | 基于知识图谱的操作系统课程问答与练习助手 | [实验与课程工具](CATEGORIES.md#labs) | 2026-06-15 |
-| 149 | 8 | [Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA](https://github.com/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA) | 中法工程师学院法语语法与基础理科自学手册 | [院系资料与培养方案](CATEGORIES.md#courses) | 2026-12-13 |
+| 149 | 8 | [Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA](https://github.com/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA) | 中法未来科技学院课程资料与杭州国际校园生活指南 | [院系资料与培养方案](CATEGORIES.md#courses) | 2026-12-13 |
 | 150 | 8 | [Ocspacius/buaa-vi-logos](https://github.com/Ocspacius/buaa-vi-logos) | 多种校名和标志组合的 PNG 素材 | [汇报、简历与设计素材](CATEGORIES.md#design) | 2026-06-13 |
 | 151 | 8 | [Paradoxofmoon/ubaa](https://github.com/Paradoxofmoon/ubaa) | 基于 UBAA 的跨平台校园生活客户端 | [综合客户端与教务服务](CATEGORIES.md#campus) | 2026-12-01 |
 | 152 | 8 | [peng1999/nwpu-grade](https://github.com/peng1999/nwpu-grade) 〔归档〕 | 支持北航和西工大的成绩查询与 Telegram 通知 | [查分、绩点与毕业学分](CATEGORIES.md#grades) | 2021-09-07 |

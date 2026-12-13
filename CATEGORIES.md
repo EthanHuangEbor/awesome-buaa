@@ -1,4 +1,4 @@
-<!-- 由 scripts/build.py 生成。增删项目请编辑 data/projects.tsv。 -->
+<!-- 由 scripts/build.py 生成。请编辑 data/projects.tsv 或 data/recruitment.tsv。 -->
 # 分类索引
 
 [首页](README.md) · [Star 总榜](RANKING.md)
@@ -548,7 +548,7 @@
 | 92 | 15 | [Soft-Where-21/soft-where-21.github.io](https://github.com/Soft-Where-21/soft-where-21.github.io) | 软件学院学生会维护的学习资料网站源码 | 2026-12-01 |
 | 102 | 13 | [BUAA250606/BUAA250606Shared](https://github.com/BUAA250606/BUAA250606Shared) | 北航 250606 小班课程学习资料共享 | 2026-06-17 |
 | 130 | 10 | [LidaGuo1999/BUAA_Course](https://github.com/LidaGuo1999/BUAA_Course) | 北航课程学习资料共享仓库 | 2019-04-21 |
-| 149 | 8 | [Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA](https://github.com/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA) | 中法工程师学院法语语法与基础理科自学手册 | 2026-12-13 |
+| 149 | 8 | [Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA](https://github.com/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA) | 中法未来科技学院课程资料与杭州国际校园生活指南 | 2026-12-13 |
 | 154 | 8 | [sitoo4/BUAA-Matrix-MathStats-Review](https://github.com/sitoo4/BUAA-Matrix-MathStats-Review) | 矩阵论与数理统计期末复习资料 | 2026-06-09 |
 | 183 | 6 | [wuxiumu/My_aerospace_dream_notes](https://github.com/wuxiumu/My_aerospace_dream_notes) | 在北航学习期间整理的课程笔记 | 2019-11-09 |
 | 185 | 5 | [BUAA-AI-Research-Course-Sharing/CO-and-OS-iai](https://github.com/BUAA-AI-Research-Course-Sharing/CO-and-OS-iai) | 人工智能学院计组与操作系统课程学习材料 | 2022-03-10 |

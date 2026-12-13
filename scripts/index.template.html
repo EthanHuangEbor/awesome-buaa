@@ -23,6 +23,7 @@
       scroll-padding-top: calc(var(--bar) + 10px);
     }
     * { box-sizing: border-box }
+    [hidden] { display: none !important }
     body, h1, h2, p { margin: 0 }
     a { color: inherit; text-decoration: none }
     input, select, button { font: inherit; color: inherit }
@@ -41,7 +42,7 @@
       isolation: isolate;
       overflow: hidden;
     }
-    .masthead { position: relative; padding-block: 34px 36px }
+    .masthead { position: relative; padding-block: 32px 18px }
     .art {
       position: absolute;
       z-index: -1;
@@ -81,6 +82,10 @@
       border-radius: 8px;
     }
     .source:hover { background: #123d7c }
+    .views { display: flex; gap: 30px; color: #d7e7ff; font-weight: 600 }
+    .views a { padding: 9px 0 11px; border-bottom: 3px solid transparent }
+    .views a:hover, .views [aria-current] { color: white; border-color: #ffca55 }
+    .views span { color: #422807; background: #ffda84; font-size: 12px; padding: 1px 7px; border-radius: 10px; margin-left: 5px }
 
     .toolbar {
       position: sticky;
@@ -108,8 +113,8 @@
       cursor: text;
     }
     .search:focus-within { background: white; border-color: var(--blue); box-shadow: 0 0 0 3px #105ac81a }
-    #query { background: transparent; color: var(--ink); width: 100%; min-width: 0; border: 0; padding: 0; outline: none }
-    #query::placeholder { color: #697b94; opacity: 1 }
+    .search input { background: transparent; color: var(--ink); width: 100%; min-width: 0; border: 0; padding: 0; outline: none }
+    .search input::placeholder { color: #697b94; opacity: 1 }
     kbd { background: white; padding: 0 6px; border: 1px solid var(--rule); border-radius: 4px; font: 13px/19px monospace }
     .toggle { display: flex; align-items: center; gap: 7px; min-height: 40px }
     .toggle input { width: 16px; height: 16px; margin: 0; accent-color: var(--blue) }
@@ -177,8 +182,47 @@
     .stars, .updated { text-align: right; white-space: nowrap }
     .stars { font-weight: 650 }
     .stars::before { content: "★"; color: #e99513; font-size: 15px; margin-right: 6px }
-    #empty { text-align: center; padding: 60px 12px; color: var(--muted) }
-    #empty button { font-weight: 600; color: var(--blue); margin-top: 14px; padding: 9px 17px; background: #edf5ff; border-radius: 8px }
+    .empty { text-align: center; padding: 60px 12px; color: var(--muted) }
+    .empty button { font-weight: 600; color: var(--blue); margin-top: 14px; padding: 9px 17px; background: #edf5ff; border-radius: 8px }
+
+    #board { padding-top: 24px }
+    .board-head, .board-bar, .task-meta, .task-links {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .board-head h2 { font-size: 23px }
+    #boardCount { margin-left: 12px; font-size: 14px; font-weight: 500; color: var(--muted) }
+    #post { padding: 8px 15px; color: white; background: var(--blue); border-radius: 8px; font-size: 14px; font-weight: 600 }
+    #post:hover { background: #083b93 }
+    .intro { color: var(--muted); font-size: 14px; line-height: 1.75; margin-top: 7px }
+    .intro a { color: var(--blue); white-space: nowrap }
+    .board-bar { margin: 23px 0 19px; font-size: 14px; gap: 14px 24px }
+    .board-bar .search { max-width: 445px; margin-left: auto }
+    #tracks { display: flex; gap: 6px }
+    #tracks button {
+      color: #354b6d; padding: 9px 14px; border-radius: 8px; font-weight: 600;
+    }
+    #tracks button:hover { background: #f3f7fc }
+    #tracks [aria-pressed=true] { color: var(--blue); background: #e9f2ff }
+    #tracks span { font-size: 13px; margin-left: 7px; font-weight: 500 }
+    #cards { display: grid; gap: 18px; grid-template-columns: repeat(2, minmax(0, 1fr)) }
+    .task {
+      display: flex; flex-direction: column; border-radius: 12px; border: 1px solid #d7e1ee;
+      padding: 20px 23px 16px; overflow-wrap: anywhere;
+    }
+    .task-meta, .task-links { font-size: 13px; color: var(--muted) }
+    .task-meta { gap: 8px; justify-content: flex-start }
+    .task-meta strong { padding: 3px 9px; color: #154b9c; background: #eaf2ff; border-radius: 5px; font-weight: 600 }
+    .task-meta [data-kind="原项目招募"] { color: #006550; background: #daf7ec }
+    .task-meta [data-kind="本站建议"] { color: #465b7c; background: #eef2f8 }
+    .task-meta [data-kind^="历史"] { color: #824600; background: #fff1cf }
+    .task-meta time { margin-left: auto; font-size: 12px }
+    .task h3 { font-size: 19px; margin: 13px 0 0; line-height: 1.45 }
+    .task h3 a:hover { color: var(--blue) }
+    .slug { color: var(--muted); font-size: 13px; margin-top: 2px }
+    .task p { margin: 14px 0 18px; color: #354b6d; font-size: 15px; line-height: 1.75 }
+    .task-links { margin-top: auto; border-top: 1px solid var(--rule); padding-top: 14px; gap: 8px }
+    .task-links a:hover, .intro a:hover, .slug:hover { text-decoration: underline; text-underline-offset: 3px }
+    .join { color: var(--blue); font-weight: 650; font-size: 14px }
 
     @media (max-width: 1150px) {
       :root { --side: 215px; --gutter: 20px }
@@ -196,7 +240,7 @@
       .wrap { width: 92% }
       .split { display: block }
       aside, kbd { display: none }
-      .masthead { padding-block: 28px }
+      .masthead { padding-block: 24px 14px }
       .art { right: -6%; width: 67vw; top: 62% }
       .source { top: 18px; padding: 5px 10px }
       .toolbar .split { display: flex; flex-direction: column-reverse; gap: 10px; align-items: stretch; padding: 13px 0 9px }
@@ -207,17 +251,41 @@
       #sort { position: absolute; bottom: 10px; right: 4%; height: 32px; font-size: 14px; border: 0; color: var(--blue); padding: 0 }
       .toolbar .wrap { min-height: auto }
       h2 { font-size: 18px; line-height: 33px }
-      #query { font-size: 16px }
+      .search input { font-size: 16px }
+      .board-bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px }
+      .board-bar .search { grid-column: 1; margin: 0; max-width: none }
+      #tracks { grid-column: 1/-1; grid-row: 2 }
+      .task { padding: 16px }
+      .task-meta time { display: none }
       main { padding-top: 3px }
     }
     @media (max-width: 720px) {
       .wrap { width: 90% }
       .art [stroke-dasharray] { display: none }
-      .masthead { padding: 23px 0 20px }
+      .masthead { padding: 23px 0 11px }
+      .views { font-size: 14px; gap: 24px }
+      .views a { padding-block: 9px }
+      #board { padding-top: 16px }
+      .board-head { gap: 6px }
+      .board-head h2 { font-size: 18px }
+      #boardCount { margin-left: 7px; font-size: 13px }
+      #post { padding: 7px 9px; font-size: 13px }
+      .intro { font-size: 13px }
+      .board-bar { margin: 15px 0 13px; gap: 10px 8px }
+      .board-bar .search { padding-inline: 9px; gap: 6px }
+      #statusFilter { width: 8em; font-size: 13px; padding-inline: 5px }
+      #tracks { justify-content: space-between; gap: 2px }
+      #tracks button { font-size: 13px; padding: 9px clamp(6px, 2vw, 14px) }
+      #tracks span { font-size: 12px; margin-left: 4px }
+      #cards { grid-template-columns: minmax(0, 1fr); gap: 14px }
+      .task h3 { font-size: 17px }
+      .task p { font-size: 14px }
+      .task-meta, .task-links { font-size: 12px }
+      .join { font-size: 13px }
       .kicker { font-size: 13px; letter-spacing: .06em }
       .kicker::before { height: 11px }
       h1 { font-size: clamp(30px, 7.9vw, 42px); margin: 17px 0 13px }
-      .art { width: 380px; right: -102px; top: 54%; height: auto }
+      .art { width: 305px; right: -68px; top: 59%; height: auto }
       .source { padding: 3px 6px; gap: 4px; font-size: 12px }
       .source svg { width: 14px }
       .stats { font-size: 12px; gap: 0 8px }
@@ -240,7 +308,9 @@
       .updated::before { content: "最近推送 " }
     }
     @media (max-width: 380px) {
-      .art { width: 260px; right: -66px }
+      .art { width: 260px; right: -66px; top: 56% }
+      .stats { font-size: 11px; gap: 0 5px }
+      .stats span + span { padding-left: 6px }
       .project a { font-size: 16px }
       .controls { font-size: 13px; column-gap: 9px }
       tbody tr { column-gap: 7px }
@@ -290,7 +360,7 @@
       <p class="stats">
         <span><strong id="total"></strong> 个仓库</span>
         <span><strong id="groups"></strong> 个分类</span>
-        <span>更新于 <time id="date"></time></span>
+        <span>榜单更新于 <time id="date"></time></span>
       </p>
       <a class="source" href="https://github.com/EthanHuangEbor/awesome-buaa" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看 Awesome BUAA">
         GitHub
@@ -299,8 +369,12 @@
         </svg>
       </a>
     </div>
+    <nav class="wrap views" aria-label="切换页面">
+      <a href="#ranking" id="rankLink" aria-current="page">仓库榜单</a>
+      <a href="#recruit" id="boardLink">维护招募栏 <span id="boardSize"></span></a>
+    </nav>
   </header>
-  <div class="toolbar">
+  <div class="toolbar" id="rankBar">
     <div class="wrap split">
       <h2 id="title">仓库榜单<span id="count" role="status"></span></h2>
       <div class="controls" role="search">
@@ -320,7 +394,7 @@
       </div>
     </div>
   </div>
-  <main class="wrap split">
+  <main class="wrap split" id="rankingView">
     <aside id="categories" aria-label="按分类筛选"></aside>
     <section aria-labelledby="title">
       <table>
@@ -330,12 +404,37 @@
         </thead>
         <tbody id="results"></tbody>
       </table>
-      <div id="empty" hidden>
+      <div class="empty" id="empty" hidden>
         <p>没有符合条件的仓库</p>
         <button id="reset" type="button">清除筛选</button>
       </div>
       <noscript>请启用 JavaScript 以查看本地榜单。</noscript>
     </section>
+  </main>
+  <main id="board" class="wrap" aria-labelledby="boardTitle" hidden>
+    <div class="board-head">
+      <h2 id="boardTitle">维护招募栏<span id="boardCount" role="status"></span></h2>
+      <a id="post" target="_blank" rel="noopener noreferrer">发布或更正招募 ↗</a>
+    </div>
+    <p class="intro">任务和周期由本站建议，请先核对原项目要求。<br>
+      点「我想参与」可公开留言找同伴。<a id="guide" target="_blank" rel="noopener noreferrer">参与说明 ↗</a>
+    </p>
+    <div class="board-bar" role="search" aria-label="查找维护任务">
+      <div id="tracks" role="group" aria-label="维护方向"></div>
+      <label class="search">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5" stroke-linecap="round"/>
+        </svg>
+        <input type="search" id="boardQuery" autocomplete="off" placeholder="搜索项目或任务" aria-label="搜索项目或任务" aria-keyshortcuts="/">
+        <kbd aria-hidden="true">/</kbd>
+      </label>
+      <select id="statusFilter" aria-label="按招募来源筛选"><option value="">全部来源</option></select>
+    </div>
+    <section id="cards" aria-label="维护任务"></section>
+    <div class="empty" id="boardEmpty" hidden>
+      <p>没有符合条件的维护任务</p>
+      <button id="boardReset" type="button">清除筛选</button>
+    </div>
   </main>
   <script>
     'use strict';
@@ -352,17 +451,22 @@
       return node;
     }
 
+    function externalLink(text, url, style = '') {
+      const link = element('a', style, text);
+      link.href = url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      return link;
+    }
+
     function makeRow(row) {
       const tr = document.createElement('tr');
       const rank = element('td', 'rank' + (row.rank === 1 ? ' first top' : row.rank <= 3 ? ' top' : ''), '');
       rank.append(element('span', '', row.rank));
       const project = element('td', 'project', '');
       const [owner, repo] = row.name.split('/');
-      const link = element('a', '', repo);
+      const link = externalLink(repo, 'https://github.com/' + encodeURIComponent(owner) + '/' + encodeURIComponent(repo));
       link.prepend(element('span', 'owner', owner + '/'), document.createElement('wbr'));
-      link.href = 'https://github.com/' + encodeURIComponent(owner) + '/' + encodeURIComponent(repo);
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
       project.append(link);
       if (row.archived) project.append(element('span', 'flag', '已归档'));
       if (row.fork) project.append(element('span', 'flag', 'Fork'));
@@ -423,13 +527,94 @@
       render();
       query.focus();
     });
+    function makeCard(item) {
+      const card = element('article', 'task', '');
+      const meta = element('div', 'task-meta', '');
+      const label = element('strong', '', item.status);
+      label.dataset.kind = item.status;
+      meta.append(label, element('span', '', item.track + ' · ' + item.period));
+      if (item.pushed) {
+        const date = element('time', '', '最近推送 ' + item.pushed);
+        date.dateTime = item.pushed;
+        meta.append(date);
+      }
+      const title = element('h3', '', '');
+      const url = 'https://github.com/' + item.name;
+      title.append(externalLink(item.title, url));
+      const links = element('div', 'task-links', '');
+      const source = externalLink('原文 ↗ · ' + item.reviewed + ' 核对', item.source);
+      const join = externalLink('我想参与 ↗', item.join, 'join');
+      source.setAttribute('aria-label', '查看' + item.title + '的原文，核对日期 ' + item.reviewed);
+      join.setAttribute('aria-label', '在 Awesome BUAA 留言参与' + item.title);
+      links.append(source, join);
+      card.append(meta, title, externalLink(item.name, url, 'slug'), element('p', '', item.task), links);
+      return card;
+    }
+
+    const boardQuery = get('boardQuery'), statusFilter = get('statusFilter');
+    const tasks = catalog.recruitment.map(item => ({
+      item, node: makeCard(item),
+      search: normalize([item.name, item.title, item.status, item.track, item.period, item.task].join(' '))
+    }));
+    get('post').href = catalog.form;
+    get('guide').href = catalog.guide;
+    get('boardSize').textContent = tasks.length;
+    for (const status of catalog.statuses) statusFilter.add(new Option(status, status));
+    let selectedTrack = '';
+    const tracks = new Map();
+    for (const track of ['', ...catalog.tracks]) {
+      const button = element('button', '', track || '全部');
+      button.append(element('span', '', ''));
+      button.addEventListener('click', () => {
+        selectedTrack = track;
+        renderBoard();
+      });
+      tracks.set(track, button);
+      get('tracks').append(button);
+    }
+
+    function renderBoard() {
+      const words = normalize(boardQuery.value).trim().split(/\s+/).filter(Boolean);
+      const matches = tasks.filter(({ item, search }) =>
+        (!statusFilter.value || item.status === statusFilter.value) && words.every(word => search.includes(word)));
+      const byTrack = track => matches.filter(({ item }) => !track || item.track === track);
+      for (const [track, button] of tracks) {
+        button.setAttribute('aria-pressed', String(selectedTrack === track));
+        button.lastElementChild.textContent = byTrack(track).length;
+      }
+      const visible = byTrack(selectedTrack);
+      get('boardCount').textContent = visible.length + ' 个项目';
+      get('cards').replaceChildren(...visible.map(entry => entry.node));
+      get('boardEmpty').hidden = visible.length !== 0;
+    }
+    boardQuery.addEventListener('input', renderBoard);
+    statusFilter.addEventListener('change', renderBoard);
+    get('boardReset').addEventListener('click', () => {
+      selectedTrack = boardQuery.value = statusFilter.value = '';
+      renderBoard();
+      boardQuery.focus();
+    });
+
+    const siteTitle = document.title;
+    function switchPage() {
+      const onBoard = location.hash === '#recruit';
+      get('board').hidden = !onBoard;
+      get('rankingView').hidden = get('rankBar').hidden = onBoard;
+      get(onBoard ? 'boardLink' : 'rankLink').setAttribute('aria-current', 'page');
+      get(onBoard ? 'rankLink' : 'boardLink').removeAttribute('aria-current');
+      document.title = onBoard ? '维护招募栏 · Awesome BUAA' : siteTitle;
+    }
+    window.addEventListener('hashchange', switchPage);
     document.addEventListener('keydown', event => {
-      if (event.key === '/' && !event.isComposing && !event.ctrlKey && !event.altKey && !event.metaKey && event.target !== query) {
+      const activeSearch = get('board').hidden ? query : boardQuery;
+      if (event.key === '/' && !event.isComposing && !event.ctrlKey && !event.altKey && !event.metaKey && event.target !== activeSearch) {
         event.preventDefault();
-        query.focus();
+        activeSearch.focus();
       }
     });
+    switchPage();
     render();
+    renderBoard();
   </script>
 </body>
 </html>

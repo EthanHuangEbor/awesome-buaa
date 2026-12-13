@@ -30,6 +30,21 @@ GitHub 索引、仓库可见性和名称随时可能变化。没有在公开元�
 2. 仓库重命名时展示 GitHub 返回的新全名。若原路径被其他仓库占用或两条记录指向同一 ID，更新停止，需先人工核实。
 3. 无法公开访问或 Git 历史为空的仓库暂时退出榜单。正常的零 Star 项目保留。GitHub 接口报错或超过一成项目同时缺失时，整批更新停止，保留上次成功快照。
 
+## 维护招募栏
+
+[在线查看招募](https://ethanhuangebor.github.io/awesome-buaa/#recruit) · [在 GitHub 阅读清单](RECRUIT.md) · [参与、发布、更正或撤下招募](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml)
+
+想直接贡献时，请先读原项目的最新说明，确认接收方式、材料许可和适用学期。想找同伴时，可先查看本站已有的 [Issues](https://github.com/EthanHuangEbor/awesome-buaa/issues)，再公开留言说明想做的部分、时间范围和进展。本站的参与意向不会自动发给原作者，也不授予仓库权限。
+
+招募栏从已收录项目中选取需要反复核对或逐年积累的工作。无需额外增加榜单分类。编辑 [data/recruitment.tsv](data/recruitment.tsv) 时，每个仓库保留一行。
+
+- `repo` 使用项目清单中的原始全名。`track` 取 `update`（持续更新现状）或 `archive`（持续归档历届资料）。
+- `status` 填「招募」「贡献」「建议」或「历史」。原项目明确邀请加入维护时才填「招募」。只接受反馈或投稿的填「贡献」。编辑提出的任务填「建议」。年代较早、是否还接收参与者待确认的招募填「历史」。
+- `title`、`period`、`task` 分别写中文标题、建议复查周期和一件可以独立完成的小事。不要替原作者承诺名额、答复时间或接收结果。
+- `reviewed` 记录人工核对原文的北京时间日期。打开对应的 Markdown 源文件，复制固定版本的行链接，把 `/blob/` 后的部分写入 `source`，格式为 `40位提交哈希/README.md?plain=1#L5-L12`。当前支持仓库根目录下的 Markdown 文件。
+
+建议每学期开学前复查一次。招募结束、来源变化或作者要求下架时，修改或移除对应行。每周刷新会跟随仓库改名，跳过已归档或不可访问的仓库，保留上次人工核对日期。
+
 ## 提交改动
 
 对内容有修改时，编辑 [data/projects.tsv](data/projects.tsv)，每行依次填写 `owner/repo`、分类 ID、中文用途，中间用一个制表符分隔。分类 ID 见 [scripts/catalog.py](scripts/catalog.py)。说明尽量标明适用校区、年级、平台或原型状态，避免 Markdown 链接和表格分隔符。
@@ -42,7 +57,7 @@ python3 -m unittest discover -s scripts
 python3 scripts/build.py --check
 ```
 
-只改展示样式时，运行 `python3 scripts/build.py` 即可用现有快照离线重建。首页、总榜、分类索引和[在线搜索页](https://ethanhuangebor.github.io/awesome-buaa/)都由脚本生成。网页模板在 [scripts/index.template.html](scripts/index.template.html)，生成的 [docs/index.html](docs/index.html) 也能下载后离线使用。
+只改招募栏或展示样式时，将第一条命令换成 `python3 scripts/build.py` 即可用现有快照离线重建。首页、总榜、分类索引、招募栏和[在线搜索页](https://ethanhuangebor.github.io/awesome-buaa/)都由脚本生成。网页模板在 [scripts/index.template.html](scripts/index.template.html)，生成的 [docs/index.html](docs/index.html) 也能下载后离线使用。
 
 [更新工作流](.github/workflows/ranking.yml)计划每周一北京时间 07:17 刷新已有项目，也可以在 Actions 中手动运行。推送到 `main` 或刷新榜单成功后，工作流会将 `docs/` 发布到 GitHub Pages。拉取请求只运行离线检查。新增项目由维护者核对后加入清单。
 

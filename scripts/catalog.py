@@ -1,4 +1,4 @@
-"""Collect public GitHub metadata. Only data/projects.tsv is hand-edited."""
+"""Collect public GitHub metadata. Read the full project list from data/projects.tsv."""
 import csv
 import json
 import re

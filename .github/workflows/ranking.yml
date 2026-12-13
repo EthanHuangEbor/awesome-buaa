@@ -44,7 +44,7 @@ jobs:
       - run: python3 scripts/build.py --check
       - name: 提交生成文件
         run: |
-          git add -- README.md CATEGORIES.md RANKING.md data/stars.json docs/index.html
+          git add -- README.md CATEGORIES.md RANKING.md RECRUIT.md data/stars.json docs/index.html
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

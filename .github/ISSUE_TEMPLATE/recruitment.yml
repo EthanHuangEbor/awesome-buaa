@@ -1,0 +1,35 @@
+name: 维护招募与参与
+description: 在 Awesome BUAA 找人协作、提出参与意向，或更正、撤下招募。
+title: "[招募] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这条 Issue 将公开发布在 Awesome BUAA。参与原项目请先查看其贡献说明，按作者指定的方式沟通。
+        请勿填写学号、联系方式、群链接或凭据，也不要上传未经授权的材料。
+  - type: input
+    id: repository
+    attributes:
+      label: 原仓库地址
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: 希望做什么
+      options:
+        - 参与维护
+        - 发布招募
+        - 更正招募
+        - 撤下招募
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 任务和依据
+      description: 参与时写下愿意负责的内容和时间范围。发起招募请说明任务、更新周期、参与方式并附原项目公开链接。更正或撤下请说明原因。
+      placeholder: 例：我想在下学期开学前，核对沙河校区一个食堂的窗口和价格。
+    validations:
+      required: true

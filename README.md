@@ -1,15 +1,25 @@
-<!-- 由 scripts/build.py 生成。增删项目请编辑 data/projects.tsv。 -->
+<!-- 由 scripts/build.py 生成。请编辑 data/projects.tsv 或 data/recruitment.tsv。 -->
 # Awesome BUAA · 北航生活与学习
 
 从第一次到校找宿舍，到导出课表、选自习室、准备毕业答辩，按用途查找北京航空航天大学相关的 GitHub 项目。
 
 **700 个公开仓库** · 18 个分类 · 2026-12-13（北京时间）
 
-**[在线搜索仓库 ↗](https://ethanhuangebor.github.io/awesome-buaa/)**　/　[全部 Star 排名](RANKING.md)　/　[按分类浏览](CATEGORIES.md)　/　[下载离线搜索页](https://github.com/EthanHuangEbor/awesome-buaa/raw/refs/heads/main/docs/index.html)　/　[补充项目](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=project.yml)
+**[在线搜索仓库 ↗](https://ethanhuangebor.github.io/awesome-buaa/)**　/　**[维护招募栏 ↗](https://ethanhuangebor.github.io/awesome-buaa/#recruit)**　/　[全部 Star 排名](RANKING.md)　/　[按分类浏览](CATEGORIES.md)　/　[下载离线搜索页](https://github.com/EthanHuangEbor/awesome-buaa/raw/refs/heads/main/docs/index.html)　/　[补充项目](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=project.yml)
 
 ## 常用入口
 
 [新生入学](https://github.com/BUAA-Wjay/BUAANew) · [三校区地图](https://github.com/JiaYang-BUAA/beihang-campus-guide) · [食堂选餐](https://github.com/ZhuangHT-1201/buaa-today-food) · [宿舍电量](https://github.com/fyzzzz05/buaa-electricity-monitor) · [空教室](https://github.com/css770/buaa-study-planner) · [导出课表](https://github.com/roife/BUAAIcsGen) · [培养方案](https://github.com/awesome-buaa-cs/buaa-curriculum) · [课程资料](https://github.com/TheBloodthirster/BUAA_Course_Sharing) · [查校园网流量](https://github.com/QZQ666/buaa-traffic-assistant)
+
+## 维护招募栏
+
+想帮忙更新食堂价格、核对新生指南，或为下一届整理课程笔记？这里有 11 个持续更新项目、12 个持续归档项目。
+
+[42 系课程与升学资料](https://github.com/lidongjun2004/BUAA-42-library/blob/354f658db307fcbc1b1937c8a999a36c3c59d08f/README.md?plain=1#L51-L58)、[无人系统研究院资料库](https://github.com/why20040822/BUAA-USST-Repository/blob/25cf6b8672666e8a6567e1f4e85e3ef5a1407be1/README.md?plain=1#L19-L30)在项目说明中列出了招募或加入方式。
+
+招募栏区分原项目招募、欢迎贡献、本站建议和待确认的历史招募。每项都列出建议周期、第一步和原文。
+
+**[在线筛选维护任务](https://ethanhuangebor.github.io/awesome-buaa/#recruit)** · [在 GitHub 阅读完整清单](RECRUIT.md) · [发布或更正招募](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=recruitment.yml)
 
 ## 分类导航
 

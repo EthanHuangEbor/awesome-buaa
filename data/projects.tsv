@@ -1,0 +1,701 @@
+repo	category	description
+Alyssumira/BUAA-Schedule	calendar	适配北航课程的 Android 课表应用
+baoshu777/my-schedule	calendar	中法航空学院的课表与个人待办管理工具
+Bhipee/BeiHangPostgraduateTimetable	calendar	将研究生课表导出为 ICS 日历文件
+chiger-git/BUAA_TimeManager	calendar	按每周课表分配任务并安排可用时间段
+coolflower1984/plantracker	calendar	结合北航课表安排学习计划，记录进度并复盘
+CoolwindHF/buaa2wakeup	calendar	把本科生课表转换为 WakeUp 或系统日历格式
+css770/buaa-study-planner	calendar	查询学院路三号楼空教室，规划自习换教室路线
+dazzlingpluto/buaa-course-assistant-android	calendar	Android 版北航本研周课表与课堂签到助手
+Fermansky/gsmis2csv	calendar	将研究生课表转成 WakeUp 可读取的 CSV 文件
+FishBurgerGroup/BUAA-desktoptool	calendar	在电脑桌面显示北航课程安排与作业
+hys2015/BUAAClassCrawler	calendar	自动获取课程信息并生成课表的脚本
+IrisUntainted/BUAA-ics-gen	calendar	为北航课表生成 ICS 日历文件的脚本
+Krignd/KAgenda	calendar	支持从北航教务系统、截图和文档导入课表的安卓日程应用
+Li-Pu/LightSchedule-Project-Android	calendar	为北航学生设计的轻量 Android 课表应用
+Lidozs55/dsh-schedule-plugins	calendar	为 DSH 日程插件提供北航数据源和桌宠联动
+lixu10/BUAA-Pusher	calendar	按课表提醒上课、检查签到状态并推送作业截止时间
+longzhenren/buaa-gsmis-ical	calendar	把研究生信息系统的课表导出为 iCalendar 文件
+lvclengai/BUAAShiGuang	calendar	拾光，将北航 SPOC 课表与任务、番茄钟和日记整合
+lyy1119/BuaaScheduleRender	calendar	获取北航课表并绘制整学期的课程总表
+MeanZhang/buaa-ai-schedule	calendar	将本科教务系统的课程导入小爱课程表
+moonmagian/pyBeiHangClassTable	calendar	用 Python 获取课表并生成日历文件
+roife/BUAACalendarHelper	calendar	在 iOS 上查询课程并写入系统日历
+roife/BUAAIcsGen	calendar	从教务系统获取课表，生成可导入日历的 ICS 文件
+ShoodingJilly/TimeTable	calendar	带备忘录的安卓课表，北航一键导入尚在计划中
+timfaner/buaa-xls2ics	calendar	将 Excel 格式的课表转换为 ICS 日历文件
+timfaner/buaaxls2ics	calendar	在线把课程表转换为 iCalendar 格式
+wang0618/buaa_schedule	calendar	将研究生课表导入不同平台的系统日历
+WhXcjm/buaa-byxt-aischedule	calendar	小爱课程表的本研综合教务系统适配脚本
+zhangkaihua88/BUAA-Postgraduate-Aischedule	calendar	从研究生应用管理平台导入课表到小爱课程表
+APassbyDreg/BUAA_JW_Utils	campus	教务系统辅助脚本合集
+barrierye/buaatools	campus	校园生活服务 Python 库和工具集
+BUAASubnet/buaa-tampermonkey-scripts	campus	北航相关网站的浏览器用户脚本集
+BUAASubnet/UBAA	campus	智慧北航跨平台客户端，整合课表、作业、成绩、预约和云盘
+BUAASubnet/UBAA.Server	campus	UBAA 校园服务的 Go 后端
+cantBeFoundGroup/OpenBUAA	campus	汇总课表、作业、成绩、宿舍电费与空闲教室的校园门户
+cyjin-yl/buaa-cli	campus	支持离线使用的校园服务命令行工具
+cyx-weimijiheheda/UBAAPlus	campus	基于 UBAA 的 Kotlin 衍生客户端
+Dominic485649/UBAANext	campus	用 C++ 重写的 UBAA 校园服务客户端
+fontlos/buaa-api	campus	面向开发者的校园服务 Rust 接口库
+fontlos/buaa-cli	campus	基于 buaa-api 的校园服务命令行工具
+JUANWANG-BUAA/ginkgo	campus	Ginkgo 校园工作台，在手机和电脑端查看课表与作业
+li-peipeipeipei/UBAA-Ark	campus	UBAA 的 HarmonyOS 原生版
+LIUHA1ZHU/ace-buaa-skill	campus	通过 AI 助手查询课表、成绩、考试和空教室
+luozhenyu/buaa_helper	campus	学生事务服务中心网站项目
+Michel-Johnson/AnythingBUAA	campus	把北航多个校内系统接入 AI 助手的 MCP 服务
+Micraow/MoonBridge-Release	campus	面向北航学生的 AI 网关桌面工具，仅提供发布包
+Paradoxofmoon/ubaa	campus	基于 UBAA 的跨平台校园生活客户端
+SAN-SHIa/buaa-cli	campus	在命令行查看考试、成绩与培养计划
+SE2020-TopUnderstanding/BUAA-Campus-Tools-Backend	campus	北航教务小助手的 Python 服务端
+SE2020-TopUnderstanding/BUAA-Campus-Tools-Frontend	campus	北航教务小助手的 Android 前端
+Toby-Shi-cloud/BUAA-Tools	campus	查询校园网流量、体育打卡次数和一卡通余额
+Toby-Shi-cloud/BUAAInsignificantUtils	campus	北航选课、博雅和校园网流量查询工具合集
+tsx8/buaa_tools	campus	校园常用 Python 工具集
+Yiki21/iclass_buaa_tui	campus	用终端查询课表、成绩、作业、博雅课程和图书馆座位
+yinwoods/Fuck-BUAA-JiaoWu-Anyway	campus	面向北航教务系统的 Python 脚本集
+yuhaoju/buaahoods	campus	北航微信服务平台项目
+2725238326/boya-agent	choose	博雅课程检索、余位监测和邮件通知
+AidanRao/BUAA-ClassHopper-Web	choose	在手机浏览器查看课程、公告和当堂签到入口
+ArusuMaria/buaa-course-select-help-xlsx-	choose	选课时用电子表格估算学分，结果需回教务系统核对
+BUAASubnet/BUAA-Auto-Evaluation-py	choose	用 Python 编写的北航评教脚本
+Cauchy1412/BUAAGetCourse	choose	关注教务系统课程扩容后的新增名额
+Chillbadger/buaa-boya	choose	按指定课程名称选择北航博雅课程
+ComradeProgrammer/buaa-postgraduate-grabclass	choose	北航硕士生和博士生课程选课辅助脚本
+CoolwindHF/BUAA_Class_Select	choose	北航本科课程补改选辅助程序
+DeNeRATe-cool/AutoBoya	choose	命令行博雅课程管理工具，含自动选课与签到
+Dr-Bluemond/BuaaBykcCrawler	choose	提供获取北航博雅课程信息的 Python 接口
+Dr-Bluemond/BykcTelegramBot	choose	在 Telegram 查询博雅课程，接收预选通知
+EdselWoo/BUAA-Enroll	choose	在 Chrome 浏览器中辅助完成北航选课
+Errno1024/BUAA-Course-Grab	choose	本科生选课、退课与博雅课程管理工具
+Extcre/buaa-bykc-getinformation	choose	获取北航博雅课程信息的 Python 脚本
+Fansheng26/buaa-boya-helper	choose	查询最新发布的北航博雅课程
+fondoger/buaa-teacher-evaluation	choose	为北航教务系统批量填写教师评价表
+fontlos/buaa-boya-cli	choose	博雅定时选课命令行工具，作者已标注过时
+fontlos/buaa-iclass-cli	choose	早期 iClass 命令行客户端，作者已标注过时
+Fucov/BUAASignTool	choose	桌面端课表、课程状态与签到工具
+IrisUntainted/BUAA-Teacher-Evaluation	choose	北航课程教学评价辅助脚本
+KaguraTart/BuaaSignIn	choose	面向 iClass 系统的扫码签到网页工具
+KKRainbow/JWManager	choose	用 C# 编写的北航教务系统评教工具
+KKRainbow/JWOneShotEval	choose	北航教务系统的教师评价表填写工具
+LabiKyo/buaa-jwgl-evaluator	choose	教务管理系统教师评价浏览器脚本
+LazzyXP/BeiHangUniversity_Courses_Enrollment	choose	用于北航研究生课程选课的辅助脚本
+likuiku1/-	choose	显示北航研究生选课系统中的选课人数
+LiuYu757/BUAA-OpenSignTool	choose	北航课堂签到辅助工具
+loheagn/bykt	choose	北航博雅课程的半自动评分工具
+lxwyh/buaa-course-checkin	choose	通过桌面端或命令行查询课表、手动签到
+OnlyAR/yjsxk	choose	通过浏览器自动完成研究生选课操作
+qgjyf2001/queryJiwu	choose	面向基础物理实验的课程选择脚本
+QianYuShenShen404/buaa_course_selector	choose	用 Python 编写的北航选课辅助工具
+senflow/buaa-sign-python	choose	在命令行或 Mac 菜单栏查询课程、手动签到
+she-is-automatic/buaa_course	choose	面向研究生课程退补选阶段的选课脚本
+shrrrrrrrr/bykc	choose	为北航博雅课程编写的选课脚本
+theFool-wn/BuaaSignIn	choose	基于网页的北航课堂签到工具
+TonyYu02/BUAA_Course_Enrollment	choose	适配新版研究生选课系统的选课脚本
+TonyYu02/BUAA_For_Pre-selected_Course_Enrollment	choose	查看研究生预选课人数并调整选课意愿值
+wwlyeye/PhysicalExperimentSelector	choose	用于北航基础物理实验选课的 Python 脚本
+XhesicaFrost/BUAA-CourseSelect	choose	在教务系统页面辅助完成课程选择
+xingyuliu456/AutoBoya-Rush	choose	查看博雅完成情况并按开放时间选择课程
+yangsiy/BUAA-graduate-evaluation-script	choose	用于研究生课程教师评价的批量填写脚本
+ZenAlexa/BUAA_TeachingEvaluation_2024Winter	choose	北航 2024 年冬季课程评教表填写助手
+zeroduhyy/iclass_buaa	choose	北航 iClass 课程签到二维码工具
+ZWN2001/buaa_course_grab_for_graduate	choose	以研究生选课为例的网络爬虫练习项目
+Fucov/Pansh	cloud	交互式管理北航云盘文件，支持搜索、上传和下载
+ikechan8370/bhpan-student-group-importer	cloud	将成员名单导入北航网盘群组
+liangzixiaomiao/buaa-email-reader	cloud	用 Python 和语言模型整理北航邮箱未读邮件
+TH0RGOODMAN/buaa-drive-local-mcp	cloud	在 Windows 本机管理北航云盘同步目录
+Tukist/bhpan-cli	cloud	适配新版网盘接口的命令行工具
+xdedss/dist_bhpan	cloud	从命令行访问北航网盘
+YingkeSu/bhpan-cli	cloud	在命令行使用北航 AnyShare 云盘
+zhangkaihua88/BUAA-Thesis-Download	cloud	北航学位论文数据库阅读和 PDF 工具
+BUAA-AceMagic/BUAA-AceMagic.github.io	clubs	北航 Ace 魔术社展示网站
+buaaacm/DOMjudge_Contest	clubs	北航 ACM 集训队的 DOMjudge 赛务准备工具
+buaaacm/Training-Manager	clubs	北航 ACM 集训队训练管理项目
+buaaclubs-team/buaaclubs-backend	clubs	「北航 Clubs」社团平台的后端服务
+buaaclubs-team/buaaclubs-frontend	clubs	「北航 Clubs」社团平台的网页前端
+buaahub/readme	clubs	BuaaHub 技术社区及信息共享项目介绍
+buaasupercomputersociety/buaa-mirror-scripts	clubs	北航超算社开源镜像站配套脚本
+buaasupercomputersociety/buaa-mirror-web	clubs	北航超算社开源镜像站前端项目
+BUAAVolunteer/BuaaVolunteer	clubs	北航蓝天志愿者协会微信小程序
+BUAAVolunteer/BUAAVolunteer-Learn	clubs	蓝天志愿者协会小程序开发教学资料
+BUAAVolunteer/BUAAVolunteer-Teach	clubs	按课堂进度划分知识点的蓝协小程序教学示例
+buaaxzl/winsame	clubs	北航 ACM 在线评测平台配套的离线代码查重工具
+buenos-dan/ROS_test_for_buaa_robot_team	clubs	北航机器人队 2018 年寻宝游戏测试项目
+chaopengz/fengrucup	clubs	北航冯如杯参赛项目资料集
+ChieloNewctle/domjudge-docker-compose-for-buaa	clubs	面向北航的 DOMjudge 程序设计比赛部署配置
+clatisus/ICPC-Reference-Material	clubs	北航 ICPC 参赛队使用的算法参考资料
+CNLHC/BUAAEE-Preselection	clubs	2019 年全国大学生电子设计竞赛校内选拔项目
+eric5013/BUAACFC-OfficialAccount-Stylesheets	clubs	飞行学院 CFC 微信公众号排版样式
+guojiahuihahaha/buaa-SAIwenti-skillkit	clubs	人工智能学院学生会文体部赛事筹备与报销经验
+houchenfeng/qihang-showcase	clubs	杭州国际校园启航 AI 俱乐部项目展示网站
+huanfei-cloud/2025-BeiHang-Robomaster-Electrical-Control-New-Recruit	clubs	北航机器人队 2025 年电控组招新资料
+JeremyZhao1998/IndoorRobotSimulation	clubs	第三十届冯如杯参赛作品，室内机器人仿真系统
+joelau94/BUAAMUN-v2.0	clubs	北京航空航天大学模拟联合国协会网站
+kvenux/beihangtmc	clubs	北航英文演讲俱乐部 2014 至 2023 年活动存档
+kvenux/beihangtmc-webot	clubs	北航英文演讲俱乐部微信公众号机器人
+lawye/BUAA-Record	clubs	北航魔方爱好者的 WCA 赛事成绩记录
+LiangMingyang/buaaicpc	clubs	北航程序设计集训队网站源代码
+maojianhuan/lingfeng_hiking	clubs	凌峰社团出队助手，按报名表分工和整理财务报表
+mgomez-912/RoboticClub1	clubs	北航国际机器人俱乐部的项目代码
+mksasx/Electrical-design	clubs	北航电子创新大赛参赛项目
+MrJaxK/Air-pollution-monitor	clubs	冯如杯参赛作品，空气污染监测项目
+nightwatchthe-afk/red-pomegranate-site	clubs	北航红石榴实践队网站发布版本
+NPEIGHT/BUAAEE-Preselection1	clubs	2019 年全国大学生电子设计竞赛校内首轮选拔资料
+rainel02/MarchingBand	clubs	北航行进管乐团 2025 年沙河专场纪念页面
+rayray77985-dev/buaa-warm-winter	clubs	蓝天志愿者协会「航行暖冬」图书衣物募集展示页
+rayray77985-dev/buaa-wish-cards-2026	clubs	蓝天志愿者协会 2026 年「你的心愿我来圆」心愿卡
+rayray77985-dev/buaa-yunjian-zhijiang	clubs	蓝天志愿者协会「云笺致疆」一对一书信交流项目
+riverskyweb/buaaclubs_frontend	clubs	「北航 Clubs」社团平台早期前端实现
+songyuxuan1/yimai-xiangchuan	clubs	飞行学院「翼脉相传」2026 年暑期社会实践成果
+Tonylycxx/RMttDB-OS-club	clubs	北航操作系统学习小组的共享资料
+Walessong/Robot_balance_car	clubs	2025 年智创大赛作品，室内环境监测平衡小车
+YixuanRuan/lingfengAcEnrollWebsite	clubs	北航凌峰社团活动报名网站原型
+Yuelin2483/BUAA-zdxh	clubs	北航学生社会实践队网站项目
+zhaoyiCC/BussinessPlan	clubs	第二十八届冯如杯创业竞赛项目材料
+ZhuangHT-1201/guitar-mentor-2026	clubs	指舞吉他社 2026 级吉他梦拓报名项目
+0Jmins0/BUAA-Graduate-final-exam	courses	矩阵论、算法与新中特等研究生课程复习资料
+2437buaa/buaa-sioe	courses	仪光学院测控技术与仪器专业本科课程资料
+AccSrd/BUAA_Course_Automation	courses	自动化专业课程资料，覆盖基础课与专业课
+akagi-ryoko/BUAA-	courses	以数学专业课程为主的历年试题汇编
+AwayGithub/BUAA-EE-Courses	courses	电子信息工程学院主要课程笔记与学习资料
+awesome-buaa-cs/buaa-curriculum	courses	按培养方案了解北航专业课程安排
+bearbattle/paper-reading	courses	计算机学院研究生论文阅读清单与笔记
+BUAA-AI-Research-Course-Sharing/CO-and-OS-iai	courses	人工智能学院计组与操作系统课程学习材料
+BUAA250606/BUAA250606Shared	courses	北航 250606 小班课程学习资料共享
+C7H8N4O2-1118/BUAA_physics_undergraduate	courses	物理学院本科专业课学习材料
+cgflag/BUAA_postgraduate_exam	courses	研一数理统计、矩阵论与新中特复习清单
+DeNeRATe-cool/BUAA_Software_resources	courses	软院软件工程基础、软件系统分析与设计课程材料
+Dr-Gasoline/learning-notes	courses	计算机学院学生整理的个人学习笔记
+floatingmist828-eng/BUAA-	courses	大二秋季学期多门课的学习资料汇编
+grandchicken/1708SEM_ISIM	courses	经管学院信管专业按学期整理的课程攻略
+huibuaa/buaa_course	courses	北航多门课程的学习材料汇编
+LidaGuo1999/BUAA_Course	courses	北航课程学习资料共享仓库
+lidongjun2004/BUAA-42-library	courses	42 系培养方案、课程、竞赛与升学经验
+Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA	courses	中法工程师学院法语语法与基础理科自学手册
+open-courseware-cn/buaa-cs-courseware	courses	计算机专业课件，含算法、网络与操作系统等
+rainel02/BUAA_Software_Bachelor_Notes	courses	软件学院大二、大三多门课程的 Markdown 笔记
+shuaiyu116-ui/buaa-obsidian-vault	courses	大三秋季学期课程笔记，使用 Obsidian 整理
+sitoo4/BUAA-Matrix-MathStats-Review	courses	矩阵论与数理统计期末复习资料
+Soft-Where-21/21CoreDocs	courses	软件学院大二至大三课程资料，按学期切换分支
+Soft-Where-21/soft-where-21.github.io	courses	软件学院学生会维护的学习资料网站源码
+solitairemiya/hangjuan	courses	数学科学学院课程学习资料汇总
+supermangithu/KONGJIAN2019	courses	北航空间方向 2019 年课程课件汇编
+Tangchaolizi3096/BHUniverCity	courses	北航第一学期课程学习材料整理
+tanshenghan/BUAA-Master-Exam-for-help	courses	研究生最优化与矩阵课程复习资料
+TheBloodthirster/BUAA_Course_Sharing	courses	多学院课程资料共享，含计算机研究生选课经验
+why20040822/BUAA-USST-Repository	courses	无人系统研究院学生学习资源汇总
+wuxiumu/My_aerospace_dream_notes	courses	在北航学习期间整理的课程笔记
+wzk1015/BUAA-CS-course-notes	courses	计算机专业多门课程的期末复习笔记与示例代码
+ZeXuanGong/PhyNav	courses	“格物助航”计划整理的学习资料
+zhangkaihua88/BUAACHEM	courses	化学学院课程学习资料整理
+acsoto/TakeawayDelivery	daily	「航送」食堂外卖平台网页端及后端课程设计
+Allegrossimo/-	daily	提供北航校园导览的智能导游小程序
+Apodead/BuaaAmmeterBot	daily	通过 Telegram 查询宿舍电表的机器人
+bigsword/LunchCost	daily	记录北航日常午餐开销的网页
+callmewindow/buaa-21-together	daily	软件学院科技实践部开发的二手交易小程序「偕行」
+callmewindow/buaa-73-quanyijun	daily	士谔书院学生会学习生活服务小程序「权益菌」
+CHANSHIYEE/A-Survey-on-Consumption-Patterns-of-Beihang-University-Students	daily	北航学生消费模式调查，计量经济学课程作品
+Charles2530/Tradereads	daily	北航校内二手书交易网站课程作品
+Citrui/buaa-reimbursement-skill	daily	整理北航报销材料的 Codex 技能
+CololabisSaira666/Zhaidatabase	daily	北航食堂菜品数据库，可查看详情和生成推荐食谱
+CrazyOnion/Simulation-of-People-Flow-in-Canteen	daily	用元胞自动机模拟学二食堂用餐时段拥堵状况
+cxchhh/BUAA-Annual-Eat	daily	按年回顾校园卡消费与支出情况
+donaldjoker2025-arch/xiarigaoji	daily	「夏日告急」Windows 桌面宿舍电费提醒工具
+Fewing/buaa_takeaway	daily	「航概校园邦」校内跑腿互助微信小程序
+fyzzzz05/buaa-campus-balance	daily	在 Mac 上查看校园卡余额、校园网流量和宿舍电费
+fyzzzz05/buaa-electricity-monitor	daily	分开监控宿舍空调和照明电表，生成用电趋势图
+GGGengXXX/BUAA-Atlas	daily	可交互漫步的学院路校区三维地图
+guangtangchen/buaa-invoice-auto-process	daily	面向招就处的发票批量处理程序
+guluor-w/Second-hand-trading-platform	daily	「北航跳蚤市场」宿舍社区二手交易网站示例
+hiyouga/buaa-counselor-order	daily	预约辅导员面谈的微信小程序
+HsingyouZhou/BUAA_XinBei_PowerMonitor	daily	北航新北区宿舍用电情况监测工具
+Hyggge/Bmazon	daily	北航校内交易中心的网页原型
+IAmParasite/buaa-used	daily	北航二手书交易微信小程序原型
+intrepidLi/BUAA_Food	daily	「航味」北航今天吃什么的安卓课程作品
+IwJ1Xd/BUAA-campus-map	daily	帮助新生熟悉北航校园环境的地图
+JiaYang-BUAA/beihang-campus-guide	daily	学院路、沙河及杭州国际校园交互式导览地图
+JiaYang-BUAA/beihang-campus-v4	daily	轻量版三维导览，可浏览北航三个校区
+karezi/Beiya	daily	为 i 北航社区开发的二手交易平台「路购淘物」
+KJH198/Campus_Second-hand_Trading_Platform	daily	校园二手交易平台，北航数据库课程项目
+lehaoqu/Android	daily	「航送」食堂外卖与同学代送应用原型
+Linboyan-trc/BUAA-Canteen-Backend	daily	北航食堂数据库课程项目的后端服务
+Linboyan-trc/BUAA-Canteen-Frontend	daily	北航食堂数据库课程项目的网页前端
+LogicLee0902/Second-Hand-Market-E-Platform	daily	北航数据库课的二手交易网站原型
+lyy1119/BuaaEnergyMailMonitor	daily	宿舍电表余额低于设定值时发送邮件提醒
+lyyf2002/VR_BUAA	daily	「VR 逛北航」虚拟校园游览课程作品
+MaX-We1l1/BUAA_Android-TradingAssistant	daily	安卓端北航交易小助手，支持发布商品与买卖双方聊天
+miraculous1005/buaa-bike-route	daily	北航校园骑行路线项目原型
+moonmagian/BUAA-NewNorthAPI	daily	新北区学生公寓水电费查询接口及示例
+MrRoam/buaa-xueyuan-campus-3d	daily	学院路校区三维地图与校园交互浏览
+nostalgiaer/YiFoo_Market_Backend	daily	北航 YiFoo 市场平台后端服务
+Ouniverse-X/AeroLedger	daily	「航小账」安卓离线记账本，管理预算和缴费计划
+qyinf/buaa_database	daily	根据北航食堂及周边外卖信息推荐一日三餐
+Rush2321/CampusMarket_DevOps	daily	北航软件工程课的校园市场平台项目
+Scarbal486/astrbot_plugin_buaa_power	daily	通过 AstrBot 跟踪北航宿舍剩余电量
+shl518/BUAA_Swift_HangTaste	daily	「航味」展示食堂菜品、收集反馈的 iOS 课程作品
+slamdunk77/wx-app	daily	北航校园二手交易微信应用原型
+tobi-chan/buaa_shahe_canteen	daily	北航沙河校区的食堂餐饮资料
+vanson-netizen/FitFlight	daily	面向北航学生的日常健康管理微信小程序
+vardy-10/bus	daily	北航校车与公交系统项目原型
+wfcrs/rndfd	daily	帮沙河校区同学随机挑选吃什么
+WN373/buaa-eat-what	daily	「航子今天吃什么」选餐工具
+y38501148-max/Buaa-SCP	daily	「通财航」安卓端校园卡余额和账单查询
+yuan2121/BUAA-Food-Recommendation-System	daily	基于 Django 和 Vue 的北航餐食推荐系统
+yyzou-pku/buaa_invoices	daily	生成北航报销所需的备案单和领用单
+zeroduhyy/school_buss_ticket	daily	北航「智慧校车」车票预订脚本
+zhhangBian/The-Taste-of-Beihang	daily	北航食堂菜品搜索、用餐建议与就餐记录
+ZhuangHT-1201/buaa-today-food	daily	按菜品照片挑选餐食，支持在校区内随机选餐
+zihao-jing/Tool_manage_BUAA	daily	北航工程训练中心工具管理平台与配套小程序
+ZOUHAN1/buaa-hospital-booking	daily	北航校医院门诊预约挂号工具
+aprlost/BUAA-LaTeX-CV	design	推免简历 LaTeX 模板与排版教程
+ay-tony/FengRuCupLatexTemplate	design	冯如杯竞赛 LaTeX 模板
+CIVINWANG/BUAA-beamer-template	design	北航幻灯片 Beamer 主题
+Coekjan/touying-buaa	design	用 Typst 和 Touying 制作北航风格幻灯片
+colasama/BUAAMathmodeling-thesis	design	软件学院数学建模论文 LaTeX 模板
+cpfy/FRB_template	design	冯如杯排版 LaTeX 模板
+cynic-1/System-Analysis-and-Design-Homework-Typora-Theme	design	用 Typora 排版软件系统分析与设计课程作业
+fan20yong/beihang-ppt-master	design	用 Codex 制作北航主题演示文稿
+GFCYqw/Fengrubei_LaTeX_Template	design	冯如杯创意赛道 LaTeX 模板
+Htallone/beamerBUAA	design	北航主题的 LaTeX Beamer 模板
+huaqlili/BUAA-Recommendation-Letter-Latex-	design	北航英文推荐信 LaTeX 模板
+Hubinnn/FengrubeiThesis	design	冯如杯论文排版模板
+huxuan/latex_buaasoft_bachelor_slide	design	软件学院本科毕业答辩幻灯片模板
+hwxyk2004/BUAA-PPT-skill	design	规划汇报幻灯片、原理框图和公式排版的技能
+hwxyk2004/Exp-conclusion-skill	design	参照北航学报社科版样式排版实验总结
+JesonChou/buaa-marp-template	design	供 AI 助手排版的北航 Marp 幻灯片模板
+Lincest/BUAA-Marp-Theme	design	通过 Marp 用 Markdown 写学术演示
+Lyrics2196/BUAA-Slide	design	基于 Touying 和 Typst 的演示模板
+metaleey/BUAA_PPT_Latex	design	蓝色主题的答辩演示模板
+nanke4869/Beihang-LaTex	design	北航报告 LaTeX 模板
+Ning565/BUAA-report-latex	design	北航课程报告 LaTeX 模板
+Nofearli/lsh-academic-ppt	design	生成北航蓝白风格学术答辩幻灯片的技能
+Ocspacius/buaa-vi-logos	design	多种校名和标志组合的 PNG 素材
+oozy2003/buaa-ppt-template-skill	design	北航演示文稿模板技能
+prime21/buaa_xelatex_template	design	北航 XeLaTeX 排版模板
+rqdmap/academic-slide-typst	design	用 Typst 制作学术汇报幻灯片
+ShadowSolitaire/buaapre-tex-template	design	北航主题演示文稿 Beamer 模板
+she-is-automatic/BUAA_Report_LaTeX_Template	design	课程报告与课程论文 LaTeX 模板
+teancake/latex-beamer-beihang	design	非官方北航 Beamer 幻灯片样式
+THN-BUAA/BUAA-Logo	design	校徽和中英文校名矢量素材
+Thysrael/GreenParkBeamerTheme	design	北航风格的 GreenPark Beamer 主题
+tsx8/fengrucup-thesis	design	冯如杯论文 Typst 模板
+v0yager33/resume-latex-buaa	design	北航学生简历 LaTeX 模板
+voxServalG/aappt	design	从表格生成北航学术汇报 PPT 的命令行工具
+wkchao/BUAA_MCM_2022	design	数学建模课论文模板
+XIA-Jinyi/beihang-beamer-template	design	基于 Metropolis 的北航 Beamer 主题
+xiaoyuu-liang/Recommendation-Letter-Beihang-University-Template	design	北航推荐信排版模板
+xnliang98/buaa-beamer	design	北航学术演示 Beamer 模板
+yhzhu99/buaa-beamer-theme	design	北航主题 Beamer 幻灯片
+yhzhu99/FengruCupTemplate	design	2022 年冯如杯论文模板
+you-kunpeng/beihang-deck	design	按北航课堂汇报模板生成 PPT 的工具
+ZhouKanglei/BUAA-PPT	design	在 PowerPoint 中生成 Beamer 风格幻灯片
+zishuocan/BUAA_frb_latex	design	2026 年冯如杯 LaTeX 模板
+1xiaoooo/buaa-course-skills	elearn	从课堂回放和语音转写生成课程纪要与知识库
+aleafofwutong/BBUAA	elearn	搜索北航课程，观看课堂直播、回放和同步课件
+Astragazer/Beihang-PPT-Downloader	elearn	从北航课程平台整理课堂幻灯片
+Chemauto/Buaa-GetPPT-From-ibeihang	elearn	从智学北航回放中识别幻灯片并整理成 PDF
+EthanO-O/buaa-course-center-download-helper	elearn	用于下载北航课程中心资料的浏览器脚本
+FuryMartin/BUAA-SpocHelper	elearn	在 Windows 上查看 SPOC 课件和作业，已停止维护
+fyzzzz05/BUAA-Learn	elearn	在本地整理课堂回放、课件、笔记和作业提醒
+hananokoto/buaa-msa-archiver	elearn	整理北航 Classroom 课程回放及相关资料
+HeyLynne/BeihangMooc_IOS	elearn	北航慕课平台的 iOS 客户端项目
+Micraow/Selfhost-BUAA-SPOC	elearn	参考北航 SPOC 搭建本地双路录课与语音转写系统
+MooreFoss/spoc_ppt_downloader	elearn	下载北航 SPOC 录课对应的幻灯片
+nonfriedchips/buaa-classroom-exporter	elearn	导出智学北航幻灯片、字幕和按课件分页的笔记
+peter-erer/buaa-spoc-helper	elearn	智学北航用户脚本，支持回放字幕与课件导出
+Satte/MOOC-Beihang	elearn	用 Objective-C 编写的北航慕课项目
+SyncShinee/BUAAMOOC	elearn	北航慕课平台的 Android 客户端项目
+Tukist/buaa-audio-sync	elearn	修复智学北航课件播放时的声音问题并显示字幕
+Yeex0501/buaa-learning-toolkit	elearn	整理课堂资料并维护 Obsidian 课程笔记
+YummyNovaSoup/buaa-PPTDownloader	elearn	北航课堂回放的 PPT 导出工具
+1092963881/BUAA	exams	北航研究生入学考试复习资料
+Chen-Qixian/BUAA-PostGraduate-Entrance-Exam	exams	复试机试笔记，含基础题型与常用算法
+chengyong1/beihang-university	exams	研究生复试上机编程练习资料
+deathpooool/BUAA-961-xmind	exams	2021 年 961 考研专业课知识点思维导图
+donaldjoker2025-arch/my-buaa-app	exams	生医与医工学院升学选导师信息索引
+EliotQ/buaa-app	exams	出国留学与海外暑期研究项目申请指南
+finlay-liu/BuaaMasterQuestion	exams	2006 至 2014 年计算机复试上机练习题
+fulifeng/BUAANICEPROF	exams	学生共同整理的导师推荐与选导师经验
+GaryyGitHub/CS_Revision	exams	计算机学院与软件学院 2025 年保研复习笔记
+HuiqianLi/BUAA_PostraduateEntranceExam	exams	北航硕士研究生入学考试备考资料
+jindongwang/BUAA-Recommend-Graduate-Test	exams	2013 年计算机夏令营机试练习题
+lyra1998/2020-	exams	备考北航与北邮的 2020 年考研笔记
+MilkSU-Official/BUAAEntrance	exams	软件工程 991 初试与复试笔记、编程练习
+Muyiyunzi/BUAA-CS-Codes	exams	计算机学院复试上机指南与往年题目解析
+NASA1nk/BUAASCSE	exams	计算机学院 961 考研专业课复习资料
+NoahChanInvictus/BUAA_SEM_Mentor	exams	经管学院导师信息整理与分析
+OvenGuo0224/BUAA-SE-2028	exams	面向 2028 年的北航软件工程备考记录
+PiuQiuPiaQia/bhjs	exams	研究生复试机试练习题目整理
+praynext/BUAAJobHunting	exams	2023 年安卓开发方向的求职记录
+primeszml/buaa_problem	exams	软件学院及往年计算机学院机试题目整理
+supermangithu/buaa-1	exams	北航考研备考学习材料整理
+Suxyuuu/buaa-991	exams	991 数据结构与 C 语言程序设计历年题练习
+wqjteam/arithmetic_base	exams	备考 2020 年软院专硕的数据结构与算法练习
+zhaosiying12138/BUAA-Soft-post-graduate-entrance-examination	exams	软件学院考研编程练习材料
+3liana/Transcript-format-transformation-buaa-to-CHSI	grades	把北航成绩单转成学信网成绩认证所需的格式
+bhzhangyuanlin/BUAA-GPA	grades	使用 Python 编写的北航绩点计算工具
+bxs3514/buaa_gpa_calc	grades	面向北航学生的 GPA 计算器
+callmewindow/BUAA-GPA-Calculate	grades	依据学生手册中的四分制规则计算绩点
+Diralpo/buaa_gpa	grades	汇总各学期成绩并导出为 Excel 表格
+hjc-owo/BUAA_Get_Score	grades	查询北航课程成绩的自动化脚本
+HoBeedzc/CreditCount	grades	在浏览器中核对经管学院毕业所需学分
+HxpSerein/GpaCalculate	grades	按软件学院 2019 级保研课程计算绩点
+kongyoubuaa/BUAAGPA	grades	为北航学生计算平均学分绩点的工具
+lixu10/stu-helper	grades	按软件学院 2024 级推免规则测算绩点与综测成绩
+luckcul/BUAA-Score-Notification	grades	北航课程成绩发布提醒工具
+MarSeventh/buaa-score-notify	grades	定时查询课程成绩，变动时发送通知
+mksasx/AutoQueryScore	grades	自动查询北航课程出分情况的脚本
+numbbbbb/-gpacalculator-for-buaa	grades	根据北航课程成绩计算平均学分绩点
+peng1999/nwpu-grade	grades	支持北航和西工大的成绩查询与 Telegram 通知
+PhantomPower82/buaa-get-score	grades	自动查询北航教务系统中的课程成绩
+Slowswingcloud/BUAA-gpa	grades	可随时添加或删除课程的北航绩点计算器
+Soft-Where-21/byxt-grade-extension	grades	将教务成绩导入软件学院推免计算器的浏览器扩展
+theFool-wn/BUAA-GPA-Studio	grades	面向北航学生的课程绩点计算软件
+theFool-wn/BUAA-Score-Calculate	grades	用于计算北航课程成绩的小工具
+TonyYu02/BUAA_Score_Query	grades	查询新版研究生系统的课程成绩
+TrickEye/can_I_Graduate	grades	核对计算机学院 2020 级毕业学分
+wenbinTse/calcCredit	grades	核算北京航空航天大学本科生学分
+wzk1015/BUAA-getscore	grades	检测学期绩点变化，通过邮件提醒新成绩
+zhaoyiCC/Score_Notify_Undergraduate	grades	本科课程出分时通过邮件发送提醒
+Ailsa99/oo_tool_chain_tutorial	labs	2020 年面向对象课程工具链安装指南
+AL-Shoukaku/BUAA-COOS-Assistant	labs	冯如杯项目，面向计组和操作系统的智能助教
+AlanzyGuo/Hydrogen_atom_experiment_calculator	labs	基础物理实验的氢原子数据计算工具
+awanhong/CalcForBUAAPhyExp1021_Cpp	labs	基物实验 1021 的电阻到温度换算工具
+BUAADreamer/ScholarStatistic	labs	计算机科学方法论课程的数据统计脚本
+dhy2000/CG-Submit	labs	希冀平台作业文件提交工具
+dhy2000/CO_utils	labs	计算机组成原理课程辅助工具
+dhy2000/TimeInput	labs	为面向对象课程的交互程序按时间戳提供输入
+Eadral/COHelper	labs	计算机组成原理课程辅助工具
+guolalala/buaalogic	labs	数理逻辑课程实验平台
+hanamitouka/BasicPhysicsExperimentCalculator	labs	网页版基础物理实验计算器
+Joyful-bh/os-knowledge-graph	labs	基于知识图谱的操作系统课程问答与练习助手
+LCYing101/buaa-co-syntax	labs	在 Windows 上离线检查计组课程的 Verilog 语法
+Linter-for-Beginners/LinFun	labs	面向北航程序设计基础课的初学者代码分析工具
+Mistariano/buaaoo-elevator-test-suit	labs	面向对象课程电梯单元的自动化测试接口
+stone926/BUAA-CO-Toolkit	labs	面向计算机组成原理课程的 VS Code 插件
+Toby-Shi-cloud/Mars-with-BUAA-CO-extension	labs	为北航计组课程扩展的 MARS 模拟器
+WilliamEricCheung/iPhyLab	labs	基础物理实验辅助工具
+wtdcode/BUAAPhyhelper	labs	辅助处理基础物理实验数据的脚本
+wzk1015/PhysicsExperiment	labs	PC 端基础物理实验数据处理工具
+y38501148-max/better-accoding-for-buaaers	labs	在 VS Code 里阅读 AC 编程题目并本地测试
+yibozhou0505/Physics-experimental-tools	labs	物理实验 Python 工具集
+yspjack/OO-2019-tools	labs	2019 年面向对象课程辅助工具
+ZeXuanGong/BUAA-AI-Study-Chatbot	labs	《人工智能导论》课程复习问答助手
+Alizee-lty/buaa-netlogin	network	支持开机启动的深澜认证客户端
+BienBoy/BUAA_WiFi_Login	network	Go 编写的校园网自动登录工具
+buaahub/beihang-login-rs	network	Rust 版北航网关客户端
+buaahub/BeihangLogin	network	用 Bash 连接北航校园网
+BUAASubnet/BUAA-SSOAutoLogin	network	北航统一身份认证浏览器脚本
+BUAASubnet/srun	network	轻量级 Rust 深澜认证客户端
+BUAASubnet/srun-login-py	network	新版深澜网关的 Python 登录脚本
+BUAASubnet/srunForBUAA	network	北航多平台校园网登录工具
+chaoferr/Better-BUAA-Wifi-connection	network	PowerShell 版 BUAA-WIFI 联网脚本
+ChengChung/LoginSrun4k	network	通过 Shell 登录北航上网网关
+chenzt2020/buaa_auto_login	network	Selenium 版校园网自动登录脚本
+ChiamZhang/Beihang-VPN-Site-For-Mihomo	network	面向北航校内站点的 Mihomo 分流规则
+ChiamZhang/SRun-Network-Auto-Login	network	默认使用北航网关的深澜命令行工具
+cicuvc/buaa-net-oa	network	校园网在线状态维护程序
+D-XH/BUAA-autologin-win	network	Windows 下的校园网自动登录工具
+dhy2000/BeihangLogin	network	旧版校园网认证工具，作者已停止维护
+Dr-Bluemond/srun	network	跨平台校园网登录及用量查询
+fontlos/buaa-wifi-login-cli	network	早期 Rust 校园网客户端，作者已标注过时
+fucusy/alfred-workflows-buaa-wifi-jproxy-switcher	network	用 Alfred 切换代理并打开校园网登录页
+FuryMartin/BUAA.NetLogin	network	用 .NET 编写的校园网连接工具
+FuryMartin/BUAA_WIFI	network	校园网登录脚本，附树莓派和 Windows 说明
+fzxl2003/BUAAlogin	network	支持 Windows、macOS 与 Linux Docker 的联网客户端
+GFCYqw/ESP32-BUAA-WiFi	network	在 ESP32 上连接 BUAA-WiFi
+GFCYqw/srun_buaa	network	Python 版校园网 SRun 登录脚本
+GGN-2015/py_buaa_login	network	校园网自动登录 Python 脚本
+goomadao/beihangLogin	network	Go 版校园网客户端
+gtrhythm/buaa_keep_login	network	检查公网连通性并重连北航网关
+haoyuehx/BUAAConnect	network	基于 zju-connect 的北航 VPN 命令行客户端
+HawkQ/buaa-gw	network	北航校园网网关 Python 客户端
+ikechan8370/buaalogin	network	带图形界面的校园网登录客户端
+Izumiko/buaalogin	network	用 Nim 实现的北航校园网客户端
+Izumiko/buaalogin-for-esp32c3	network	ESP32-C3 上的校园网登录脚本
+jn12-29/buaa_auto_login	network	适用于 macOS、Windows 和 Linux 的自动联网工具
+jqqqqqqqqqq/BeihangLogin	network	早期命令行登录工具，作者已转向 BUAAHub
+larfchan/hzii-net	network	北航杭州创新研究院校园网客户端
+Li-O-Li/Srun4KAutoLogin_Openwrt	network	在北航验证过的 OpenWrt 深澜客户端
+LinusLarrabee/BUAA-WiFi-Captive-Portal	network	BUAA Wi-Fi 门户自动登录脚本
+liukangxu/PySrun3000	network	适配北航的旧版 SRun3000 客户端
+lllMcNultylll/buaa_auto_login	network	北航网关自动认证脚本
+Lvara1024/buaa-autologin-openwrt	network	OpenWrt 和 BusyBox 上的校园网登录客户端
+markwei96/buaa-srun	network	支持登录、登出和查看网络状态的 Go 客户端
+Micraow/buaa-net-boost	network	校园网新建连接失败问题的实测记录与原型
+Misty02600/buaalogin-cli	network	北航校园网命令行自动登录工具
+ndsf/srun	network	Java 实现的北航深澜客户端
+panda361/BUAA_Network_Login	network	北航深澜网关自动登录
+qinq-net/BUAA_Login	network	校园网 Shell 登录脚本
+qinq-net/gw-buaa	network	北航网关命令行登录脚本
+QZQ666/buaa-traffic-assistant	network	在 Windows 桌面查看校园网剩余流量
+reachdis/StayOnline_BUAA	network	Windows 校园网网关登录与断线重连
+ricardwl/BeihangLogin-Python	network	用 Python 实现北航网关登录
+sienaiwun/Beihang-auto-net-login-python-script	network	面向实验室电脑的校园网断线重连脚本
+SincereXIA/buaa-login	network	OpenWrt 路由器的 BUAA-WIFI 登录脚本
+soyons/BUAALogin	network	Linux 自动联网脚本，附 systemd 配置
+Synlvejo/buaalogin	network	Linux 联网脚本
+the-tarnished/BUAA_LOGIN	network	提供浏览器和无界面两种模式的联网脚本
+Tony15246/buaa_wifi_login	network	BUAA-WIFI 自动登录工具
+tsx8/buaa-login	network	跨平台网关命令行工具，提供 Nix Flake
+TurboHunter-CN/BUAA-NetAutoLogin	network	C# 实现的校园网自动登录
+Vegetabledog-BUAA/AutoConnectToCampusNetwork	network	校园网连接与掉线重连应用，提供安装包和源码
+wangjq4214/buaa-login	network	Go 编写的北航网关命令行客户端
+windcicada/buaa.gw.login	network	北航校园网 Python 认证客户端
+Ximenzhengmo/BUAA_WIFI_CLI	network	适配 2026 年 4 月网关的命令行客户端
+ypoet/NetExtension	network	Chromium 浏览器校园网连接和重连插件
+yqmmm/beihanglogin	network	面向树莓派的北航深澜网关客户端
+yuts21/buaa_gw	network	使用 Go 登录北航校园网网关
+ywz978020607/pySrun4k_BeihangLogin	network	支持 Docker 部署的校园网登录与重连工具
+zhkmxx9302013/BUAA_AutoLogin	network	Linux 下自动连接 BUAA-WIFI
+zzdyyy/buaa_gateway_login	network	从命令行登录北航校园网网关
+102Liu/shulitongji	practice	研究生数理统计课程历年试题汇编
+airforce011/IoT_SS_BUAA	practice	物联网安全导论课程学习笔记
+akaki-ryoko/BUAA-natural-dialectics	practice	2025 至 2026 学年自然辩证法课程习题
+awesome-buaa-cs/awesome-buaa-co	practice	计组教材、实验工具与往届学习经验导航
+awesome-buaa-cs/co-discussions	practice	计算机组成原理课常见问题与讨论精选
+awesome-buaa-cs/fch-tutorial	practice	软件学院计算机硬件基础自学教程
+Betavion/BeihangMechatronicsLecture	practice	机电一体化实验课程指引与分步实践资料
+BUAA-AI-Research-Course-Sharing/Algorithm-iai	practice	人工智能学院算法设计与分析学习资料
+BUAA-AI-Research-Course-Sharing/Algorithmic-Game-iai	practice	人工智能学院算法博弈论笔记与拓展阅读
+BUAA-AI-Research-Course-Sharing/Combinatorics-iai	practice	人工智能学院组合数学学习材料
+BUAA-AI-Research-Course-Sharing/KE-iai	practice	人工智能学院知识工程学习资源
+BUAA-AI-Research-Course-Sharing/ML-iai	practice	人工智能学院机器学习课程资料
+BUAA-AI-Research-Course-Sharing/Optimization-iai	practice	人工智能学院最优化课程学习材料
+BUAA-AI-Research-Course-Sharing/pattern-recognition-iai	practice	人工智能学院模式识别课程资源
+BUAA-AI-Research-Course-Sharing/RL-iai	practice	人工智能学院强化学习课程配套示例
+BUAA-AI-Research-Course-Sharing/Set-Theory-and-Graph-Theory	practice	人工智能学院集合论与图论学习资料
+BUAA-AI-Research-Course-Sharing/SS-iai	practice	人工智能学院信号与系统课程资料
+buaa-os/mos.public	practice	操作系统课程 MOS 内核实验基础代码
+BUAA-QianCheng/BUAAComputerNetworkExperimentTutorial	practice	以 OMNeT++ 和 INET 复现计网实验的教程
+BUAA-SE-Compiling/c0-handbook	practice	软件学院编译原理实验 C0 语言指导书
+BUAA-SE-Compiling/mainpage	practice	软件学院编译原理实验课程主页
+BUAA-SE-Compiling/miniplc0-handbook	practice	软件学院编译原理实验 miniplc0 指导书
+BUAA-SE-Compiling/miniSysY	practice	软院编译实验 miniSysY 参考实现与测试用例
+BUAA-SE-Compiling/natrium	practice	软件学院 2020 年编译原理课程规划与资料
+BUAA-Soft-2024-Summer/Soft-Summer-2024	practice	软院 2024 年程序设计实践 C++ 与 EasyX 教程
+BUAA-Soft-2025-Summer/Soft-Summer-2025	practice	软院 2025 年程序设计实践开发指引与往年资源
+buaa-soft-summer/soft-summer-2022	practice	软件学院 2022 年夏季学期程序设计实践资料
+buaa-software-system-programmin/lecture-notes	practice	软院系统编程课件、Linux 实验指导与环境说明
+BUAA-VRCG/VR-Bridging-Tutorial-1	practice	虚拟现实技术专业衔接教程与示例代码
+buaa12345/BUAA-OS-a-insignificant-notebook	practice	操作系统课程笔记，含课件知识梳理与举例
+BUAAMogician/Mathematical-Analysis-Reference-for-BUAA	practice	北航数学分析课程辅助参考资料
+buyicoder/BUAA-OSlab	practice	操作系统课程实验学习笔记
+Caniformia/HangGai	practice	iOS 版航空航天概论练习题库
+cqy20070511/BUAA_CO_P5-P6_practice	practice	计组 P5、P6 上机模拟题与配套测试数据
+cqy20070511/BUAA_lssx2_Function	practice	离散数学（二）函数部分知识梳理
+DeNeRATe-cool/BUAA_AI_resources	practice	软件学院 2023 级人工智能学习资料
+DeNeRATe-cool/BUAA_Algorithm_resources	practice	软件学院 2023 级算法分析与设计学习资料
+DeNeRATe-cool/BUAA_CO_resources	practice	软件学院 2023 级计算机硬件基础课程资料
+DeNeRATe-cool/BUAA_Compiler_resources	practice	软件学院 2023 级编译技术课程资料
+DeNeRATe-cool/BUAA_ComputerNetwork_resources	practice	软件学院 2023 级计算机网络课程资料
+DeNeRATe-cool/BUAA_Database_resources	practice	软件学院 2023 级数据管理技术课程资料
+DeNeRATe-cool/BUAA_DiscreteMath_resources	practice	软件学院离散数学（二）学习资料
+DeNeRATe-cool/BUAA_OOP_resources	practice	软件学院 Java 面向对象程序设计课程资料
+DeNeRATe-cool/BUAA_OS_resources	practice	软件学院 2023 级操作系统课程资料
+dhy2000/x86Course	practice	x86 汇编程序设计课程笔记与实验材料
+Ding141/Data-Structure-source-BUAA-2026	practice	2026 年数据结构课程资料整理
+Dludora/BUAA_Compiler	practice	编译原理课程笔记与学习心得
+echo17666/BUAA2022-Computer-Networks	practice	软件学院 2022 年计算机网络课程笔记
+Enqurance/BUAA_2022_OS_Notes	practice	2022 年操作系统课程笔记
+fishcold789/BUAA17-instrument-training-1	practice	仪光科技综合训练（一）的电路设计与光电测量实践
+fkuner/BUAA_CA	practice	2021 年春高等体系结构学习资料
+Fucov/Data_structure_notes_2022	practice	2022 年数据结构课程学习笔记
+GaoQZEtienne/Numbers	practice	中法工程师学院法语数字听写练习
+GaryyGitHub/BUAA_Computer_Network_2024	practice	软件学院 2024 年秋计算机网络课程笔记
+GFCYqw/BUAA-Basic-Physics-Experiment	practice	2024 年秋基础物理实验（一）资料和数据处理示例
+GGN-2015/matrix-theory-final-exam	practice	2024 年秋矩阵论期末试题分析
+GoatGirl98/Walkthrough-of-ACCoding-in-BUAA	practice	软院 AC 编程平台多门公开课的算法题解
+hahakid/3D-point-cloud-processing-and-visualization-practice	practice	2024 年秋硕士课程三维点云处理与可视化实践
+hahakid/robot-navigation-in-action-with-python	practice	2025 年秋硕士课程机器人导航 Python 实践
+higherthandeer/BUAA_InternetExp	practice	计算机网络课程实验学习材料
+HOLYNOTBAD/Buaa-MeiXueJiChu	practice	美学基础课程复习资料与备考建议
+Horatio2001/BUAA_CS_DBS_2021	practice	计算机学院 2021 年数据库系统复习材料
+hrQAQ/BUAA_OS	practice	操作系统课程学习过程中的要点记录
+JesonChou/BUAA-Graduate-Matrix_Theory_and_ApplicationsII	practice	研究生矩阵理论与应用课程复习材料
+jiahuixu-lucky/OOpre-2026-Blog	practice	2026 年面向对象程序设计先导课学习总结
+JLsCodeSpace/EAA-BUAA	practice	工科高等代数课程学习资料
+JLsCodeSpace/EMA-BUAA	practice	工科数学分析课程学习资料
+KaguyaQiang/YaoGan_BUAA	practice	研究生遥感图像与视频处理技术期末总结
+kahpoh19/buaa-os-local-setup-guide	practice	操作系统课程 Git 仓库本地连接与配置教程
+kieran0625/buaa-engineering-ethics	practice	工程伦理分讲题库，支持收藏与错题复习
+KongBoao/Advanced-Algebra-in-Beihang-University	practice	2023 版《理科高等代数》习题解析与补充练习
+lantasmatic/PingPongTutorial	practice	软院 2023 年夏季学期 EasyX 图形编程教程
+LeeDua/BUAA-NetWork-Lab-Notes	practice	计算机网络课程与实验学习笔记
+liuchunyi-buaa/Engnieering_Calculative_Methods	practice	可靠性工程计算方法知识点总结与配套代码
+loheagn/Economic-management-notes	practice	2019 年春经济管理课程笔记
+Lunemere/BUAA-Mathematical-Analysis	practice	工科数学分析下册常见题型归纳
+LutingWang/x86Tutorial	practice	x86 汇编课程配套示例代码
+marki-nishicono/BUAA-Flight-dynamics-Note	practice	飞行力学课程笔记，提供排版源码与插图
+MaYeah233/buaa-ml-reliability-quiz	practice	博士课程《可靠性中的机器学习》公式自测题库
+MossDream/BUAA-2022-C	practice	C 语言入门练习选题及参考实现
+MossDream/BUAA-2022-DiscreteMathematics	practice	离散数学练习题与 Python 示例
+MossDream/BUAA-2022-DS_C	practice	数据结构训练题及 C 语言参考实现
+Muyiyunzi/ShuLiTongJi_BUAA	practice	数理统计课程笔记和复习材料
+Nala-YN/BUAA-OO-2023	practice	2023 年面向对象课程指导书与配套测试
+NightingaleCen/BUAAPyTorchTutor	practice	2023 年夏季学期 PyTorch 框架实验教程
+nihaotian1/BUAA-OOP-SoftwareConstruction-Notebook	practice	北航面向对象课程与 MIT 软件构造课程对照笔记
+nxjiang-jnx/BUAA_DS	practice	数据结构与程序设计课程笔记及练习代码
+pandazcx/Matrix-Theory	practice	网安学院研究生矩阵理论课程资料
+PannenetsF/CMOS-Analog-Integrated-Circuit	practice	2020 年秋 CMOS 模拟集成电路课程资料
+PannenetsF/Computer-Architecture	practice	微电子学院 2020 年秋计算机体系结构课程资料
+PannenetsF/Digital-System-Design	practice	2020 年秋数字系统设计课程资料
+PannenetsF/Electronic-circuit-2020-Spring	practice	微电子学院 2020 年春电子电路课程笔记
+PannenetsF/Fundamentals-of-Microelectronic-Physics-2020-Spring	practice	2020 年春微电子物理基础课程资料
+PannenetsF/Micro-Electronics-Device	practice	2020 年秋微电子器件课程资料
+PannenetsF/Signal-and-System-2020-Spring	practice	2020 年春信号与系统课程笔记
+pridezzh/buaa-chinese-modernization	practice	中国式现代化课程分讲题库，支持随机组题
+QAQLeonard/BUAA-Algorithm-2022	practice	软件学院 2022 年算法课程题目汇编
+QAQLeonard/BUAA-DataStructures-2022	practice	2022 年数据结构课程上机练习题
+rfhits/Discrete-Mathematics-2	practice	高工班离散数学（二）课程笔记
+rfhits/Operating-System-BUAA-2021	practice	2021 年操作系统课堂笔记、习题与实验解析
+sebuaa2020/Documents	practice	2020 年嵌入式方向软件工程课程讲义与文档示例
+SivilTaram/BUAA_CS_Summary	practice	计算机学院计算机组成原理实验总结
+SivilTaram/BUAAOS-guide-book	practice	小操作系统课程实验指导书
+SteveFauci/BUAA_AI_intro	practice	人工智能导论练习题、模拟考试与知识图谱
+stone926/BUAA-CO-Add-Instruction-Exams	practice	计组加指令练习与配套自定义指令脚本
+stratus-z/c-systems-review	practice	计算机学院 C 语言系统级编程复习网站
+StrivingLee/BUAA-Introductory-Combinatorics	practice	组合数学入门课程学习资源
+StrivingLee/Probability-and-Statistics	practice	概率论与数理统计入门课程资源
+su-yunhe/Intelligent-Computing	practice	智能计算系统课程实验与学习资料
+sunboximeng/beihangOO	practice	面向对象设计课程部分单元指导书
+Super-BUAA-2021/SE-Labs	practice	软件工程课程上机实验指导手册
+swoond/buaa-23-phys-eqs-complex-analysis	practice	数学物理方法分章讲义与交互式实验
+taotaoboom/buaa-matrix-theory	practice	矩阵论复习笔记、考试大纲与历年题目
+taotaoboom/buaa_machine_learning	practice	2025 年秋学院路校区机器学习复习笔记
+taotaoboom/buaa_mathematical_statistics	practice	数理统计核心知识点、配套练习与模拟卷
+Tarpelite/BUAA_C_tutorial	practice	北航 C 语言程序设计入门教程
+TonyYu02/BUAA-Dialektik-der-Natur	practice	自然辩证法概论课程练习题汇编
+TonyYu02/BUAA-Engineering-Ethics	practice	2026 年工程伦理期末复习题库
+TonyYu02/BUAA-Linear-System	practice	线性系统课程期末复习资料
+waker-buaa/BUAA_OO_guidebook	practice	面向对象设计与构造课程指导书
+wenh06/buaa-advanced-algebra-2021	practice	2021 年高等代数课程讲义与配套习题
+wifi-left/ai-course-practice	practice	人工智能导论网页复习练习，内容由 AI 生成
+wmzb1211/OS-courseware-and-coursework	practice	操作系统课程课件与配套练习
+wokron/BUAA-OS-2023	practice	2023 年春操作系统实验逐讲笔记与代码解析
+wokron/tolangc	practice	编译技术课程示例编译器与配套教程
+XuanSongchen/LearnObjectiveC	practice	软件学院 2015 年 Objective-C 学习笔记
+Yang-Taoming/BUAA-3-ComputerOrganization	practice	自动化学院微机原理课程学习资料
+Yang-Taoming/BUAA-DSP2026	practice	2026 届数字信号处理课程资料与项目示例
+yiranyyu/BUAA-SE-OS-summary	practice	软件学院操作系统课程知识总结
+ykang/Statistical-Computing-Buaa	practice	经管学院统计计算课程学习材料
+YuZhengze/Code-collection-Wrong-example-Buaa-2024-spring	practice	2024 年春 C 语言编程典型错误示例
+ZeXuanGong/PNDP	practice	“格物助航”计划每日一练题目汇编
+ZhaoGe-git/cognition-review	practice	认知基础十章知识梳理与易混概念辨析
+Ziyi623/BUAA-DS-AssistantNote	practice	数据结构助教整理的学习常见问题与解答
+ZJZphysics/buaa-point-groups	practice	物理课程晶体点群交互学习图谱
+ZzzzRyan/FuncQBank	practice	研究生泛函分析第二章与第三章部分习题
+AidanRao/joinup-server	social	北航软件工程项目「搭伙儿」小程序后端
+AkashiSensei/Learning_and_Living_Platform_Support	social	北航学习生活平台软件工程团队课程作品
+AlpacaRex/BUAA-Study-and-Life-Exchange-Forum	social	北航学习生活交流论坛的软件工程课程项目
+BachOzean/BUAA_Forum	social	北航论坛的网页前端项目原型
+banzong52/BUAAPlaneFighter	social	以未来北航学子为主角的太空飞行游戏
+BraidCN/BUAATrack1952	social	介绍北航校史的微信小程序课程作品
+buaa-limelight/BUAAWiki	social	以虚构校名记录校园轶事和新生经验的社区 Wiki
+BUAA2026SE-404NotFound/TimeCampus	social	「时光航迹」用地图与时光胶囊记录校园记忆
+buaaers-developers/BUAA_Circle_Public	social	BUAA Circle 校园圈子应用原型，含消息与任务页
+buaamc/buaa_nmb	social	在 Minecraft 中还原北航新主楼的草图和文档
+BUAASE-2026/BattleOfBuaa-Release	social	多人策略游戏《Battle of BUAA》发行版
+CatalpaXtra/BUAA-2024-Database	social	「航扑」食堂、课程和校园体验评分交流平台原型
+Crystal-River/BuaaActivityApp	social	「北航活动通」安卓应用课程项目
+Daddies-of-SE/ReedSailing-BackEnd	social	「一苇以航」校园活动与社交平台后端
+Daddies-of-SE/ReedSailing-Wechat	social	「一苇以航」校园活动与社交微信小程序
+Daddies-of-SE/SE2021_doc	social	「一苇以航」校园活动平台设计与开发文档
+flacode499/buaa-snake	social	融入北航校园元素的贪吃蛇小游戏
+fondoger/School	social	「社交北航」校园社交平台的 Flask 后端
+fondoger/Social_School	social	「社交北航」校园社交平台移动客户端
+guangmingzhengda/ihome-guide	social	北航 iHome 社区非官方使用指南
+He-hanhan/campus-run-game	social	以北航校园跑为主题的网页小游戏
+henry-liyingjie/buaa-guess	social	北航版「图寻」，根据画面猜校园地点
+ifduyue/buaatreeholes	social	「北航神秘树洞」历史项目
+isksk/CrowdWisdom_BUAA	social	基于地理位置的北航校园问答系统
+layjason/BUAA-SUMMER-2026	social	按兴趣发现、组织线下活动的北航社交平台原型
+Linterest/BUAATower-FrontEnd	social	北航 66 周年校庆小游戏前端
+luoenen/BUAA-QD	social	北航青岛研究院「未来青年」网络社区项目
+mike-egg123/Buaa-VAB	social	交流视频与书籍的北航社区项目
+Mmmusel/HandWrite	social	将文本排版为北航抬头信纸上的手写风格图片
+naruto7/kesheng-public	social	「刻声」把十秒校园声音标注在地图上的课程作品
+Oiiiink/BUAA-campus	social	以校园为主题的北航生活记录
+qingchenling/BUAA-WotaGal	social	以北航 Wota 艺社团重建为主题的文字养成游戏《光轨》
+qinix/iauth	social	北航 iHome 社区第三方认证的 Ruby 开发包
+qinix/omniauth-iauth	social	将 iHome 认证接入 OmniAuth 的适配器
+radonyl/pixel-buaa-firmware	social	Pixel BUAA 像素点阵硬件固件
+RedRevolution/LearnForFun-WeChatApp	social	「趣学」北航本科生小组学习微信小程序
+Regulus2005XM/WhiteMap_buaa	social	「北航白泽网」校园地图与论坛网站
+RobertYoung446/buaa-simulator	social	「北航模拟器」二维校园生活游戏设计与地图数据
+ryushinn/se-teamwork_bhac	social	北航活动中心软件工程团队项目
+SamuFlore/TreeholeBUAA	social	第三十五届冯如杯创意赛道的北航树洞原型
+shiyake/php-ihome	social	北航 iHome 校园社区旧版网站源码
+Slontia/iCourse	social	iCourse 北航课程资源交流平台
+Tao-kun/BSDN-API-Archive	social	北航软件开发者社区的后端接口存档
+Tao-kun/BSDN-Frontend-Archive	social	北航软件开发者社区的前端代码存档
+timdyh/UniActive	social	校内活动发布与社交平台 UniActive 安卓端
+timdyh/UniActive-Admin	social	UniActive 校园活动平台网页管理端
+timdyh/UniActive-Server	social	UniActive 校园活动平台服务端
+Vanellope0602/GroupChat_WeChatApp	social	面向北航本科生的课程群聊与学习交流小程序
+WindyDarian/Ocean-Scream	social	北航微软技术俱乐部 2012 年海盗主题 AI 对战游戏
+ww450724/frb-simulator	social	「北航冯如杯模拟器」课程作品
+xuanhuangyiqi/buaabt_message	social	未来花园社区消息提醒浏览器扩展
+xusyang/BUAA_Tower	social	北航 66 周年校庆小游戏网页项目
+yagaoer/BUAAbbs	social	北航论坛网站后端，数据库课程作品
+zhaoyiCC/iCourse	social	供北航同学分享课程资源和知识的交流网站
+zhaoyiCC/iCourse_Web	social	iCourse 校内资源分享网站早期实现
+BUAAduanyu/doubanbook-plug-in-of-BUAA-lib	sports	在豆瓣读书页面向北航图书馆荐购图书
+cjhCoder7/BUAA_badminton_court_monitor	sports	监测校内羽毛球馆可预约的场次
+Earnest-yzy/buaa-campus-football	sports	以只读页面展示北航校园足球赛事的课程项目
+KawaroX/bhlib	sports	查询和预约图书馆座位，未启用安全依赖时会明文保存密码
+max-vegetable/BUAA_CGYY	sports	通过浏览器操作北航场馆预约系统
+MrRoam/buaa-booking	sports	北航羽毛球场定时预约与订单确认助手
+squarezier/BUAA-Badminton-Court-Detector	sports	候羽，羽毛球场退订后通过飞书推送空场提醒
+sujunyang/lib_weixin	sports	在微信里检索北航图书馆馆藏并查看详情
+under-world-ship-it/BTicket	sports	面向北航羽毛球场的场地预约工具
+wellmslouis/BUAALibPeoNumData	sports	查询和分析北航图书馆在馆人数
+aofenghanyue/PhDThesisWordTemplate	thesis	博士学位论文 Word 模板
+Batheinautumnwind/buaa-master-proposal-latex	thesis	大科学装置研究院硕士开题与文献综述模板
+BFlameSwift/BUAAthesis-21	thesis	软件学院适配版 BUAAthesis
+BHOSC/BUAAthesis	thesis	北航开源俱乐部维护的毕业论文 LaTeX 模板
+charcai/buaa-software-thesis-proposal	thesis	软件学院毕业论文开题模板
+CheckBoxStudio/BUAAThesis	thesis	研究生学位论文 Word 和 LaTeX 模板
+cherichy/BUAA-typst	thesis	北航学位论文 Typst 排版模板
+Coekjan/thesis-proposal-buaa-scse.typ	thesis	计算机学院开题报告 Typst 模板
+Htallone/JBUAA	thesis	《北京航空航天大学学报》自然科学版非官方模板
+ianpas/auto-format	thesis	北航本科毕业论文排版工具
+ixzhao/BUAA_Dissertation_Template	thesis	硕博毕业论文 Word 模板
+JunyiHua/latex-mould-for-BUAA-bachelor-thesis-2021	thesis	2021 版本科毕业论文 LaTeX 模板
+JunyiHua/typora-mould-css-for-thesis-BUAA	thesis	用 Typora 预览北航毕业论文排版
+KagamiChan/BUAAthesis-mod	thesis	由 BUAAthesis 改写的论文及参考文献样式
+kaliunren/CSL-Beihang-thesis-reference-format	thesis	北航学位论文参考文献 Zotero 样式文件
+Kelmory/BUAA-Thesis-BWE	thesis	本科毕业设计论文模板
+LambdaZ/BUAA_Doctor_Proposal_Unofficial	thesis	42 系博士开题报告与文献综述 LaTeX 模板
+lantasmatic/BUAA-Thesis-Template	thesis	本科毕业设计 Word 模板
+MiMaxUltra/BUAA-Assay	thesis	毕业设计论文 LaTeX 模板
+mRasey/Paper	thesis	北航论文格式校正项目
+niuffs/BUAA-Templates	thesis	研究生开题、文献综述与学位论文模板
+okatsu-qin/---	thesis	数学学院研究生开题与文献综述模板
+PoPsicleTan/buaa-master-proposal	thesis	硕士开题报告 LaTeX 模板
+qwweezeng/BUAA_open_thesis_latex	thesis	学位论文开题报告 LaTeX 模板
+TonyYu02/BUAA-Thesis-Proposal-LaTeX	thesis	三系硕士开题报告与文献综述模板
+wangjq4214/buaa-thesis	thesis	使用 Typst 排版北航学位论文
+wangyunduo/buaa-proposal	thesis	研究生开题报告 LaTeX 模板
+wenzhe-xu/buaa_thesis_proposal_template	thesis	硕士开题报告 LaTeX 模板
+yundongbanxia/buaa-cn-thesis-figure-skill	thesis	用 Matplotlib 制作北航中文论文插图的技能
+yuwenhan07/BUAA-Undergraduate-Thesis-Template	thesis	本科开题、中期报告与毕业论文三套模板
+yzd-v/BUAA_thesis_overleaf	thesis	适用于 Overleaf 的毕业论文 LaTeX 模板
+ZhouKanglei/BUAAProposal	thesis	计算机学院开题报告和文献综述模板
+ZhuGongpu/BUAA-Graduate-Dissertation-Template	thesis	研究生毕业论文模板
+1625081/freshman	welcome	面向北航新生的迎新平台原型
+blueicebear2505/beihang-campus-knowledge-graph	welcome	杭州国际校园的校园知识图谱
+BUAA-SCSE-Survival-Manual/BUAA-SCSE-Survival-Manual	welcome	计算机学院新生手册，涵盖课程、科研和发展方向
+BUAA-Wjay/BUAANew	welcome	本科新生报到、住宿和校园生活常见问题
+buaahub/awesome-buaa	welcome	北航同学维护的校园工具与脚本分类清单
+hdhqsmile/buaasoft-wechat	welcome	北航软件学院微信公众平台项目
+junshi0227/Buaa-Practice-Q-A	welcome	北航「The Journey to Future」实践队问答平台
+liqinggu979-bot/beihang-paian	welcome	「北航拍案」校园资讯与科技竞赛信息汇总
+moonmagian/buaaQQBot	welcome	回答北航日常问题的 QQ 机器人
+moranfeixiang/BUAATable	welcome	北航系号和学院、书院名称的对照表
+MrCroxx/BuaaHelper-Android	welcome	北航校园通知助手的安卓客户端
+osMrPigHead/abuu-start	welcome	「航启首页」北航主题浏览器起始页
+PEKEW/BUAA-CS-INFO	welcome	按关键词匹配和推送计算机学院公开通知
+wang13520142562-netizen/buaa-practice-qa	welcome	为想了解北航的学生提供在线问答的平台
+xpddwn/SchoolHelper	welcome	面向北航学生的校内新闻阅读应用
+YanXiaoBai/Shi-E-Hierophant-H5	welcome	介绍士谔书院导师的移动网页

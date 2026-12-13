@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#092965">
+  <meta name="referrer" content="no-referrer">
+  <title>Awesome BUAA · 北航生活与学习</title>
+  <style>
+    :root {
+      --ink: #10254b;
+      --muted: #586b86;
+      --blue: #105ac8;
+      --rule: #dfe6ef;
+      --bar: 80px;
+      --side: 240px;
+      --gutter: clamp(26px, 3.2vw, 54px);
+      font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+            "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+      background: white;
+      scroll-padding-top: calc(var(--bar) + 10px);
+    }
+    * { box-sizing: border-box }
+    body, h1, h2, p { margin: 0 }
+    a { color: inherit; text-decoration: none }
+    input, select, button { font: inherit; color: inherit }
+    button, select, label, [type=checkbox] { cursor: pointer }
+    button { border: 0; background: transparent; padding: 0 }
+    :focus-visible { outline: 3px solid #539bff; outline-offset: 2px }
+    svg { display: block; flex: none }
+    .wrap { margin: auto; width: min(91%, 1280px) }
+    .split { display: grid; grid-template-columns: var(--side) minmax(0, 1fr); gap: var(--gutter) }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+
+    header {
+      color: white;
+      background: linear-gradient(112deg, #081f50 0%, #0b347e 54%, #1155b9 100%);
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+    }
+    .masthead { position: relative; padding-block: 34px 36px }
+    .art {
+      position: absolute;
+      z-index: -1;
+      width: 800px;
+      height: 260px;
+      top: 50%;
+      transform: translateY(-50%);
+      right: 1%;
+      pointer-events: none;
+    }
+    .kicker { display: flex; align-items: center; gap: 11px; font-size: 15px; font-weight: 600; letter-spacing: .12em }
+    .kicker::before {
+      content: "";
+      width: 23px;
+      height: 13px;
+      transform: skewX(-26deg);
+      background: repeating-linear-gradient(90deg, #ffca55 0 5px, transparent 5px 8px);
+    }
+    h1 { margin: 10px 0 15px; font: 750 clamp(42px, 4.6vw, 64px)/1.08 Arial, sans-serif; letter-spacing: -.048em }
+    .stats { display: flex; align-items: center; flex-wrap: wrap; gap: 0 14px; font-size: 14px; color: #d7e7ff }
+    .stats strong { font-size: 16px; color: white }
+    .stats span + span { position: relative; padding-left: 15px }
+    .stats span + span::before { position: absolute; content: ""; left: 0; top: 23%; height: 54%; border-left: 1px solid #bed8ff66 }
+    .source {
+      position: absolute;
+      top: 30px;
+      right: 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 13px;
+      font-size: 14px;
+      font-weight: 600;
+      color: white;
+      background: #0c32699c;
+      border: 1px solid #bad9ff75;
+      border-radius: 8px;
+    }
+    .source:hover { background: #123d7c }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      background: white;
+      border-bottom: 1px solid var(--rule);
+    }
+    .toolbar .split { min-height: var(--bar); align-items: center }
+    h2 { font-size: 21px; font-weight: 680 }
+    #count { display: inline-block; margin-left: 10px; font-size: 14px; font-weight: 500; color: var(--muted) }
+    .controls { display: flex; align-items: center; gap: clamp(16px, 2vw, 32px); font-size: 14px; white-space: nowrap }
+    .search {
+      display: flex;
+      align-items: center;
+      height: 43px;
+      flex: 1;
+      min-width: 0;
+      padding: 0 13px;
+      gap: 10px;
+      color: var(--muted);
+      background: #f7f9fc;
+      border: 1px solid #d5deea;
+      border-radius: 9px;
+      cursor: text;
+    }
+    .search:focus-within { background: white; border-color: var(--blue); box-shadow: 0 0 0 3px #105ac81a }
+    #query { background: transparent; color: var(--ink); width: 100%; min-width: 0; border: 0; padding: 0; outline: none }
+    #query::placeholder { color: #697b94; opacity: 1 }
+    kbd { background: white; padding: 0 6px; border: 1px solid var(--rule); border-radius: 4px; font: 13px/19px monospace }
+    .toggle { display: flex; align-items: center; gap: 7px; min-height: 40px }
+    .toggle input { width: 16px; height: 16px; margin: 0; accent-color: var(--blue) }
+    select {
+      max-width: 100%;
+      min-width: 0;
+      height: 40px;
+      padding: 0 9px;
+      border-radius: 8px;
+      border: 1px solid #d5deea;
+      background: white;
+    }
+    #category { display: none }
+    main { align-items: start; padding: 20px 0 50px }
+    aside {
+      position: sticky;
+      top: calc(var(--bar) + 14px);
+      max-height: calc(100vh - var(--bar) - 28px);
+      max-height: calc(100dvh - var(--bar) - 28px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+      scrollbar-color: #d3deef transparent;
+      padding: 3px 10px 4px 3px;
+      margin-left: -3px;
+    }
+    .cat {
+      display: flex;
+      width: 100%;
+      justify-content: space-between;
+      gap: 6px;
+      align-items: center;
+      margin-bottom: 3px;
+      padding: 9px 11px;
+      border-radius: 7px;
+      font-size: 14px;
+      color: #354b6d;
+      text-align: left;
+    }
+    .cat span { color: var(--muted); font-size: 13px }
+    .cat:hover { background: #f3f7fc }
+    .cat[aria-pressed=true] { color: var(--blue); background: #e9f2ff; font-weight: 650 }
+    .cat[aria-pressed=true] span { color: var(--blue) }
+
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; text-align: left }
+    th { font-size: 13px; font-weight: 500; color: var(--muted); padding: 10px 0 13px }
+    th, td { border-bottom: 1px solid var(--rule) }
+    th:first-child, .rank { width: 62px; text-align: center; padding-right: 16px }
+    th:nth-child(3) { width: 161px }
+    th:nth-child(4) { width: 84px; text-align: right }
+    th:last-child { width: 114px; text-align: right }
+    td { padding: 18px 0; vertical-align: middle }
+    tbody tr:hover { background: #f9fbff }
+    .rank { font-size: 16px; color: var(--muted) }
+    .rank span { display: inline-block; min-width: 30px; padding: 3px 5px }
+    .top span { font-weight: 700; background: #e8f1ff; color: #104faa; border-radius: 7px }
+    .first span { color: #734100; background: #ffdf8c }
+    .project { overflow-wrap: anywhere; padding-right: 14px }
+    .project a { color: var(--blue); font-size: 17px; line-height: 1.4; font-weight: 650 }
+    .project a:hover { text-decoration: underline; text-underline-offset: 3px }
+    .owner { color: #435d85; font-size: 15px; font-weight: 450 }
+    .description { margin-top: 4px; font-size: 14px; color: #405370; line-height: 1.65 }
+    .flag { font-size: 11px; color: #4a5c76; border: 1px solid #ced9e8; border-radius: 4px; margin-left: 7px; padding: 2px 5px; white-space: nowrap }
+    .type, .updated { font-size: 13px; color: var(--muted) }
+    .stars, .updated { text-align: right; white-space: nowrap }
+    .stars { font-weight: 650 }
+    .stars::before { content: "★"; color: #e99513; font-size: 15px; margin-right: 6px }
+    #empty { text-align: center; padding: 60px 12px; color: var(--muted) }
+    #empty button { font-weight: 600; color: var(--blue); margin-top: 14px; padding: 9px 17px; background: #edf5ff; border-radius: 8px }
+
+    @media (max-width: 1150px) {
+      :root { --side: 215px; --gutter: 20px }
+      .wrap { width: 94% }
+      .art { width: 68vw; right: 0 }
+      .controls { gap: 14px }
+      th:nth-child(3) { width: 123px }
+      th:nth-child(4) { width: 72px }
+      th:last-child { width: 101px }
+      th:first-child, .rank { width: 48px; padding-right: 10px }
+      .cat { padding: 9px 7px }
+    }
+    @media (max-width: 960px) {
+      :root { --bar: 159px }
+      .wrap { width: 92% }
+      .split { display: block }
+      aside, kbd { display: none }
+      .masthead { padding-block: 28px }
+      .art { right: -6%; width: 67vw; top: 62% }
+      .source { top: 18px; padding: 5px 10px }
+      .toolbar .split { display: flex; flex-direction: column-reverse; gap: 10px; align-items: stretch; padding: 13px 0 9px }
+      .controls { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 14px }
+      .search { grid-column: 1 / -1 }
+      .toggle { grid-area: 2 / 2; justify-self: end }
+      #category { display: block; width: 100% }
+      #sort { position: absolute; bottom: 10px; right: 4%; height: 32px; font-size: 14px; border: 0; color: var(--blue); padding: 0 }
+      .toolbar .wrap { min-height: auto }
+      h2 { font-size: 18px; line-height: 33px }
+      #query { font-size: 16px }
+      main { padding-top: 3px }
+    }
+    @media (max-width: 720px) {
+      .wrap { width: 90% }
+      .art [stroke-dasharray] { display: none }
+      .masthead { padding: 23px 0 20px }
+      .kicker { font-size: 13px; letter-spacing: .06em }
+      .kicker::before { height: 11px }
+      h1 { font-size: clamp(30px, 7.9vw, 42px); margin: 17px 0 13px }
+      .art { width: 380px; right: -102px; top: 54%; height: auto }
+      .source { padding: 3px 6px; gap: 4px; font-size: 12px }
+      .source svg { width: 14px }
+      .stats { font-size: 12px; gap: 0 8px }
+      .stats strong { font-size: 13px }
+      .stats span + span { padding-left: 9px }
+      #sort { right: 5% }
+      table, tbody { display: block }
+      thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+      tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px 13px; padding: 15px 0; border-bottom: 1px solid var(--rule) }
+      td { display: block; padding: 0; border: 0 }
+      .rank { width: auto; text-align: left; font-size: 12px; align-self: center; padding: 0 }
+      .rank span { min-width: 0; padding: 2px 6px; background: #f1f4f8; border-radius: 5px }
+      .rank span::before { content: "总榜 #" }
+      .top span { background: #e8f1ff }
+      .first span { background: #ffdf8c }
+      .project { grid-row: 2; grid-column: 1 / -1; padding: 0 }
+      .type { grid-row: 1; grid-column: 2; align-self: center; font-size: 12px; text-align: right }
+      .stars { grid-row: 1; grid-column: 3; font-size: 14px; align-self: center }
+      .updated { grid-column: 1 / -1; font-size: 12px; text-align: left }
+      .updated::before { content: "最近推送 " }
+    }
+    @media (max-width: 380px) {
+      .art { width: 260px; right: -66px }
+      .project a { font-size: 16px }
+      .controls { font-size: 13px; column-gap: 9px }
+      tbody tr { column-gap: 7px }
+      .type { max-width: 9em }
+    }
+    @media (max-height: 470px) {
+      .toolbar { position: static }
+      .toolbar .wrap { position: relative }
+      #sort { right: 0 }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap masthead">
+      <svg class="art" viewBox="0 0 800 260" aria-hidden="true">
+        <defs>
+          <pattern id="marks" width="56" height="56" patternUnits="userSpaceOnUse">
+            <path d="M0 4H8M4 0V8" fill="none" stroke="#bddbff" opacity=".25"/>
+          </pattern>
+          <linearGradient id="wing" x1="0" y1="0" x2="0.8" y2="1">
+            <stop stop-color="#fff"/><stop offset="1" stop-color="#b8dcff"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#marks)" d="M185 0H800V260H185Z"/>
+        <g fill="none" stroke="#aad4ff" stroke-width="1" opacity=".23">
+          <circle cx="524" cy="122" r="124"/><circle cx="524" cy="122" r="172"/>
+          <circle cx="524" cy="122" r="219"/>
+          <path d="M524 0V260M275 122H800M305 260 704 0"/>
+        </g>
+        <circle cx="529" cy="123" r="75" fill="#1976df"/>
+        <circle cx="552" cy="96" r="45" fill="#ffc044"/>
+        <path d="M0 242C138 223 323 241 348 129C361 71 272 82 295 147C311 193 401 197 473 155"
+              fill="none" stroke="#bedaFF" stroke-width="2.3" stroke-dasharray="6 9" stroke-linecap="round"/>
+        <g transform="rotate(-9 522 121)">
+          <path fill="url(#wing)" d="M407 104 638 56 491 137Z"/>
+          <path fill="#559fea" d="M491 137 638 56 522 146 485 190Z"/>
+          <path fill="#093876" d="m485 190 37-44 17 26Z"/>
+          <path fill="white" d="M516 145 638 56 580 198Z"/>
+        </g>
+        <g fill="none" stroke="#b5dcff" stroke-width="2.5" stroke-linecap="round">
+          <path d="m410 172 48-24m-31 34 41-20m181-64 66-31m-76 39 26-12"/>
+        </g>
+      </svg>
+      <p class="kicker">北航生活与学习</p>
+      <h1>Awesome BUAA</h1>
+      <p class="stats">
+        <span><strong id="total"></strong> 个仓库</span>
+        <span><strong id="groups"></strong> 个分类</span>
+        <span>更新于 <time id="date"></time></span>
+      </p>
+      <a class="source" href="https://github.com/EthanHuangEbor/awesome-buaa" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看 Awesome BUAA">
+        GitHub
+        <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M4 16 16 4M5 4H16V15"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+  <div class="toolbar">
+    <div class="wrap split">
+      <h2 id="title">仓库榜单<span id="count" role="status"></span></h2>
+      <div class="controls" role="search">
+        <label class="search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5" stroke-linecap="round"/>
+          </svg>
+          <input type="search" id="query" autocomplete="off" placeholder="搜索仓库、作者或用途" aria-label="搜索仓库、作者或用途" aria-keyshortcuts="/">
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+        <select id="category" aria-label="按分类筛选"></select>
+        <label class="toggle"><input id="hide" type="checkbox">隐藏已归档</label>
+        <select id="sort" aria-label="排序方式">
+          <option value="stars">Star 从高到低</option>
+          <option value="pushed">最近推送优先</option>
+        </select>
+      </div>
+    </div>
+  </div>
+  <main class="wrap split">
+    <aside id="categories" aria-label="按分类筛选"></aside>
+    <section aria-labelledby="title">
+      <table>
+        <caption class="sr-only">全站 Star 排名，筛选后保留原总榜名次</caption>
+        <thead>
+          <tr><th>总榜</th><th>仓库与用途</th><th>分类</th><th>Star</th><th>最近推送</th></tr>
+        </thead>
+        <tbody id="results"></tbody>
+      </table>
+      <div id="empty" hidden>
+        <p>没有符合条件的仓库</p>
+        <button id="reset" type="button">清除筛选</button>
+      </div>
+      <noscript>请启用 JavaScript 以查看本地榜单。</noscript>
+    </section>
+  </main>
+  <script>
+    'use strict';
+    const catalog = __CATALOG__;
+    const get = id => document.getElementById(id);
+    const query = get('query'), category = get('category'), hide = get('hide'), sort = get('sort');
+    const masthead = document.querySelector('header');
+    const normalize = text => text.normalize('NFKC').toLowerCase();
+
+    function element(tag, className, text) {
+      const node = document.createElement(tag);
+      node.className = className;
+      node.textContent = text;
+      return node;
+    }
+
+    function makeRow(row) {
+      const tr = document.createElement('tr');
+      const rank = element('td', 'rank' + (row.rank === 1 ? ' first top' : row.rank <= 3 ? ' top' : ''), '');
+      rank.append(element('span', '', row.rank));
+      const project = element('td', 'project', '');
+      const [owner, repo] = row.name.split('/');
+      const link = element('a', '', repo);
+      link.prepend(element('span', 'owner', owner + '/'), document.createElement('wbr'));
+      link.href = 'https://github.com/' + encodeURIComponent(owner) + '/' + encodeURIComponent(repo);
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      project.append(link);
+      if (row.archived) project.append(element('span', 'flag', '已归档'));
+      if (row.fork) project.append(element('span', 'flag', 'Fork'));
+      project.append(element('p', 'description', row.description));
+      tr.append(rank, project, element('td', 'type', catalog.categories[row.category]),
+        element('td', 'stars', row.stars.toLocaleString('zh-CN')), element('td', 'updated', row.pushed || '暂无记录'));
+      return tr;
+    }
+
+    const entries = catalog.rows.map(row => ({
+      row, node: makeRow(row),
+      search: normalize([row.name, row.description, catalog.categories[row.category]].join(' '))
+    }));
+    const buttons = new Map();
+    get('total').textContent = entries.length;
+    get('groups').textContent = Object.keys(catalog.categories).length;
+    get('date').dateTime = get('date').textContent = catalog.date;
+    for (const [key, label] of [['', '全部分类'], ...Object.entries(catalog.categories)]) {
+      const button = element('button', 'cat', label);
+      button.append(element('span', '', ''));
+      button.addEventListener('click', () => {
+        category.value = key;
+        render();
+      });
+      buttons.set(key, button);
+      get('categories').append(button);
+      category.add(new Option(label, key));
+    }
+
+    function render() {
+      const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
+      const matches = entries.filter(({ row, search }) =>
+        !(hide.checked && row.archived) && words.every(word => search.includes(word)));
+      const counts = new Map([['', matches.length]]);
+      for (const { row } of matches) counts.set(row.category, (counts.get(row.category) || 0) + 1);
+      for (const [key, button] of buttons) {
+        button.setAttribute('aria-pressed', String(category.value === key));
+        button.lastElementChild.textContent = counts.get(key) || 0;
+      }
+      const visible = matches.filter(({ row }) => !category.value || row.category === category.value);
+      visible.sort(({ row: a }, { row: b }) => {
+        if (sort.value === 'pushed' && a.pushed !== b.pushed) {
+          return (b.pushed || '').localeCompare(a.pushed || '');
+        }
+        return a.rank - b.rank;
+      });
+      const start = masthead.offsetHeight;
+      if (window.scrollY > start) window.scrollTo(0, start);
+      get('count').textContent = visible.length + ' 个项目';
+      get('results').replaceChildren(...visible.map(entry => entry.node));
+      get('empty').hidden = visible.length !== 0;
+    }
+    query.addEventListener('input', render);
+    for (const control of [category, hide, sort]) control.addEventListener('change', render);
+    get('reset').addEventListener('click', () => {
+      query.value = category.value = '';
+      hide.checked = false;
+      render();
+      query.focus();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === '/' && !event.isComposing && !event.ctrlKey && !event.altKey && !event.metaKey && event.target !== query) {
+        event.preventDefault();
+        query.focus();
+      }
+    });
+    render();
+  </script>
+</body>
+</html>

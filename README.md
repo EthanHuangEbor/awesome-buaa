@@ -5,7 +5,7 @@
 
 **700 个公开仓库** · 18 个分类 · 2026-12-13（北京时间）
 
-**[全部 Star 排名](RANKING.md)**　/　**[按分类浏览](CATEGORIES.md)**　/　[下载离线搜索页](https://github.com/EthanHuangEbor/awesome-buaa/raw/refs/heads/main/docs/index.html)　/　[补充项目](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=project.yml)
+**[在线搜索仓库 ↗](https://ethanhuangebor.github.io/awesome-buaa/)**　/　[全部 Star 排名](RANKING.md)　/　[按分类浏览](CATEGORIES.md)　/　[下载离线搜索页](https://github.com/EthanHuangEbor/awesome-buaa/raw/refs/heads/main/docs/index.html)　/　[补充项目](https://github.com/EthanHuangEbor/awesome-buaa/issues/new?template=project.yml)
 
 ## 常用入口
 
@@ -46,7 +46,7 @@
 
 ## 如何使用这份清单
 
-- **查找项目**　分类页可用浏览器查找。下载 [单文件搜索页](docs/index.html) 后在浏览器打开，可按关键词、分类、归档状态筛选，也能按最近推送排序。
+- **查找项目**　打开[在线搜索页](https://ethanhuangebor.github.io/awesome-buaa/)，按 `/` 搜索仓库名、作者或用途。可以输入“食堂”“电费”或“课表 Android”，再按分类筛选、隐藏已归档项目，或按最近推送排序。
 - **理解排名**　按 GitHub Star 数从高到低排列，同星按完整仓库名排序，忽略大小写。含 35 个已归档仓库。最近推送日期按北京时间显示。Star 反映关注度，项目是否适配当前校内系统请查阅原仓库。
 - **使用前**　这里是非官方索引。历史资料、课程原型和停服项目也可能在列。涉及账号、课件、选课或预约时，请先检查权限、凭据处理方式和学校规定。
 - **更新与纠错**　GitHub Actions 每周刷新一次已收录仓库的公开数据。新增项目和分类由人工审核，欢迎[提交线索或更正](CONTRIBUTING.md)。

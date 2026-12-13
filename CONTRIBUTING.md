@@ -42,8 +42,8 @@ python3 -m unittest discover -s scripts
 python3 scripts/build.py --check
 ```
 
-只改展示样式时，运行 `python3 scripts/build.py` 即可用现有快照离线重建。首页、总榜、分类索引和 [离线搜索页](docs/index.html) 都由脚本生成。网页模板在 [scripts/index.template.html](scripts/index.template.html)。
+只改展示样式时，运行 `python3 scripts/build.py` 即可用现有快照离线重建。首页、总榜、分类索引和[在线搜索页](https://ethanhuangebor.github.io/awesome-buaa/)都由脚本生成。网页模板在 [scripts/index.template.html](scripts/index.template.html)，生成的 [docs/index.html](docs/index.html) 也能下载后离线使用。
 
-[更新工作流](.github/workflows/ranking.yml)计划每周一北京时间 07:17 刷新已有项目，也可以在 Actions 中手动运行。提交和拉取请求只触发离线检查。新增项目由维护者核对后加入清单。
+[更新工作流](.github/workflows/ranking.yml)计划每周一北京时间 07:17 刷新已有项目，也可以在 Actions 中手动运行。推送到 `main` 或刷新榜单成功后，工作流会将 `docs/` 发布到 GitHub Pages。拉取请求只运行离线检查。新增项目由维护者核对后加入清单。
 
 [返回首页](README.md) · [Star 总榜](RANKING.md) · [分类索引](CATEGORIES.md)

@@ -1,4 +1,4 @@
-name: 校验与更新榜单
+name: 校验榜单与发布搜索页
 
 on:
   push:
@@ -21,6 +21,11 @@ jobs:
           persist-credentials: false
       - run: python3 -m unittest discover -s scripts
       - run: python3 scripts/build.py --check
+      - name: 打包主分支搜索页
+        if: github.event_name == 'push'
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: docs
 
   refresh:
     needs: check
@@ -45,3 +50,29 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "更新 GitHub Star 排名与分类索引"
           git push origin HEAD:main
+      # GITHUB_TOKEN 推送不会触发新的 push 工作流，直接打包本次刷新结果。
+      - name: 打包更新后的搜索页
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: docs
+
+  deploy:
+    needs: [check, refresh]
+    # 普通 push 时 refresh 会跳过，此时直接使用 check 打包的页面。
+    if: >-
+      !cancelled() && github.ref == 'refs/heads/main' &&
+      needs.check.result == 'success' &&
+      (github.event_name == 'push' || needs.refresh.result == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    concurrency: github-pages
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 发布到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

@@ -1,4 +1,4 @@
-"""Render the README, full Star ranking, category tables and offline search page."""
+"""Render the README, rankings and the standalone search page served on GitHub Pages."""
 import argparse
 import json
 from collections import Counter
@@ -8,6 +8,7 @@ from catalog import CATEGORIES, ROOT, SNAPSHOT, load_projects, ranked, refresh, 
 
 GITHUB = 'https://github.com/'
 HOME = GITHUB + 'EthanHuangEbor/awesome-buaa'
+PAGES = 'https://ethanhuangebor.github.io/awesome-buaa/'
 NOTICE = '<!-- 由 scripts/build.py 生成。增删项目请编辑 data/projects.tsv。 -->'
 SHORTCUTS = [
     ('新生入学', 'BUAA-Wjay/BUAANew'),
@@ -76,7 +77,7 @@ def render(projects, snapshot):
         NOTICE, '# Awesome BUAA · 北航生活与学习', '',
         '从第一次到校找宿舍，到导出课表、选自习室、准备毕业答辩，按用途查找北京航空航天大学相关的 GitHub 项目。', '',
         status, '',
-        f'**[全部 Star 排名](RANKING.md)**　/　**[按分类浏览](CATEGORIES.md)**　/　'
+        f'**[在线搜索仓库 ↗]({PAGES})**　/　[全部 Star 排名](RANKING.md)　/　[按分类浏览](CATEGORIES.md)　/　'
         f'[下载离线搜索页]({HOME}/raw/refs/heads/main/docs/index.html)　/　'
         f'[补充项目]({HOME}/issues/new?template=project.yml)', '',
         '## 常用入口', '', ' · '.join(shortcuts), '',
@@ -84,7 +85,7 @@ def render(projects, snapshot):
         '## GitHub Star 前 15 名', '', *table(rows[:15]), '',
         f'[查看全部 {len(rows)} 个仓库的排名 →](RANKING.md)', '',
         '## 如何使用这份清单', '',
-        '- **查找项目**　分类页可用浏览器查找。下载 [单文件搜索页](docs/index.html) 后在浏览器打开，可按关键词、分类、归档状态筛选，也能按最近推送排序。',
+        f'- **查找项目**　打开[在线搜索页]({PAGES})，按 `/` 搜索仓库名、作者或用途。可以输入“食堂”“电费”或“课表 Android”，再按分类筛选、隐藏已归档项目，或按最近推送排序。',
         '- **理解排名**　' + note + 'Star 反映关注度，项目是否适配当前校内系统请查阅原仓库。',
         '- **使用前**　这里是非官方索引。历史资料、课程原型和停服项目也可能在列。涉及账号、课件、选课或预约时，请先检查权限、凭据处理方式和学校规定。',
         '- **更新与纠错**　GitHub Actions 每周刷新一次已收录仓库的公开数据。新增项目和分类由人工审核，欢迎[提交线索或更正](CONTRIBUTING.md)。', '',
@@ -116,7 +117,7 @@ def render(projects, snapshot):
                            *table(group), '', '[返回分类索引](#分类索引)', ''])
     template = Path(__file__).with_name('index.template.html').read_text(encoding='utf-8')
     if template.count('__CATALOG__') != 1:
-        raise ValueError('离线页模板缺少唯一的数据位置')
+        raise ValueError('搜索页模板缺少唯一的数据位置')
     data = {'date': date, 'categories': CATEGORIES,
             'rows': [{k: v for k, v in r.items() if k != 'id'} for r in rows]}
     embedded = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')

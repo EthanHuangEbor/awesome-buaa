@@ -68,6 +68,8 @@ class CatalogTests(unittest.TestCase):
         snapshot = json.loads(SNAPSHOT.read_text(encoding='utf-8'))
         items = ranked(projects, snapshot)
         files = render(projects, snapshot)
+        self.assertIn('](https://ethanhuangebor.github.io/awesome-buaa/)',
+                      files['README.md'].split('## 常用入口')[0])
         names = [r['name'] for r in items]
         for file in ('RANKING.md', 'CATEGORIES.md'):
             links = re.findall(r'\]\(https://github.com/([^/)]+/[^/)]+)\)', files[file])

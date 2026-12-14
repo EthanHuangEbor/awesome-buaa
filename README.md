@@ -3,7 +3,7 @@
 
 从第一次到校找宿舍，到导出课表、选自习室、准备毕业答辩，按用途查找北京航空航天大学相关的 GitHub 项目。
 
-**700 个公开仓库** · 18 个分类 · 2026-12-13（北京时间）
+**700 个公开仓库** · 18 个分类 · 2026-12-14（北京时间）
 
 **[仓库榜单](https://ethanhuangebor.github.io/awesome-buaa/)**　/　**[子项目维护](https://ethanhuangebor.github.io/awesome-buaa/#recruit)**　/　**[项目维护](https://ethanhuangebor.github.io/awesome-buaa/#maintain)**
 
@@ -37,16 +37,16 @@
 
 | 总榜 | Stars | 仓库 | 用途 | 最近推送 |
 | ---: | ---: | --- | --- | --- |
-| 1 | 2,320 | [TheBloodthirster/BUAA_Course_Sharing](https://github.com/TheBloodthirster/BUAA_Course_Sharing) | 多学院课程资料共享，含计算机研究生选课经验 | 2026-07-04 |
+| 1 | 2,321 | [TheBloodthirster/BUAA_Course_Sharing](https://github.com/TheBloodthirster/BUAA_Course_Sharing) | 多学院课程资料共享，含计算机研究生选课经验 | 2026-07-04 |
 | 2 | 1,289 | [BHOSC/BUAAthesis](https://github.com/BHOSC/BUAAthesis) | 北航开源俱乐部维护的毕业论文 LaTeX 模板 | 2025-01-12 |
 | 3 | 612 | [CheckBoxStudio/BUAAThesis](https://github.com/CheckBoxStudio/BUAAThesis) | 研究生学位论文 Word 和 LaTeX 模板 | 2024-02-01 |
-| 4 | 488 | [buaahub/awesome-buaa](https://github.com/buaahub/awesome-buaa) | 北航同学维护的校园工具与脚本分类清单 | 2026-09-10 |
-| 5 | 440 | [BUAASubnet/UBAA](https://github.com/BUAASubnet/UBAA) | 智慧北航跨平台客户端，整合课表、作业、成绩、预约和云盘 | 2026-12-13 |
+| 4 | 489 | [buaahub/awesome-buaa](https://github.com/buaahub/awesome-buaa) | 北航同学维护的校园工具与脚本分类清单 | 2026-09-10 |
+| 5 | 441 | [BUAASubnet/UBAA](https://github.com/BUAASubnet/UBAA) | 智慧北航跨平台客户端，整合课表、作业、成绩、预约和云盘 | 2026-12-14 |
 | 6 | 339 | [GoatGirl98/Walkthrough-of-ACCoding-in-BUAA](https://github.com/GoatGirl98/Walkthrough-of-ACCoding-in-BUAA) | 软院 AC 编程平台多门公开课的算法题解 | 2025-02-08 |
 | 7 | 253 | [Muyiyunzi/ShuLiTongJi_BUAA](https://github.com/Muyiyunzi/ShuLiTongJi_BUAA) | 数理统计课程笔记和复习材料 | 2020-12-05 |
 | 8 | 211 | [Muyiyunzi/BUAA-CS-Codes](https://github.com/Muyiyunzi/BUAA-CS-Codes) | 计算机学院复试上机指南与往年题目解析 | 2021-06-16 |
 | 9 | 151 | [JeremyZhao1998/IndoorRobotSimulation](https://github.com/JeremyZhao1998/IndoorRobotSimulation) | 第三十届冯如杯参赛作品，室内机器人仿真系统 | 2020-07-15 |
-| 10 | 150 | [zeroduhyy/iclass_buaa](https://github.com/zeroduhyy/iclass_buaa) | 北航 iClass 课程签到二维码工具 | 2026-11-26 |
+| 10 | 149 | [zeroduhyy/iclass_buaa](https://github.com/zeroduhyy/iclass_buaa) | 北航 iClass 课程签到二维码工具 | 2026-11-26 |
 | 11 | 114 | [rfhits/Operating-System-BUAA-2021](https://github.com/rfhits/Operating-System-BUAA-2021) | 2021 年操作系统课堂笔记、习题与实验解析 | 2022-10-22 |
 | 12 | 110 | [wokron/BUAA-OS-2023](https://github.com/wokron/BUAA-OS-2023) 〔归档〕 | 2023 年春操作系统实验逐讲笔记与代码解析 | 2024-02-08 |
 | 13 | 103 | [BUAA-Wjay/BUAANew](https://github.com/BUAA-Wjay/BUAANew) | 本科新生报到、住宿和校园生活常见问题 | 2023-08-24 |

@@ -71,7 +71,7 @@ GGGengXXX/BUAA-Atlas · 待校对 · 最近推送 2026-12-10
 
 ### [一款 Mac 工具，三个查询场景](https://github.com/fyzzzz05/buaa-campus-balance)
 
-fyzzzz05/buaa-campus-balance · 待校对 · 最近推送 2026-11-09
+fyzzzz05/buaa-campus-balance · 待校对 · 最近推送 2026-12-23
 
 校园卡、校园网和宿舍电费都能在这个项目里找到。项目说明也列出了芯片和系统要求。
 
@@ -119,7 +119,7 @@ naruto7/kesheng-public · 待校对 · 最近推送 2026-11-20
 
 ### [杭州校园指南与课程笔记](https://github.com/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA)
 
-Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA · 待校对 · 最近推送 2026-12-20
+Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA · 待校对 · 最近推送 2026-12-23
 
 中法未来科技学院的指南既收录了分学期的课程材料，也介绍了杭州国际校园的生活。
 
@@ -131,7 +131,7 @@ Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA · 待校对 · 最近推送 2026-12-20
 
 ### [研究生学位论文 Typst 模板](https://github.com/wangjq4214/buaa-thesis)
 
-wangjq4214/buaa-thesis · 待校对 · 最近推送 2026-12-09
+wangjq4214/buaa-thesis · 待校对 · 最近推送 2026-12-24
 
 这是社区维护的研究生学位论文模板，支持盲审模式和打印模式。
 

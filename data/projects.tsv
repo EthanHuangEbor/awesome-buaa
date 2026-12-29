@@ -294,6 +294,7 @@ zishuocan/BUAA_frb_latex	design	2026 年冯如杯 LaTeX 模板
 aleafofwutong/BBUAA	elearn	搜索北航课程，观看课堂直播、回放和同步课件
 Astragazer/Beihang-PPT-Downloader	elearn	从北航课程平台整理课堂幻灯片
 Chemauto/Buaa-GetPPT-From-ibeihang	elearn	从智学北航回放中识别幻灯片并整理成 PDF
+EthanHuangEbor/spoc-buaa	elearn	整合智学北航搜课、回放、音源同步、字幕与课件笔记导出，可按需启用
 EthanO-O/buaa-course-center-download-helper	elearn	用于下载北航课程中心资料的浏览器脚本
 FuryMartin/BUAA-SpocHelper	elearn	在 Windows 上查看 SPOC 课件和作业，已停止维护
 fyzzzz05/BUAA-Learn	elearn	在本地整理课堂回放、课件、笔记和作业提醒

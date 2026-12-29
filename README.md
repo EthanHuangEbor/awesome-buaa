@@ -3,7 +3,7 @@
 
 从第一次到校找宿舍，到导出课表、选自习室、准备毕业答辩，按用途查找北京航空航天大学相关的 GitHub 项目。
 
-**693 个公开仓库** · 18 个分类 · 2026-12-28（北京时间）
+**693 个公开仓库** · 18 个分类 · 2026-12-29（北京时间）
 
 **[仓库榜单](https://ethanhuangebor.github.io/awesome-buaa/)**　/　**[子项目维护](https://ethanhuangebor.github.io/awesome-buaa/#recruit)**　/　**[项目维护](https://ethanhuangebor.github.io/awesome-buaa/#maintain)**
 
@@ -13,7 +13,7 @@
 
 ### 常用入口
 
-[新生入学](https://github.com/BUAA-Wjay/BUAANew) · [食堂选餐](https://github.com/ZhuangHT-1201/buaa-today-food) · [宿舍电量](https://github.com/fyzzzz05/buaa-electricity-monitor) · [空教室](https://github.com/css770/buaa-study-planner) · [导出课表](https://github.com/roife/BUAAIcsGen) · [培养方案](https://github.com/awesome-buaa-cs/buaa-curriculum) · [课程资料](https://github.com/TheBloodthirster/BUAA_Course_Sharing) · [查校园网流量](https://github.com/QZQ666/buaa-traffic-assistant)
+[新生入学](https://github.com/BUAA-Wjay/BUAANew) · [食堂选餐](https://github.com/ZhuangHT-1201/buaa-today-food) · [宿舍电量](https://github.com/fyzzzz05/buaa-electricity-monitor) · [空教室](https://github.com/css770/buaa-study-planner) · [导出课表](https://github.com/roife/BUAAIcsGen) · [智学北航工具集](https://github.com/EthanHuangEbor/spoc-buaa) · [培养方案](https://github.com/awesome-buaa-cs/buaa-curriculum) · [课程资料](https://github.com/TheBloodthirster/BUAA_Course_Sharing) · [查校园网流量](https://github.com/QZQ666/buaa-traffic-assistant)
 
 ### 老项目去哪了？
 
@@ -28,8 +28,8 @@
 | --- | --- | --- |
 | [新生指南与校园资讯](CATEGORIES.md#welcome) · 16 | [课表、日历与自习室](CATEGORIES.md#calendar) · 28 | [院系资料与培养方案](CATEGORIES.md#courses) · 35 |
 | [食宿、出行与校园地图](CATEGORIES.md#daily) · 58 | [选课、博雅与课堂事务](CATEGORIES.md#choose) · 45 | [单科笔记与复习指南](CATEGORIES.md#practice) · 133 |
-| [综合客户端与教务服务](CATEGORIES.md#campus) · 27 | [查分、绩点与毕业学分](CATEGORIES.md#grades) · 25 | [实验与课程工具](CATEGORIES.md#labs) · 24 |
-| [图书馆与体育场馆](CATEGORIES.md#sports) · 10 | [课堂回放与在线学习](CATEGORIES.md#elearn) · 18 | [考研、推免与深造](CATEGORIES.md#exams) · 24 |
+| [综合客户端与教务服务](CATEGORIES.md#campus) · 26 | [查分、绩点与毕业学分](CATEGORIES.md#grades) · 25 | [实验与课程工具](CATEGORIES.md#labs) · 24 |
+| [图书馆与体育场馆](CATEGORIES.md#sports) · 10 | [课堂回放与在线学习](CATEGORIES.md#elearn) · 19 | [考研、推免与深造](CATEGORIES.md#exams) · 24 |
 | [社区、文创与校园游戏](CATEGORIES.md#social) · 55 | [校园网与流量](CATEGORIES.md#network) · 68 | [毕业论文与开题报告](CATEGORIES.md#thesis) · 33 |
 | [社团、志愿服务与竞赛](CATEGORIES.md#clubs) · 44 | [云盘、邮箱与文献](CATEGORIES.md#cloud) · 7 | [汇报、简历与设计素材](CATEGORIES.md#design) · 43 |
 
@@ -37,16 +37,16 @@
 
 | 总榜 | Stars | 仓库 | 用途 | 最近推送 |
 | ---: | ---: | --- | --- | --- |
-| 1 | 2,348 | [TheBloodthirster/BUAA_Course_Sharing](https://github.com/TheBloodthirster/BUAA_Course_Sharing) | 多学院课程资料共享，含计算机研究生选课经验 | 2026-07-04 |
-| 2 | 1,290 | [BHOSC/BUAAthesis](https://github.com/BHOSC/BUAAthesis) | 北航开源俱乐部维护的毕业论文 LaTeX 模板 | 2025-01-12 |
+| 1 | 2,349 | [TheBloodthirster/BUAA_Course_Sharing](https://github.com/TheBloodthirster/BUAA_Course_Sharing) | 多学院课程资料共享，含计算机研究生选课经验 | 2026-07-04 |
+| 2 | 1,289 | [BHOSC/BUAAthesis](https://github.com/BHOSC/BUAAthesis) | 北航开源俱乐部维护的毕业论文 LaTeX 模板 | 2025-01-12 |
 | 3 | 612 | [CheckBoxStudio/BUAAThesis](https://github.com/CheckBoxStudio/BUAAThesis) | 研究生学位论文 Word 和 LaTeX 模板 | 2024-02-01 |
-| 4 | 506 | [buaahub/awesome-buaa](https://github.com/buaahub/awesome-buaa) | 北航同学维护的校园工具与脚本分类清单 | 2026-12-22 |
-| 5 | 455 | [BUAASubnet/UBAA](https://github.com/BUAASubnet/UBAA) | 智慧北航跨平台客户端，整合课表、作业、成绩、预约和云盘 | 2026-12-28 |
+| 4 | 507 | [buaahub/awesome-buaa](https://github.com/buaahub/awesome-buaa) | 北航同学维护的校园工具与脚本分类清单 | 2026-12-22 |
+| 5 | 475 | [BUAASubnet/UBAA](https://github.com/BUAASubnet/UBAA) | 智慧北航跨平台客户端，整合课表、作业、成绩、预约和云盘 | 2026-12-29 |
 | 6 | 339 | [GoatGirl98/Walkthrough-of-ACCoding-in-BUAA](https://github.com/GoatGirl98/Walkthrough-of-ACCoding-in-BUAA) | 软院 AC 编程平台多门公开课的算法题解 | 2025-02-08 |
 | 7 | 258 | [Muyiyunzi/ShuLiTongJi_BUAA](https://github.com/Muyiyunzi/ShuLiTongJi_BUAA) | 数理统计课程笔记和复习材料 | 2020-12-05 |
 | 8 | 210 | [Muyiyunzi/BUAA-CS-Codes](https://github.com/Muyiyunzi/BUAA-CS-Codes) | 计算机学院复试上机指南与往年题目解析 | 2021-06-16 |
 | 9 | 152 | [JeremyZhao1998/IndoorRobotSimulation](https://github.com/JeremyZhao1998/IndoorRobotSimulation) | 第三十届冯如杯参赛作品，室内机器人仿真系统 | 2020-07-15 |
-| 10 | 150 | [zeroduhyy/iclass_buaa](https://github.com/zeroduhyy/iclass_buaa) | 北航 iClass 课程签到二维码工具 | 2026-11-26 |
+| 10 | 151 | [zeroduhyy/iclass_buaa](https://github.com/zeroduhyy/iclass_buaa) | 北航 iClass 课程签到二维码工具 | 2026-11-26 |
 | 11 | 113 | [rfhits/Operating-System-BUAA-2021](https://github.com/rfhits/Operating-System-BUAA-2021) | 2021 年操作系统课堂笔记、习题与实验解析 | 2022-10-22 |
 | 12 | 109 | [wokron/BUAA-OS-2023](https://github.com/wokron/BUAA-OS-2023) 〔归档〕 | 2023 年春操作系统实验逐讲笔记与代码解析 | 2024-02-08 |
 | 13 | 104 | [BUAA-Wjay/BUAANew](https://github.com/BUAA-Wjay/BUAANew) | 本科新生报到、住宿和校园生活常见问题 | 2023-08-24 |
@@ -78,7 +78,7 @@
 ### 如何使用这份清单
 
 - **查找项目**　打开[在线搜索页](https://ethanhuangebor.github.io/awesome-buaa/)，按 `/` 搜索仓库名、作者或用途。可以输入“食堂”“电费”或“课表 Android”，再按分类筛选、隐藏已归档项目，或按最近推送排序。
-- **理解排名**　按 GitHub Star 数从高到低排列，同星按完整仓库名排序，忽略大小写。含 35 个已归档仓库。最近推送日期按北京时间显示。 本次有 7 个项目不可见或内容为空，暂未计入。Star 反映关注度，项目是否适配当前校内系统请查阅原仓库。
+- **理解排名**　按 GitHub Star 数从高到低排列，同星按完整仓库名排序，忽略大小写。含 35 个已归档仓库。最近推送日期按北京时间显示。 本次有 8 个项目不可见或内容为空，暂未计入。Star 反映关注度，项目是否适配当前校内系统请查阅原仓库。
 - **使用前**　这里是非官方索引。历史资料、课程原型和停服项目也可能在列。涉及账号、课件、选课或预约时，请先检查权限、凭据处理方式和学校规定。
 - **更新与纠错**　GitHub Actions 每周刷新一次已收录仓库的公开数据。新增项目和分类由人工审核，欢迎[提交线索或更正](CONTRIBUTING.md)。
 

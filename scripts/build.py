@@ -17,6 +17,7 @@ SHORTCUTS = [
     ('宿舍电量', 'fyzzzz05/buaa-electricity-monitor'),
     ('空教室', 'css770/buaa-study-planner'),
     ('导出课表', 'roife/BUAAIcsGen'),
+    ('智学北航工具集', 'EthanHuangEbor/spoc-buaa'),
     ('培养方案', 'awesome-buaa-cs/buaa-curriculum'),
     ('课程资料', 'TheBloodthirster/BUAA_Course_Sharing'),
     ('查校园网流量', 'QZQ666/buaa-traffic-assistant'),

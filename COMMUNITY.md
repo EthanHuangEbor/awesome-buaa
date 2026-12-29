@@ -119,7 +119,7 @@ naruto7/kesheng-public · 待校对 · 最近推送 2026-11-20
 
 ### [杭州校园指南与课程笔记](https://github.com/Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA)
 
-Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA · 待校对 · 最近推送 2026-12-23
+Noct-BUAA/Self-Help-Guide-of-BIFAST-BUAA · 待校对 · 最近推送 2026-12-29
 
 中法未来科技学院的指南既收录了分学期的课程材料，也介绍了杭州国际校园的生活。
 
